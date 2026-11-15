@@ -2146,7 +2146,7 @@ Fifteen reference projects with browsable source. References 1–7 include optio
 | [21-Project-15-Superfoods-Cellular-Energy/ANIMATION-VISION-BOARD.md](21-Project-15-Superfoods-Cellular-Energy/ANIMATION-VISION-BOARD.md) | 8428 |
 | [21-Project-15-Superfoods-Cellular-Energy/DESIGN.md](21-Project-15-Superfoods-Cellular-Energy/DESIGN.md) | 1400 |
 | [21-Project-15-Superfoods-Cellular-Energy/README.md](21-Project-15-Superfoods-Cellular-Energy/README.md) | 4231 |
-| [21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | 636 |
+| [21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | 648 |
 | [21-Project-15-Superfoods-Cellular-Energy/SCIENCE-AND-SOURCES.md](21-Project-15-Superfoods-Cellular-Energy/SCIENCE-AND-SOURCES.md) | 1979 |
 | [21-Project-15-Superfoods-Cellular-Energy/SFX-CREDITS.md](21-Project-15-Superfoods-Cellular-Energy/SFX-CREDITS.md) | 484 |
 | [21-Project-15-Superfoods-Cellular-Energy/animation.js](21-Project-15-Superfoods-Cellular-Energy/animation.js) | 6350 |
@@ -2225,6 +2225,7 @@ Fifteen reference projects with browsable source. References 1–7 include optio
 | [21-Project-15-Superfoods-Cellular-Energy/package.json](21-Project-15-Superfoods-Cellular-Energy/package.json) | 285 |
 | [21-Project-15-Superfoods-Cellular-Energy/render.mjs](21-Project-15-Superfoods-Cellular-Energy/render.mjs) | 2418 |
 | [21-Project-15-Superfoods-Cellular-Energy/requirements.txt](21-Project-15-Superfoods-Cellular-Energy/requirements.txt) | 36 |
+| [21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4](21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4) | 16871567 |
 | [21-Project-15-Superfoods-Cellular-Energy/rig-components.json](21-Project-15-Superfoods-Cellular-Energy/rig-components.json) | 2152 |
 | [21-Project-15-Superfoods-Cellular-Energy/rig-plan.json](21-Project-15-Superfoods-Cellular-Energy/rig-plan.json) | 1493 |
 | [21-Project-15-Superfoods-Cellular-Energy/script.txt](21-Project-15-Superfoods-Cellular-Energy/script.txt) | 865 |
@@ -2238,10 +2239,10 @@ Fifteen reference projects with browsable source. References 1–7 include optio
 | [DOWNLOADS.md](DOWNLOADS.md) | 7512 |
 | [LOSSLESS-PACKAGING.json](LOSSLESS-PACKAGING.json) | 1392 |
 | [ORIGINAL-CONTENT-AUDIT.json](ORIGINAL-CONTENT-AUDIT.json) | 19204 |
-| [PROJECT-RENDERS-INDEX.json](PROJECT-RENDERS-INDEX.json) | 7821 |
+| [PROJECT-RENDERS-INDEX.json](PROJECT-RENDERS-INDEX.json) | 8052 |
 | [README.md](README.md) | 20119 |
 | [REFERENCE-IMPORT-AUDIT.json](REFERENCE-IMPORT-AUDIT.json) | 402974 |
-| [REFERENCE-PROJECTS.md](REFERENCE-PROJECTS.md) | 7731 |
+| [REFERENCE-PROJECTS.md](REFERENCE-PROJECTS.md) | 7737 |
 | [REORGANIZATION.json](REORGANIZATION.json) | 1399 |
 | [START-HERE.md](START-HERE.md) | 9697 |
 | [STUDY-CATALOG.md](STUDY-CATALOG.md) | 10560 |

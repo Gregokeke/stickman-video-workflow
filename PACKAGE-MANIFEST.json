@@ -10706,8 +10706,8 @@
     },
     {
       "path": "21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md",
-      "bytes": 636,
-      "sha256": "80431b8440f25756a96c33ce00b2315bace62efc26ddd58aeedcda8573a658f0"
+      "bytes": 648,
+      "sha256": "7575aad6017d4201704bb2bd6011b9109ffecc9cb1849516841b2a21cb79a9c0"
     },
     {
       "path": "21-Project-15-Superfoods-Cellular-Energy/SCIENCE-AND-SOURCES.md",
@@ -11095,6 +11095,11 @@
       "sha256": "bd90ee9255164577a058b62b3e7d2f7d86773aeffa2f3e5b8013dc380804188d"
     },
     {
+      "path": "21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4",
+      "bytes": 16871567,
+      "sha256": "e2d6839dbc543baaf4b44244b710fce81ce44978ee9a782a4c714e40ca03c43a"
+    },
+    {
       "path": "21-Project-15-Superfoods-Cellular-Energy/requirements.txt",
       "bytes": 36,
       "sha256": "bb39c46a0b02d4a13eead7b1e36f95b57f9f7bc44e83683586553942f5100f6b"
@@ -11156,8 +11161,8 @@
     },
     {
       "path": "FILE-INDEX.md",
-      "bytes": 407589,
-      "sha256": "d1331524b4f682601847ad6a35ef53ad8a4d7488f237b1aa5657bfcbb7f79662"
+      "bytes": 407767,
+      "sha256": "7f762fc76ccae3aaf5ae5487f946a5b513083f894e42f58b8d3a6551c64d1796"
     },
     {
       "path": "LOSSLESS-PACKAGING.json",
@@ -11171,8 +11176,8 @@
     },
     {
       "path": "PROJECT-RENDERS-INDEX.json",
-      "bytes": 7821,
-      "sha256": "3c7f56ac9258d8c41dcb73d1893ac22ed47bf055e27bd31ac795a716f1109d0a"
+      "bytes": 8052,
+      "sha256": "2e4cadacd8e7f07832d3dd1584273d9d3a647cb1fb22e52fca436c8656525bf6"
     },
     {
       "path": "README.md",
@@ -11186,8 +11191,8 @@
     },
     {
       "path": "REFERENCE-PROJECTS.md",
-      "bytes": 7731,
-      "sha256": "c650ad323d48049d800f84e8ff28ee7caee0d575d6c6fd940094bc045568365e"
+      "bytes": 7737,
+      "sha256": "33bf37e55cb79cace4d2bcbcef698fb26bb73c603fba39616ba98e7dfff41531"
     },
     {
       "path": "REORGANIZATION.json",

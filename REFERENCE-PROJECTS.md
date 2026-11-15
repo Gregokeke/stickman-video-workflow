@@ -18,7 +18,7 @@ Updated 15 November 2026. Study all fifteen plus the supporting original-motion,
 | 12 | Leg Power Brain Insurance | [Expanded source folder](18-Project-12-Leg-Power-Brain-Insurance/) · [Setup](18-Project-12-Leg-Power-Brain-Insurance/REFERENCE-SETUP.md) | [MP4](18-Project-12-Leg-Power-Brain-Insurance/renders/Leg-Power-Brain-Insurance.mp4) |
 | 13 | The Subtle Manipulator | [Expanded source folder](19-Project-13-The-Subtle-Manipulator/) · [Setup](19-Project-13-The-Subtle-Manipulator/REFERENCE-SETUP.md) | [MP4](19-Project-13-The-Subtle-Manipulator/renders/The-Subtle-Manipulator.mp4) |
 | 14 | Collagen — The Hidden Scaffold | [Expanded source folder](20-Project-14-Collagen-The-Hidden-Scaffold/) · [Setup](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) | [MP4](20-Project-14-Collagen-The-Hidden-Scaffold/renders/Collagen-The-Hidden-Scaffold.mp4) |
-| 15 | Superfoods — Cellular Energy | [Expanded source folder](21-Project-15-Superfoods-Cellular-Energy/) · [Setup](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | [Render from source](21-Project-15-Superfoods-Cellular-Energy/README.md#open-and-render) |
+| 15 | Superfoods — Cellular Energy | [Expanded source folder](21-Project-15-Superfoods-Cellular-Energy/) · [Setup](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | [MP4](21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4) |
 
 References 1–7 retain their original repository packaging. References 6/7 require their existing restore_assets.py step before source editing. References 8–12 contain every original file directly and need no restore step; follow each original project README/lockfile. All individual files are below 100 MiB. Their original ZIP container bytes are not tracked as oversized files; the import audit records container hashes and every unchanged member.
 
@@ -40,4 +40,4 @@ The Subtle Manipulator is reference 13. All thirteen have browsable source; no r
 
 ## References 14 and 15 — 15 November 2026
 
-All fifteen projects have browsable source. Collagen includes its final and initial MP4s. Superfoods includes the editable composition, mixed audio and local render instructions.
+All fifteen projects have browsable source. Collagen includes its final and initial MP4s. Superfoods includes the editable composition, mixed audio and its separately supplied final MP4.

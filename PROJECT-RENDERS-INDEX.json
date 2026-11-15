@@ -151,6 +151,9 @@
     "layout": "expanded",
     "source_directory": "21-Project-15-Superfoods-Cellular-Energy",
     "source_archive": "Superfoods-Cellular-Energy-Editable-Project.zip",
-    "render_status": "source_only"
+    "render_path": "21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4",
+    "render_size": 16871567,
+    "sha256": "e2d6839dbc543baaf4b44244b710fce81ce44978ee9a782a4c714e40ca03c43a",
+    "render_origin": "Separately supplied final MP4"
   }
 ]
