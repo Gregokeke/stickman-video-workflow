@@ -1,0 +1,542 @@
+[
+  {
+    "id": "instructor-body",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 8.02,
+        "id": "collagen-body",
+        "point": [
+          0.5,
+          0.5
+        ],
+        "scale": 0.55
+      },
+      {
+        "t": 9.74,
+        "id": "collagen",
+        "point": [
+          0.3,
+          0.43
+        ],
+        "scale": 0.5
+      },
+      {
+        "t": 10.52,
+        "id": "glue-bottle",
+        "point": [
+          0.25,
+          0.1
+        ],
+        "scale": 0.4
+      },
+      {
+        "t": 11.36,
+        "id": "collagen-mesh",
+        "point": [
+          0.25,
+          0.35
+        ],
+        "scale": 0.48
+      }
+    ]
+  },
+  {
+    "id": "instructor-gums",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 12.6,
+        "id": "mouth-section",
+        "point": [
+          0.25,
+          0.5
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 13.14,
+        "id": "weak-gum-scaffold",
+        "point": [
+          0.25,
+          0.42
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 14.52,
+        "id": "spongy-gum",
+        "point": [
+          0.25,
+          0.25
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 15.96,
+        "id": "brush-head",
+        "point": [
+          0.65,
+          0.4
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 17.0,
+        "id": "surface-vessel",
+        "point": [
+          0.25,
+          0.25
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 18.45,
+        "id": "bleeding-gum",
+        "point": [
+          0.25,
+          0.47
+        ],
+        "scale": 0.46
+      }
+    ]
+  },
+  {
+    "id": "instructor-vascular",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 19.72,
+        "id": "skin-section",
+        "point": [
+          0.25,
+          0.5
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 20.52,
+        "id": "capillary",
+        "point": [
+          0.24,
+          0.25
+        ],
+        "scale": 0.5
+      },
+      {
+        "t": 21.02,
+        "id": "red-cell",
+        "point": [
+          0.3,
+          0.3
+        ],
+        "scale": 0.42
+      },
+      {
+        "t": 21.64,
+        "id": "capillary",
+        "point": [
+          0.24,
+          0.25
+        ],
+        "scale": 0.5
+      },
+      {
+        "t": 22.3,
+        "id": "vessel-sleeve",
+        "point": [
+          0.25,
+          0.22
+        ],
+        "scale": 0.48,
+        "part": "upper"
+      },
+      {
+        "t": 22.9,
+        "id": "vessel-sleeve",
+        "point": [
+          0.25,
+          0.405
+        ],
+        "scale": 0.48,
+        "part": "core"
+      }
+    ]
+  },
+  {
+    "id": "instructor-bump",
+    "pose": "guide-downward",
+    "file": "assets/graphics/guide-downward.png",
+    "tip": [
+      37,
+      1310
+    ],
+    "source_tip": [
+      37,
+      1310
+    ],
+    "flip": false,
+    "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57",
+    "targets": [
+      {
+        "t": 24.12,
+        "id": "arm-bump",
+        "point": [
+          0.85,
+          0.4
+        ],
+        "scale": 0.34
+      }
+    ]
+  },
+  {
+    "id": "instructor-breach",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 25.5,
+        "id": "ruptured-vessel",
+        "point": [
+          0.52,
+          0.7
+        ],
+        "scale": 0.52
+      }
+    ]
+  },
+  {
+    "id": "instructor-pool",
+    "pose": "guide-downward",
+    "file": "assets/graphics/guide-downward.png",
+    "tip": [
+      37,
+      1310
+    ],
+    "source_tip": [
+      37,
+      1310
+    ],
+    "flip": false,
+    "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57",
+    "targets": [
+      {
+        "t": 26.53,
+        "id": "blood-pool",
+        "point": [
+          0.8,
+          0.1
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 27.04,
+        "id": "bruise",
+        "point": [
+          0.8,
+          0.25
+        ],
+        "scale": 0.34
+      }
+    ]
+  },
+  {
+    "id": "instructor-face",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 27.96,
+        "id": "face-anatomy",
+        "point": [
+          0.27,
+          0.76
+        ],
+        "scale": 0.44
+      },
+      {
+        "t": 28.66,
+        "id": "facial-mesh",
+        "point": [
+          0.3,
+          0.3
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 30.7,
+        "id": "sagging-face",
+        "point": [
+          0.3,
+          0.42
+        ],
+        "scale": 0.49
+      },
+      {
+        "t": 31.94,
+        "id": "fine-lines",
+        "point": [
+          0.3,
+          0.28
+        ],
+        "scale": 0.48
+      }
+    ]
+  },
+  {
+    "id": "instructor-chemistry",
+    "pose": "guide-downward",
+    "file": "assets/graphics/guide-downward.png",
+    "tip": [
+      37,
+      1310
+    ],
+    "source_tip": [
+      37,
+      1310
+    ],
+    "flip": false,
+    "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57",
+    "targets": [
+      {
+        "t": 33.3,
+        "id": "fibroblast",
+        "point": [
+          0.8,
+          0.3
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 34.14,
+        "id": "peptides",
+        "point": [
+          0.9,
+          0.15
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 34.96,
+        "id": "vitamin-c",
+        "point": [
+          0.8,
+          0.2
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 35.12,
+        "id": "collagen-assembled",
+        "point": [
+          0.8,
+          0.35
+        ],
+        "scale": 0.34
+      }
+    ]
+  },
+  {
+    "id": "instructor-nutrients",
+    "pose": "guide-downward",
+    "file": "assets/graphics/guide-downward.png",
+    "tip": [
+      37,
+      1310
+    ],
+    "source_tip": [
+      37,
+      1310
+    ],
+    "flip": false,
+    "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57",
+    "targets": [
+      {
+        "t": 36.16,
+        "id": "acerola",
+        "point": [
+          0.8,
+          0.3
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 37.16,
+        "id": "acerola-cut",
+        "point": [
+          0.8,
+          0.2
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 37.76,
+        "id": "vitamin-c-return",
+        "point": [
+          0.85,
+          0.25
+        ],
+        "scale": 0.34
+      },
+      {
+        "t": 38.64,
+        "id": "bioflavonoids",
+        "point": [
+          0.8,
+          0.3
+        ],
+        "scale": 0.34
+      }
+    ]
+  },
+  {
+    "id": "instructor-strength",
+    "pose": "guide-tilted",
+    "file": "assets/graphics/guide-tilted.png",
+    "tip": [
+      146,
+      95
+    ],
+    "source_tip": [
+      146,
+      95
+    ],
+    "flip": false,
+    "sha256": "f3181fe8d0e4e67535d2ec5cf3765a534a143869a58f2c56638475b1a7cc47ac",
+    "targets": [
+      {
+        "t": 39.78,
+        "id": "reinforced-vessel",
+        "point": [
+          0.86,
+          0.25
+        ],
+        "scale": 0.45,
+        "part": "upper"
+      }
+    ]
+  },
+  {
+    "id": "instructor-repair",
+    "pose": "guide-diagonal",
+    "file": "assets/graphics/guide-diagonal.png",
+    "tip": [
+      979,
+      185
+    ],
+    "source_tip": [
+      979,
+      185
+    ],
+    "flip": false,
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe",
+    "targets": [
+      {
+        "t": 41.4,
+        "id": "repair-cell",
+        "point": [
+          0.18,
+          0.4
+        ],
+        "scale": 0.46
+      },
+      {
+        "t": 42.48,
+        "id": "healthy-cell",
+        "point": [
+          0.2,
+          0.35
+        ],
+        "scale": 0.44
+      },
+      {
+        "t": 43.18,
+        "id": "immune-cell",
+        "point": [
+          0.25,
+          0.35
+        ],
+        "scale": 0.5
+      }
+    ]
+  },
+  {
+    "id": "instructor-shield",
+    "pose": "guide-downward",
+    "file": "assets/graphics/guide-downward.png",
+    "tip": [
+      987,
+      1310
+    ],
+    "source_tip": [
+      37,
+      1310
+    ],
+    "flip": true,
+    "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57",
+    "targets": [
+      {
+        "t": 44.65,
+        "id": "shield",
+        "point": [
+          0.1,
+          0.65
+        ],
+        "scale": 0.34
+      }
+    ]
+  }
+]

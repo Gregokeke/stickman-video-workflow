@@ -1,0 +1,975 @@
+{
+  "duration": 53.0,
+  "actors": [
+    {
+      "id": "tired",
+      "asset": "tired",
+      "start": 0,
+      "end": 1.86,
+      "x": 470,
+      "y": 1000,
+      "h": 860,
+      "w": null,
+      "entry": "first",
+      "moves": []
+    },
+    {
+      "id": "focus",
+      "asset": "focus",
+      "start": 1.56,
+      "end": 3.16,
+      "x": 480,
+      "y": 1000,
+      "h": 860,
+      "w": null,
+      "entry": "right",
+      "moves": []
+    },
+    {
+      "id": "exhausted",
+      "asset": "exhausted",
+      "start": 2.86,
+      "end": 5.76,
+      "x": 455,
+      "y": 1100,
+      "h": null,
+      "w": 790,
+      "entry": "low",
+      "moves": []
+    },
+    {
+      "id": "morning-clock",
+      "asset": "morning-clock",
+      "start": 4.14,
+      "end": 5.76,
+      "x": 680,
+      "y": 690,
+      "h": 300,
+      "w": null,
+      "entry": "high",
+      "moves": []
+    },
+    {
+      "id": "underperforming-body",
+      "asset": "underperforming-body",
+      "start": 5.46,
+      "end": 8.18,
+      "x": 460,
+      "y": 1000,
+      "h": 850,
+      "w": null,
+      "entry": "left",
+      "moves": [
+        {
+          "t": 6.78,
+          "x": 285,
+          "y": 1130,
+          "scale": 0.61,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "weak-cell",
+      "asset": "weak-cell",
+      "start": 6.78,
+      "end": 9.26,
+      "x": 630,
+      "y": 780,
+      "h": null,
+      "w": 440,
+      "entry": "emerge",
+      "moves": [
+        {
+          "t": 7.88,
+          "x": 300,
+          "y": 680,
+          "scale": 0.62,
+          "d": 0.48
+        }
+      ],
+      "parent": "underperforming-body",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "mitochondrion-low",
+      "asset": "mitochondrion-low",
+      "start": 7.88,
+      "end": 9.26,
+      "x": 500,
+      "y": 1100,
+      "h": null,
+      "w": 720,
+      "entry": "emerge",
+      "moves": [],
+      "parent": "weak-cell",
+      "anchor": [
+        0.73,
+        0.7
+      ]
+    },
+    {
+      "id": "lazy-accusation",
+      "asset": "lazy-accusation",
+      "start": 8.96,
+      "end": 10.84,
+      "x": 470,
+      "y": 1050,
+      "h": null,
+      "w": 750,
+      "entry": "right",
+      "moves": []
+    },
+    {
+      "id": "not-lazy",
+      "asset": "not-lazy",
+      "start": 10.54,
+      "end": 11.78,
+      "x": 470,
+      "y": 1000,
+      "h": 850,
+      "w": null,
+      "entry": "low",
+      "moves": []
+    },
+    {
+      "id": "stress",
+      "asset": "stress",
+      "start": 11.48,
+      "end": 13.94,
+      "x": 470,
+      "y": 1040,
+      "h": 810,
+      "w": null,
+      "entry": "left",
+      "moves": []
+    },
+    {
+      "id": "poor-circulation",
+      "asset": "poor-circulation",
+      "start": 13.64,
+      "end": 15.7,
+      "x": 470,
+      "y": 920,
+      "h": null,
+      "w": 770,
+      "entry": "right",
+      "moves": [
+        {
+          "t": 13.97,
+          "x": 590,
+          "y": 770,
+          "scale": 0.67,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "weak-immunity",
+      "asset": "weak-immunity",
+      "start": 15.4,
+      "end": 17.26,
+      "x": 440,
+      "y": 1000,
+      "h": 740,
+      "w": null,
+      "entry": "low",
+      "moves": []
+    },
+    {
+      "id": "weak-energy",
+      "asset": "weak-energy",
+      "start": 16.96,
+      "end": 19.54,
+      "x": 575,
+      "y": 930,
+      "h": 620,
+      "w": null,
+      "entry": "high",
+      "moves": []
+    },
+    {
+      "id": "decisive-host",
+      "asset": "decisive-host",
+      "start": 19.24,
+      "end": 21.22,
+      "x": 460,
+      "y": 1000,
+      "h": 840,
+      "w": null,
+      "entry": "left",
+      "moves": [
+        {
+          "t": 20.04,
+          "x": 280,
+          "y": 1150,
+          "scale": 0.63,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "ingredient-tray",
+      "asset": "ingredient-tray",
+      "start": 20.04,
+      "end": 21.76,
+      "x": 620,
+      "y": 760,
+      "h": null,
+      "w": 470,
+      "entry": "emerge",
+      "moves": [],
+      "parent": "decisive-host",
+      "anchor": [
+        0.82,
+        0.28
+      ]
+    },
+    {
+      "id": "ginger",
+      "asset": "ginger",
+      "start": 20.92,
+      "end": 23.28,
+      "x": 470,
+      "y": 1000,
+      "h": null,
+      "w": 740,
+      "entry": "emerge",
+      "moves": [
+        {
+          "t": 21.78,
+          "x": 290,
+          "y": 680,
+          "scale": 0.39,
+          "d": 0.48
+        }
+      ],
+      "parent": "ingredient-tray",
+      "anchor": [
+        0.2,
+        0.28
+      ]
+    },
+    {
+      "id": "circulation-restored",
+      "asset": "circulation-restored",
+      "start": 21.78,
+      "end": 25.02,
+      "x": 480,
+      "y": 1100,
+      "h": null,
+      "w": 760,
+      "entry": "high",
+      "moves": [
+        {
+          "t": 22.98,
+          "x": 620,
+          "y": 720,
+          "scale": 0.57,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "mitochondrion-active",
+      "asset": "mitochondrion-active",
+      "start": 22.98,
+      "end": 25.02,
+      "x": 465,
+      "y": 1130,
+      "h": null,
+      "w": 740,
+      "entry": "emerge",
+      "moves": [],
+      "parent": "circulation-restored",
+      "anchor": [
+        0.51,
+        0.54
+      ]
+    },
+    {
+      "id": "lemon",
+      "asset": "lemon",
+      "start": 24.72,
+      "end": 26.56,
+      "x": 460,
+      "y": 1000,
+      "h": 660,
+      "w": null,
+      "entry": "right",
+      "moves": [
+        {
+          "t": 25.66,
+          "x": 285,
+          "y": 1210,
+          "scale": 0.5,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "vitamin-c",
+      "asset": "vitamin-c",
+      "start": 25.66,
+      "end": 28.58,
+      "x": 650,
+      "y": 830,
+      "h": 520,
+      "w": null,
+      "entry": "emerge",
+      "moves": [
+        {
+          "t": 26.26,
+          "x": 660,
+          "y": 720,
+          "scale": 0.76,
+          "d": 0.48
+        }
+      ],
+      "parent": "lemon",
+      "anchor": [
+        0.6,
+        0.52
+      ]
+    },
+    {
+      "id": "immune-defense",
+      "asset": "immune-defense",
+      "start": 26.26,
+      "end": 28.58,
+      "x": 425,
+      "y": 1170,
+      "h": null,
+      "w": 660,
+      "entry": "low",
+      "moves": []
+    },
+    {
+      "id": "acerola",
+      "asset": "acerola",
+      "start": 28.28,
+      "end": 32.18,
+      "x": 430,
+      "y": 1030,
+      "h": null,
+      "w": 690,
+      "entry": "left",
+      "moves": [
+        {
+          "t": 29.82,
+          "x": 300,
+          "y": 710,
+          "scale": 0.5,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "vitamin-c--acerola",
+      "asset": "vitamin-c",
+      "start": 29.82,
+      "end": 30.78,
+      "x": 675,
+      "y": 850,
+      "h": 370,
+      "w": null,
+      "entry": "emerge",
+      "moves": [],
+      "parent": "acerola",
+      "anchor": [
+        0.48,
+        0.65
+      ]
+    },
+    {
+      "id": "healing-tissue",
+      "asset": "healing-tissue",
+      "start": 30.48,
+      "end": 32.18,
+      "x": 470,
+      "y": 1160,
+      "h": null,
+      "w": 760,
+      "entry": "high",
+      "moves": []
+    },
+    {
+      "id": "apple",
+      "asset": "apple",
+      "start": 31.88,
+      "end": 33.68,
+      "x": 460,
+      "y": 1040,
+      "h": 670,
+      "w": null,
+      "entry": "right",
+      "moves": [
+        {
+          "t": 32.58,
+          "x": 290,
+          "y": 1200,
+          "scale": 0.55,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "fiber",
+      "asset": "fiber",
+      "start": 32.58,
+      "end": 34.64,
+      "x": 630,
+      "y": 730,
+      "h": null,
+      "w": 420,
+      "entry": "emerge",
+      "moves": [
+        {
+          "t": 33.38,
+          "x": 280,
+          "y": 740,
+          "scale": 0.78,
+          "d": 0.48
+        }
+      ],
+      "parent": "apple",
+      "anchor": [
+        0.65,
+        0.56
+      ]
+    },
+    {
+      "id": "glucose",
+      "asset": "glucose",
+      "start": 33.38,
+      "end": 35.0,
+      "x": 635,
+      "y": 1110,
+      "h": 480,
+      "w": null,
+      "entry": "low",
+      "moves": [
+        {
+          "t": 34.34,
+          "x": 680,
+          "y": 690,
+          "scale": 0.53,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "stable-energy",
+      "asset": "stable-energy",
+      "start": 34.34,
+      "end": 36.56,
+      "x": 580,
+      "y": 1090,
+      "h": 600,
+      "w": null,
+      "entry": "right",
+      "moves": []
+    },
+    {
+      "id": "agave",
+      "asset": "agave",
+      "start": 36.26,
+      "end": 38.08,
+      "x": 450,
+      "y": 1000,
+      "h": null,
+      "w": 740,
+      "entry": "low",
+      "moves": [
+        {
+          "t": 36.94,
+          "x": 280,
+          "y": 1210,
+          "scale": 0.5,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "prebiotic",
+      "asset": "prebiotic",
+      "start": 36.94,
+      "end": 40.0,
+      "x": 630,
+      "y": 740,
+      "h": null,
+      "w": 420,
+      "entry": "emerge",
+      "moves": [
+        {
+          "t": 37.78,
+          "x": 465,
+          "y": 660,
+          "scale": 1.1,
+          "d": 0.48
+        }
+      ],
+      "parent": "agave",
+      "anchor": [
+        0.49,
+        0.8
+      ]
+    },
+    {
+      "id": "gut-colony",
+      "asset": "gut-colony",
+      "start": 37.78,
+      "end": 40.0,
+      "x": 470,
+      "y": 1120,
+      "h": null,
+      "w": 760,
+      "entry": "high",
+      "moves": []
+    },
+    {
+      "id": "cayenne",
+      "asset": "cayenne",
+      "start": 39.7,
+      "end": 42.6,
+      "x": 430,
+      "y": 1030,
+      "h": 720,
+      "w": null,
+      "entry": "right",
+      "moves": [
+        {
+          "t": 40.98,
+          "x": 280,
+          "y": 700,
+          "scale": 0.43,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "oxygen-delivery",
+      "asset": "oxygen-delivery",
+      "start": 40.98,
+      "end": 43.58,
+      "x": 595,
+      "y": 1120,
+      "h": null,
+      "w": 500,
+      "entry": "low",
+      "moves": [
+        {
+          "t": 42.3,
+          "x": 475,
+          "y": 750,
+          "scale": 0.62,
+          "d": 0.48
+        }
+      ]
+    },
+    {
+      "id": "circulation-restored--return",
+      "asset": "circulation-restored",
+      "start": 42.3,
+      "end": 43.58,
+      "x": 465,
+      "y": 1210,
+      "h": null,
+      "w": 740,
+      "entry": "left",
+      "moves": []
+    },
+    {
+      "id": "healthy-hero",
+      "asset": "healthy-hero",
+      "start": 43.28,
+      "end": 44.72,
+      "x": 470,
+      "y": 1000,
+      "h": 860,
+      "w": null,
+      "entry": "left",
+      "moves": []
+    },
+    {
+      "id": "protected-hero",
+      "asset": "protected-hero",
+      "start": 44.42,
+      "end": 46.22,
+      "x": 470,
+      "y": 1000,
+      "h": 860,
+      "w": null,
+      "entry": "right",
+      "moves": []
+    },
+    {
+      "id": "stable-energy--summary",
+      "asset": "stable-energy",
+      "start": 45.92,
+      "end": 48.2,
+      "x": 530,
+      "y": 1000,
+      "h": 730,
+      "w": null,
+      "entry": "high",
+      "moves": []
+    },
+    {
+      "id": "daily-calendar",
+      "asset": "daily-calendar",
+      "start": 47.9,
+      "end": 49.92,
+      "x": 610,
+      "y": 790,
+      "h": null,
+      "w": 470,
+      "entry": "right",
+      "moves": []
+    },
+    {
+      "id": "ingredient-tray--daily",
+      "asset": "ingredient-tray",
+      "start": 47.9,
+      "end": 49.92,
+      "x": 420,
+      "y": 1230,
+      "h": null,
+      "w": 650,
+      "entry": "left",
+      "moves": []
+    },
+    {
+      "id": "juicer",
+      "asset": "juicer",
+      "start": 49.62,
+      "end": 51.6,
+      "x": 460,
+      "y": 1040,
+      "h": 780,
+      "w": null,
+      "entry": "low",
+      "moves": [
+        {
+          "t": 50.68,
+          "x": 245,
+          "y": 1110,
+          "scale": 0.59,
+          "d": 0.36
+        }
+      ]
+    },
+    {
+      "id": "drinking-hero",
+      "asset": "drinking-hero",
+      "start": 50.68,
+      "end": 53.0,
+      "x": 615,
+      "y": 1030,
+      "h": 830,
+      "w": null,
+      "entry": "right",
+      "moves": [
+        {
+          "t": 51.5,
+          "x": 470,
+          "y": 1000,
+          "scale": 1.04,
+          "d": 0.44
+        }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "id": "guide-circulation",
+      "start": 14.02,
+      "end": 15.48,
+      "scale": 0.58,
+      "flip": false,
+      "targets": [
+        {
+          "t": 14.02,
+          "id": "poor-circulation",
+          "point": [
+            0.57,
+            0.73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-energy",
+      "start": 17.31,
+      "end": 19.3,
+      "scale": 0.51,
+      "flip": false,
+      "targets": [
+        {
+          "t": 17.31,
+          "id": "weak-energy",
+          "point": [
+            0.31,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-stable",
+      "start": 34.68,
+      "end": 36.36,
+      "scale": 0.48,
+      "flip": false,
+      "targets": [
+        {
+          "t": 34.68,
+          "id": "stable-energy",
+          "point": [
+            0.55,
+            0.62
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "caption-00",
+      "start": 0,
+      "end": 1.56,
+      "text": "Tired all the time?"
+    },
+    {
+      "id": "caption-01",
+      "start": 1.56,
+      "end": 2.86,
+      "text": "Struggling to focus?"
+    },
+    {
+      "id": "caption-02",
+      "start": 2.86,
+      "end": 4.14,
+      "text": "Feel exhausted at the"
+    },
+    {
+      "id": "caption-03",
+      "start": 4.14,
+      "end": 5.46,
+      "text": "beginning of your day?"
+    },
+    {
+      "id": "caption-04",
+      "start": 5.46,
+      "end": 6.1,
+      "text": "These are signs"
+    },
+    {
+      "id": "caption-05",
+      "start": 6.1,
+      "end": 7.44,
+      "text": "your body is underperforming"
+    },
+    {
+      "id": "caption-06",
+      "start": 7.44,
+      "end": 8.96,
+      "text": "on a cellular level,"
+    },
+    {
+      "id": "caption-07",
+      "start": 8.96,
+      "end": 10.54,
+      "text": "and you think you're just lazy?"
+    },
+    {
+      "id": "caption-08",
+      "start": 10.54,
+      "end": 11.48,
+      "text": "You're not."
+    },
+    {
+      "id": "caption-09",
+      "start": 11.48,
+      "end": 12.18,
+      "text": "Thing is,"
+    },
+    {
+      "id": "caption-10",
+      "start": 12.18,
+      "end": 13.64,
+      "text": "it's not just stress."
+    },
+    {
+      "id": "caption-11",
+      "start": 13.64,
+      "end": 15.4,
+      "text": "It's due to poor circulation,"
+    },
+    {
+      "id": "caption-12",
+      "start": 15.4,
+      "end": 16.96,
+      "text": "inferior immune system,"
+    },
+    {
+      "id": "caption-13",
+      "start": 16.96,
+      "end": 19.24,
+      "text": "and weak cellular energy levels."
+    },
+    {
+      "id": "caption-14",
+      "start": 19.24,
+      "end": 20.04,
+      "text": "To fix that,"
+    },
+    {
+      "id": "caption-15",
+      "start": 20.04,
+      "end": 21.78,
+      "text": "take nutrients like ginger."
+    },
+    {
+      "id": "caption-16",
+      "start": 21.78,
+      "end": 22.52,
+      "text": "It boosts circulation"
+    },
+    {
+      "id": "caption-17",
+      "start": 22.52,
+      "end": 24.72,
+      "text": "and restores cellular energy."
+    },
+    {
+      "id": "caption-18",
+      "start": 24.72,
+      "end": 25.56,
+      "text": "Lemon."
+    },
+    {
+      "id": "caption-19",
+      "start": 25.56,
+      "end": 26.26,
+      "text": "Its vitamin C"
+    },
+    {
+      "id": "caption-20",
+      "start": 26.26,
+      "end": 28.28,
+      "text": "strengthens immune defenses."
+    },
+    {
+      "id": "caption-21",
+      "start": 28.28,
+      "end": 29.14,
+      "text": "Acerola."
+    },
+    {
+      "id": "caption-22",
+      "start": 29.14,
+      "end": 30.48,
+      "text": "Its ultra-high vitamin C"
+    },
+    {
+      "id": "caption-23",
+      "start": 30.48,
+      "end": 31.88,
+      "text": "speeds up healing."
+    },
+    {
+      "id": "caption-24",
+      "start": 31.88,
+      "end": 32.54,
+      "text": "Apple."
+    },
+    {
+      "id": "caption-25",
+      "start": 32.54,
+      "end": 34.0,
+      "text": "Its fiber balances blood sugar"
+    },
+    {
+      "id": "caption-26",
+      "start": 34.0,
+      "end": 36.26,
+      "text": "and fixes unstable energy."
+    },
+    {
+      "id": "caption-27",
+      "start": 36.26,
+      "end": 36.86,
+      "text": "Agave."
+    },
+    {
+      "id": "caption-28",
+      "start": 36.86,
+      "end": 37.78,
+      "text": "Its prebiotics restore"
+    },
+    {
+      "id": "caption-29",
+      "start": 37.78,
+      "end": 39.7,
+      "text": "healthy gut bacteria."
+    },
+    {
+      "id": "caption-30",
+      "start": 39.7,
+      "end": 40.6,
+      "text": "Cayenne pepper."
+    },
+    {
+      "id": "caption-31",
+      "start": 40.6,
+      "end": 41.82,
+      "text": "It improves oxygen delivery"
+    },
+    {
+      "id": "caption-32",
+      "start": 41.82,
+      "end": 43.28,
+      "text": "and circulation."
+    },
+    {
+      "id": "caption-33",
+      "start": 43.28,
+      "end": 44.12,
+      "text": "If you want to stay healthy"
+    },
+    {
+      "id": "caption-34",
+      "start": 44.12,
+      "end": 45.54,
+      "text": "and boost your immune system"
+    },
+    {
+      "id": "caption-35",
+      "start": 45.54,
+      "end": 47.9,
+      "text": "while maintaining stable energy levels,"
+    },
+    {
+      "id": "caption-36",
+      "start": 47.9,
+      "end": 49.62,
+      "text": "take these superfoods daily,"
+    },
+    {
+      "id": "caption-37",
+      "start": 49.62,
+      "end": 50.68,
+      "text": "or juice them all together"
+    },
+    {
+      "id": "caption-38",
+      "start": 50.68,
+      "end": 52.154146,
+      "text": "for easier consumption."
+    }
+  ]
+}

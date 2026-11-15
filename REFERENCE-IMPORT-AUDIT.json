@@ -1,6 +1,6 @@
 {
-  "imported_on": "2026-11-02",
-  "method": "Original ZIP member bytes extracted into individually browsable project folders. No media conversion, restoration or new outer ZIP for references 8-13.",
+  "imported_on": "2026-11-15",
+  "method": "Original ZIP member bytes extracted into individually browsable project folders. No media conversion, restoration or new outer ZIP for references 8-15.",
   "projects": [
     {
       "reference": 8,
@@ -6376,6 +6376,1206 @@
           "repository_path": "19-Project-13-The-Subtle-Manipulator/final-validation.json",
           "bytes": 550,
           "sha256": "b5436f93b10100649a534d4867346f4835283a942ceb0be2feeb78bbc6673451"
+        }
+      ]
+    },
+    {
+      "reference": 14,
+      "name": "Collagen-The-Hidden-Scaffold",
+      "directory": "20-Project-14-Collagen-The-Hidden-Scaffold",
+      "source_archive": "Collagen-The-Hidden-Scaffold-Editable-Project.zip",
+      "source_zip_bytes": 120593489,
+      "source_zip_sha256": "0835cb342c9025dd857202a6cab4692a62f3de166ef1c166a97b9d39ab9b62a1",
+      "source_library_file_id": "libfile_7f517909f5488191ab3a3c4bdb1942e9",
+      "library_version": 0,
+      "file_count": 107,
+      "total_original_bytes": 141872310,
+      "focus": "Tissue cutaways, collagen mesh motion and downward cane choreography.",
+      "files": [
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/DESIGN.md",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/DESIGN.md",
+          "bytes": 2498,
+          "sha256": "bbe93323bd9d009f652fbae5d23627b1051706326fcf5189c0f4f8330ab40e89"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/README.md",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/README.md",
+          "bytes": 5288,
+          "sha256": "5c854d012874980dcd2d4ee7a64f92e3dd141bc6d3e6e69ae4134b613f1a30f2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/animation-vision-board.md",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/animation-vision-board.md",
+          "bytes": 2773,
+          "sha256": "b38df9413386faf854a85d3fd3072e01ec690d1b715bf0e86b5ed1dc15c86024"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/animation.js",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/animation.js",
+          "bytes": 10608,
+          "sha256": "58e66cd46aed1a025686fb63e1cc04e77a156b8201913f3616f9aa9be55c920f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/asset-geometry.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/asset-geometry.json",
+          "bytes": 14498,
+          "sha256": "b23a2a2b6eb152963481e1727d0d2c87b6c2f94798d3f64cb2ce947c6af72ec0"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/asset-plan.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/asset-plan.json",
+          "bytes": 21725,
+          "sha256": "79798873355c0548708f566e56c278eaf234b55ffef6a3be92193275e6fad25e"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/asset-sources.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/asset-sources.json",
+          "bytes": 21725,
+          "sha256": "79798873355c0548708f566e56c278eaf234b55ffef6a3be92193275e6fad25e"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/audio/effects.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/audio/effects.wav",
+          "bytes": 14025644,
+          "sha256": "306a240b94a06f86397e0c4bc924e2ca7ebb3a27015f5bac34c4341924a8d3e4"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/audio/mix.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/audio/mix.wav",
+          "bytes": 14025702,
+          "sha256": "444e80a0b1165e9b9e771eb9bcc31b838d4ac682a969b3d194ff009d367f8f6f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/audio/narration.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/audio/narration.wav",
+          "bytes": 9282284,
+          "sha256": "a29699b66786023b1643e24b5fbb6cc9480613aae32d7464460754f22844e8bb"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/audio/original.mp3",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/audio/original.mp3",
+          "bytes": 932685,
+          "sha256": "84d82d162aff994641f359dfd6ec34268e9a61396d77bdb3cd4066c3379c7275"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/audio/original.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/audio/original.wav",
+          "bytes": 8241840,
+          "sha256": "4fe9db0156533213d5c3e8316e0f361447da0350dd87d6045760e8d1f61fbd5f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/fonts/caption-bold.ttf",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/fonts/caption-bold.ttf",
+          "bytes": 147264,
+          "sha256": "27da758f4dcac9a65abe914c13b463b42982b9909bc65713424099f4810bd1e6"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/acerola-cut.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/acerola-cut.png",
+          "bytes": 2198695,
+          "sha256": "89c307e1e0eddf283499143a9fd6191342d1147a96374a57c0ae52a78973e7d7"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/acerola.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/acerola.png",
+          "bytes": 891039,
+          "sha256": "abfe7f2ea33b380854f7b402e14c356ac6b2a40b5eab5d0d02e7520391ce448a"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/afterlife.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/afterlife.png",
+          "bytes": 1294013,
+          "sha256": "b5a0bad7b61b82d45464e9e3be35da71429bfdd290100c3f7820642f56e1b7f3"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/arm-bump.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/arm-bump.png",
+          "bytes": 975719,
+          "sha256": "290dd1465ed669b7feaed7bef92c273c3017d86928e8bb884b94cebf31a6b366"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/bioflavonoids.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/bioflavonoids.png",
+          "bytes": 1713896,
+          "sha256": "bc0603c76ed2c0a5298a79b95b67acbd1d1ef7e1e1b035f159f1bde916b16822"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/bleeding-gum.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/bleeding-gum.png",
+          "bytes": 1043134,
+          "sha256": "8f8961ff3e1edb83d900a81a8be0b05070050d78826d497efaff22e5432c83cb"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/blood-drop.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/blood-drop.png",
+          "bytes": 1056287,
+          "sha256": "18a18d168d7d79650c2efdca26be92f53ea06dc670e7c8974ea06d3b46849486"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/blood-pool.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/blood-pool.png",
+          "bytes": 2218273,
+          "sha256": "8dd69a4374deb29ed200021978a6850a1d64abea28f62ae672f4415c39345f3c"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/bruise.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/bruise.png",
+          "bytes": 1558412,
+          "sha256": "63572e907dee9b271712a5a5ff63dba601f0a45cb76763a48116ff743664b58d"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/brush-head.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/brush-head.png",
+          "bytes": 1176245,
+          "sha256": "66b5ce018af47832ee9278075a5876e957bbf9c32ea7c2bf2376d9fcf69b9ef5"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/brushing-hook.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/brushing-hook.png",
+          "bytes": 1341375,
+          "sha256": "5d44850b1c8e795e774a5c3959d3f5fd85b03a94bf721464278583abcd9fcd53"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/capillary.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/capillary.png",
+          "bytes": 1293975,
+          "sha256": "dbc7609df464c9338ef01994ea6a5870731534f100d93bddf6b4f8d63e588872"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/collagen-body.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/collagen-body.png",
+          "bytes": 1155134,
+          "sha256": "4f9fdfe70b614aabeeb4f18a1ebd5b86aa9caad2fe7d487fca78e29c4f65f04b"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/collagen-mesh.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/collagen-mesh.png",
+          "bytes": 1658233,
+          "sha256": "ea9b92eb9ad23ce5c9242359af58db361eb3b0874257613e5f6b1547b358d78e"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/collagen.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/collagen.png",
+          "bytes": 1304619,
+          "sha256": "128240ba08ea5ce3139809e9ce2145d922d8d61842c88e819a307a65ef93e045"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/crumbling-despair.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/crumbling-despair.png",
+          "bytes": 1386189,
+          "sha256": "581fb605011d694628658ece1a7e0d6465d69f045c12e3db3ea30b90aad23318"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/face-anatomy.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/face-anatomy.png",
+          "bytes": 1170823,
+          "sha256": "b8a7b11613f4a1469449588ba7f8349a229906d7c260d13f321db9a429f5b4bf"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/facial-mesh.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/facial-mesh.png",
+          "bytes": 1674385,
+          "sha256": "d6593117edd9c498a549402dd7103216e70be30cf2d2626a22e1b600fa7aaa76"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/fibroblast.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/fibroblast.png",
+          "bytes": 1056570,
+          "sha256": "f737919db670e6116bf39458de49b758eec1a17fa5fee4db5e7fadf27f6b12fc"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/fine-lines.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/fine-lines.png",
+          "bytes": 1506666,
+          "sha256": "45f85e8e0d009fd68761a0bac75e5f804005ae14bd46756d80e600ed5c4167f1"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/glue-bottle.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/glue-bottle.png",
+          "bytes": 1312218,
+          "sha256": "a33c920ef65d82bc2216c49db00664ace62a74a9d395eca2db8e52b0af8910c6"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/guide-diagonal.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/guide-diagonal.png",
+          "bytes": 1237515,
+          "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/guide-downward.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/guide-downward.png",
+          "bytes": 1238243,
+          "sha256": "fc777304961e42b780b454ebdc2fa7ed939efe48ef99f2cded165be056b22b57"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/guide-tilted.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/guide-tilted.png",
+          "bytes": 1262203,
+          "sha256": "f3181fe8d0e4e67535d2ec5cf3765a534a143869a58f2c56638475b1a7cc47ac"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/healthy-brushing.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/healthy-brushing.png",
+          "bytes": 1270974,
+          "sha256": "45ea58f303cc64b5cfcabf6f8f8d2f1a6bc3adce0a06cd03ac0a03175e69a419"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/healthy-cell.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/healthy-cell.png",
+          "bytes": 1366321,
+          "sha256": "6bf96c9289a00aca37f8aab88cd20cee7168040c0532110090a4f97393551df9"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/immune-cell.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/immune-cell.png",
+          "bytes": 1380827,
+          "sha256": "70b982e313837d0f614a3141bf3e6af918e09421a65c34ff21587d5686ec9e49"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/mouth-section.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/mouth-section.png",
+          "bytes": 1592203,
+          "sha256": "62a419633187f1a5fe15076193c8f5cd020b1352d3af4f1726d2e3ebb0e28660"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/peptides.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/peptides.png",
+          "bytes": 728845,
+          "sha256": "b926a818b3c41159abc00cbca7b84267b1425cde8ba07649b0ffafd8734850c1"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/red-cell.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/red-cell.png",
+          "bytes": 1354005,
+          "sha256": "de27e3b2ced18ba789b8c34d596ee88848ec58d4a040ae983706f2156a3bd5e6"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/reinforced-vessel.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/reinforced-vessel.png",
+          "bytes": 1575053,
+          "sha256": "d92ef3e1dd3aa667b9ecaf1a5f04bb67dd695a0521876c7fcc4d8ed45a64937c"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/relax.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/relax.png",
+          "bytes": 1310643,
+          "sha256": "d0e1c9681ac08ce767f2336cf39a9c9bb4e483d5ab892fc15009ed58b6fd6370"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/repair-cell.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/repair-cell.png",
+          "bytes": 1453051,
+          "sha256": "261d840a43dc0302a9399b17c84da53539bb6372c242a0def7438e4f0f79ba06"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/ruptured-vessel.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/ruptured-vessel.png",
+          "bytes": 1555790,
+          "sha256": "58e35f632167bc64348caf4f2a59c535f76faeeba57852fda12f8916a4c49f78"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/sagging-face.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/sagging-face.png",
+          "bytes": 718195,
+          "sha256": "7f1c2d9dfb1c1879ad54ee0e5c5b9537d04fec45f5fc38879b8a97a5d09ea0a6"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/shield.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/shield.png",
+          "bytes": 817524,
+          "sha256": "a99c98df5aca27c5a3887ab187ef2db8b61df7273df8a56108806a324696746d"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/skin-section.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/skin-section.png",
+          "bytes": 1404768,
+          "sha256": "693a53924f7e7a88248e1814a463a651d04e57ccfeedc455e3fe9b67e22feb3f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/skin-tight-face.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/skin-tight-face.png",
+          "bytes": 802895,
+          "sha256": "bcef69e5d85621246a74502d4cac572a5fed68e6b1ca275627439369e68c42cd"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/spongy-gum.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/spongy-gum.png",
+          "bytes": 1693429,
+          "sha256": "215f40a8c8089c411914c90477ab408f83fab7cc3e8baecb714cccf2ae839abc"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/surface-vessel.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/surface-vessel.png",
+          "bytes": 1162476,
+          "sha256": "7b46f9f8e8b8c14eb76d3a0e0fc658b09eef1d9fc32d1bc01f4e71a0bd871dc1"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/tooth.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/tooth.png",
+          "bytes": 857070,
+          "sha256": "6506ac4336e498bad734a339f9f0bda03a0c96fdbed03cb758d3b60dfed763a9"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/vessel-sleeve.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/vessel-sleeve.png",
+          "bytes": 1441493,
+          "sha256": "6eceb8959de60a3e76f040a96b5d6c09e311a790ce56f302f68df0a449abe99f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/vitamin-c.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/vitamin-c.png",
+          "bytes": 707958,
+          "sha256": "ae107294504d4419386db5737a729d028ad8f5cf1fd4b4adc79fb98055b68b76"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/weak-gum-scaffold.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/weak-gum-scaffold.png",
+          "bytes": 2023204,
+          "sha256": "e9b1a24488e0e4c42ee7ae167912c47d53d8eac0969674c9be3fe10e451986e8"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/graphics/worried.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/graphics/worried.png",
+          "bytes": 1357212,
+          "sha256": "f7fa032f14ca61babcc545e9b34a90b362a8a1450e12702050cdb4394f466565"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/mesh-displacement.svg",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/mesh-displacement.svg",
+          "bytes": 318,
+          "sha256": "ae8df0e4496dfba3522d3307ec15b9d75216bd15648039891d8b2df10c1de7af"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/A02_Slap_Clap_Reverb_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/A02_Slap_Clap_Reverb_01.wav",
+          "bytes": 371046,
+          "sha256": "98a4c218efa5011d50525bcca9246bbbe609b0d480fbd49ab25e3d7acdbdfed2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/A04_Rising_Digital_Boing_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/A04_Rising_Digital_Boing_01.wav",
+          "bytes": 168294,
+          "sha256": "6a60553d401fa07dc10722406c91ab3173b1b08e5739f1e3a2db10538b42e97e"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+          "bytes": 82182,
+          "sha256": "c41ab00bbd9df6720dbb61cefe98f59535f71145459cc54c205cf61b8b2d9d7c"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B02_Dry_Shutter_Click_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B02_Dry_Shutter_Click_01.wav",
+          "bytes": 89958,
+          "sha256": "181659ac2b54a24cd8763cef976f10c860e30d8ed54aca5bdcd4ff6abd0fade8"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B06_Soft_Air_Brush_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B06_Soft_Air_Brush_01.wav",
+          "bytes": 143814,
+          "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+          "bytes": 68934,
+          "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B15_Rounded_Plop_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B15_Rounded_Plop_01.wav",
+          "bytes": 98598,
+          "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B19b_Metallic_Ting_Ring_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B19b_Metallic_Ting_Ring_01.wav",
+          "bytes": 472710,
+          "sha256": "119e22822431b72e13a1e1f9576427e3fb037a9868054e01a07b35e85776c5e9"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+          "bytes": 155622,
+          "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+          "bytes": 335046,
+          "sha256": "1b08a84c261a1dbafd4964edf977d02f15ab53c69804f6b6e4b69782ab514cce"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B27_Dry_Double_Tick_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B27_Dry_Double_Tick_01.wav",
+          "bytes": 87942,
+          "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/B31_Swiping_Whoosh_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/B31_Swiping_Whoosh_01.wav",
+          "bytes": 260742,
+          "sha256": "d652161774c8419aa204602637e4ec64fe653f40e6dba915320e825d4f36f70c"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C08_Bubble_Plop_05.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C08_Bubble_Plop_05.wav",
+          "bytes": 66918,
+          "sha256": "08039b619c44d4f4d6b9551fb96c6670b1149fa3d1b3ed8ae20a63dce0dbfc30"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C09_Liquid_Boing_Plop_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C09_Liquid_Boing_Plop_01.wav",
+          "bytes": 367590,
+          "sha256": "cb8394e49fb522f74121ff17c068911156b104dd04e730b162944dc214ff5c54"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C10_Short_Cartoon_Plop_Swoop_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C10_Short_Cartoon_Plop_Swoop_01.wav",
+          "bytes": 87078,
+          "sha256": "574663669d88ccb3360d2853cd613ca188dcc2320b2ecac170ea87eaab8cc52b"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C14_Success_Notification_Blip_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C14_Success_Notification_Blip_01.wav",
+          "bytes": 267654,
+          "sha256": "4b160779a193fe9b0e2897cda9cc4dbb25018b8c98ae7f0ace0b03b3e482ca8b"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C19_Cartoon_Pitch_Rise_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C19_Cartoon_Pitch_Rise_01.wav",
+          "bytes": 146118,
+          "sha256": "099b705cfc9129c9fe09631e19036f311de3be3667303325272147493f80b780"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C20_Dry_Crack_Snap_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C20_Dry_Crack_Snap_01.wav",
+          "bytes": 172326,
+          "sha256": "b898ae98e91203488dba0d6620e3326c79b120a290193f0439e5c5e7eb74a0cb"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/C22_Low_to_High_Boing_01.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/C22_Low_to_High_Boing_01.wav",
+          "bytes": 161094,
+          "sha256": "3da5237a324743311028732287342b1ba203ea29a28625bbd3ae3cf74c00cda8"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+          "bytes": 123942,
+          "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/assets/vendor/gsap.min.js",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/assets/vendor/gsap.min.js",
+          "bytes": 72927,
+          "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/audio-edits.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/audio-edits.json",
+          "bytes": 5193,
+          "sha256": "23b1f379346e5f51609b2981a2a577d25f56a442dad1e288fb009a9626e946b2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/build.py",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/build.py",
+          "bytes": 10857,
+          "sha256": "5b0b0b38eca87cef5cddfb4cf67542d8d63c3b2023a83b7ed2513c38300e5df2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/captions.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/captions.json",
+          "bytes": 3645,
+          "sha256": "aaebdf6e50d2cbff7858e8b62ba6957344ebdd8df2f61e32cd3fccd968861014"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/generation-prompts.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/generation-prompts.json",
+          "bytes": 14848,
+          "sha256": "7f8d08d0818e65c70e45ac309794c4cf8deae8cae18c1b7efb5747fcd2d2dbe2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/index.html",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/index.html",
+          "bytes": 67379,
+          "sha256": "4d0eab39ada1161adb1dd24448dac59003625d56c64d042404869c9bba162947"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/instructor-geometry.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/instructor-geometry.json",
+          "bytes": 9531,
+          "sha256": "2bd1cdd04216fd50084d8f50efdef622c7e1b54844ae8ace219cd200caee7a84"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/mix_audio.py",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/mix_audio.py",
+          "bytes": 1803,
+          "sha256": "8f7c96e0aa2ba94f25b94f8a449285b9b971dc5e603f1bea06a3d958701fcb90"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/package-lock.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/package-lock.json",
+          "bytes": 92670,
+          "sha256": "f4f6644dd7b77dc35831353e44f070ee0f615772f0030dcc4bd3e7d5179b4999"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/package.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/package.json",
+          "bytes": 389,
+          "sha256": "2b28a80a11f94651412450ccddda32a603062b7ff31a31a380c74fb63c841bca"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/package_project.py",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/package_project.py",
+          "bytes": 964,
+          "sha256": "44b1d73d56c11a1ed5be23d219637f3d4d0252091abb407b6846d15b9ebab81d"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/prepare_audio.py",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/prepare_audio.py",
+          "bytes": 560,
+          "sha256": "145e7470bd3319df09a6f5f3f5bdeaf1baa15a186990a7b3059451170ab77107"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/references/A-science-host.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/references/A-science-host.png",
+          "bytes": 1283307,
+          "sha256": "6ebe61df1a22c39fdf474665dcda38a28fd6667e434f607a88e4271e02080ce2"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/references/D-casual-watcher.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/references/D-casual-watcher.png",
+          "bytes": 1352171,
+          "sha256": "025e69accde4930a286a9e580bcb74deb22da7892b25303e6aa5651c0bb7a57b"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/references/red-zone-canvas.png",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/references/red-zone-canvas.png",
+          "bytes": 537660,
+          "sha256": "7f6ae94bf0abf770b5b36c3a4c14a94b14c1f7d80c1dba390510c9a05c04046b"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/references/workflow.md",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/references/workflow.md",
+          "bytes": 135450,
+          "sha256": "dabb5080844dff6450d4f219477b1d2262971b7663304880ffe3b18a2648f8de"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/render-manifest.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/render-manifest.json",
+          "bytes": 1737,
+          "sha256": "bc9ecd1c4f1609411cfaa0c25000f1fca22b3722fbf89f8e7e8ffdf9712b9586"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/render.mjs",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/render.mjs",
+          "bytes": 4067,
+          "sha256": "d95808fe4ec4f445eefb617ad3354299e7b25365463ac1ac592ae5502d98695f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/renders/Collagen-The-Hidden-Scaffold.mp4",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/renders/Collagen-The-Hidden-Scaffold.mp4",
+          "bytes": 13803204,
+          "sha256": "fcfbc3e4d5d603ebbde145ae5e346ae231854bfc49256972b76564a3aa93ce1a"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/renders/Initial-Render.mp4",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/renders/Initial-Render.mp4",
+          "bytes": 14631342,
+          "sha256": "decb891dd3d50123533b6be5798c1ec192f55a79b65cad16a8677962e917f62d"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/requirements.txt",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/requirements.txt",
+          "bytes": 29,
+          "sha256": "9ab6fbf124cab9eaab3a49aca0d1495a6ca4590458e660592d785cf4bfbb6243"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/rigging.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/rigging.json",
+          "bytes": 1590,
+          "sha256": "6745d809dd740b48182b042eccbaa2379291e71d9994465d0608cfc5ae69b8e4"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/script.txt",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/script.txt",
+          "bytes": 871,
+          "sha256": "11bf3ac325880c9485eac88234dcf34db0f7d18edb4aa7df2932c441d790701a"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/sound-cues.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/sound-cues.json",
+          "bytes": 16309,
+          "sha256": "2f37703026e610f863920c6c4f348642d98469fb8841cbc991bb03ef525a596d"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/sound-sources.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/sound-sources.json",
+          "bytes": 16101,
+          "sha256": "e6866d59fba38ade97a3e417e4f2764e92d2e535f0af875d38acdc6897e4fb0f"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/storyboard.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/storyboard.json",
+          "bytes": 30441,
+          "sha256": "a8a878155d513efbb818545c297ba6752428f74a472279ee150b9272d94a9888"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/transcript.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/transcript.json",
+          "bytes": 1968,
+          "sha256": "a4914dcc1492bccafab3249e3ffa39284e0fce4b2d030e6b523fb83cf9a8ffbf"
+        },
+        {
+          "source_member": "Collagen-The-Hidden-Scaffold/words.json",
+          "repository_path": "20-Project-14-Collagen-The-Hidden-Scaffold/words.json",
+          "bytes": 15040,
+          "sha256": "676f2d2357d816aaca83f0f53f951f6a600c3f8f3b05de6b6968cb9e368e0de9"
+        }
+      ]
+    },
+    {
+      "reference": 15,
+      "name": "Superfoods-Cellular-Energy",
+      "directory": "21-Project-15-Superfoods-Cellular-Energy",
+      "source_archive": "Superfoods-Cellular-Energy-Editable-Project.zip",
+      "source_zip_bytes": 75482117,
+      "source_zip_sha256": "c7eaed3e4c840cc398dd5c5d51899390f5673a616bb5d0871e3b908defe21ffa",
+      "source_library_file_id": "libfile_da24469eec588191878af9d864a4096d",
+      "library_version": 0,
+      "file_count": 88,
+      "total_original_bytes": 100639722,
+      "focus": "Cellular energy mechanisms, feature-anchored emergence and phrase-timed motion.",
+      "files": [
+        {
+          "source_member": "Superfoods-Cellular-Energy/ANIMATION-VISION-BOARD.md",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/ANIMATION-VISION-BOARD.md",
+          "bytes": 8428,
+          "sha256": "7a540edb46338aefc39b136bce681c3d515e94345d4c52a21fdd1e9af97e701a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/DESIGN.md",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/DESIGN.md",
+          "bytes": 1400,
+          "sha256": "60ee3d511a2443c44ac0cf053a2b58d931341416845aadce13dc1b6f6fd525bd"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/README.md",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/README.md",
+          "bytes": 4231,
+          "sha256": "e0f404c5cdc8fc881bdb9c2f94834413c175c5e05c81adf52f7f3f93797bcb05"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/SCIENCE-AND-SOURCES.md",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/SCIENCE-AND-SOURCES.md",
+          "bytes": 1979,
+          "sha256": "06d10f8a32f2cccabe54cfa9288ba55a7018b9157e83ce52c1a4f39bc42357fe"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/SFX-CREDITS.md",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/SFX-CREDITS.md",
+          "bytes": 484,
+          "sha256": "1000c47107a014d2626040daf783499fe71d71c13958c950cb12c681694ab0ff"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/animation.js",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/animation.js",
+          "bytes": 6350,
+          "sha256": "669082071af45958d74a4a02c12acb24515b4b52d0aac7ae8b79384f9681babf"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/asset-inventory.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/asset-inventory.json",
+          "bytes": 23444,
+          "sha256": "88797f76fef2a2cda9b30931135419cb8248180934f2e878aff95cdfcae9bce2"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/asset-plan.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/asset-plan.json",
+          "bytes": 18985,
+          "sha256": "be10363d9ed85933ee73c2d89a56aee016150103af43a5744a8602b977db121c"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/fonts/caption-bold.ttf",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/fonts/caption-bold.ttf",
+          "bytes": 147264,
+          "sha256": "27da758f4dcac9a65abe914c13b463b42982b9909bc65713424099f4810bd1e6"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/acerola.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/acerola.png",
+          "bytes": 891039,
+          "sha256": "abfe7f2ea33b380854f7b402e14c356ac6b2a40b5eab5d0d02e7520391ce448a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/agave.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/agave.png",
+          "bytes": 1446042,
+          "sha256": "3f7d31cfa621e00c3a0306067d9e4839b12563e3bcc36ca8f06c621bcbafcff3"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/apple.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/apple.png",
+          "bytes": 1084602,
+          "sha256": "51fd907aeb376c359421ac3a84f64ee0b0208af31da4a63d77b77dab5755416d"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/cayenne.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/cayenne.png",
+          "bytes": 951710,
+          "sha256": "57c784bd59f0ab61191d38824f1bfbcb79413dbf04bd42abb706bd5ed7ce5bf8"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/circulation-restored.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/circulation-restored.png",
+          "bytes": 1309407,
+          "sha256": "8b9dc4d15395fd43ec86e744deeb0a4b5a4c2772c04461f637347ae2ef2de53a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/daily-calendar.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/daily-calendar.png",
+          "bytes": 1357474,
+          "sha256": "43f31e0a05bac9d600c34c50923d271f2c15455fd1ea344844bff2a8b0b67998"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/decisive-host.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/decisive-host.png",
+          "bytes": 1274510,
+          "sha256": "8510237279b5504f670af8ce04e2465c9e7c465afde6574181418759f34f6512"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/drinking-hero.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/drinking-hero.png",
+          "bytes": 1309599,
+          "sha256": "d7248ac7e2ece9a06e4519b1b777dc8793e413553cec8b66355a2d7d17acd16a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/exhausted.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/exhausted.png",
+          "bytes": 1296885,
+          "sha256": "9f9c7ca3706a1ed706a5fd5dbd6665cab08324ff4422a56f20a10f01a1ec547e"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/fiber.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/fiber.png",
+          "bytes": 1379519,
+          "sha256": "7196ac686438878c9674494251e0c324d3baf19090d0ab9cbed12dfa78893176"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/focus.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/focus.png",
+          "bytes": 1340761,
+          "sha256": "d757ca58c0455eafc04def338cb622a3ba0e704e635e5519379ee0f9660a9759"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/ginger.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/ginger.png",
+          "bytes": 1537416,
+          "sha256": "de16164dff788aeed9ba7c24def3d57c9b5264bb8891525cb47a16f0f757fd5d"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/glucose.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/glucose.png",
+          "bytes": 759516,
+          "sha256": "cb66deb3fa834582d01dd6ec9092484bc5de6d3ab0d17224d589a6f1ae2006ee"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/gut-colony.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/gut-colony.png",
+          "bytes": 1842557,
+          "sha256": "829079538b4124d678195812c44fbe2be35e44b9d9f5e3c95fea935ae1f16625"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/healing-tissue.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/healing-tissue.png",
+          "bytes": 1222772,
+          "sha256": "0d0720e92973f0ab531fd2b75edaade61aa4e1a50a645e116ef57c699ed53add"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/healthy-hero.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/healthy-hero.png",
+          "bytes": 1331725,
+          "sha256": "9312245808ef200d3a455ddee850237e891af55881a6898c1fdc989263770858"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/immune-defense.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/immune-defense.png",
+          "bytes": 1628427,
+          "sha256": "874e2d3713956a2d34d5ea881b28b58e3bdd4cb293e101e716191c7bb2f5f218"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/ingredient-tray.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/ingredient-tray.png",
+          "bytes": 1573532,
+          "sha256": "9c76c5c6b33655634f5e9b277a5268dfb7f1445290f1b2aaeb99cdd8414cf274"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/instructor-diagonal.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/instructor-diagonal.png",
+          "bytes": 1237515,
+          "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/juicer.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/juicer.png",
+          "bytes": 1349856,
+          "sha256": "7fae824b9a7be18143d91ecce4e551db52be6d408e8eea53ac77a4edd11aadb4"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/lazy-accusation.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/lazy-accusation.png",
+          "bytes": 1390248,
+          "sha256": "ca85eca0c39c79ba0b3db6aad6a52d05e9969eeca5d059c42ee2b532b1d4164b"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/lemon.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/lemon.png",
+          "bytes": 1330771,
+          "sha256": "61e6976d0523d6530f70ebc51cae07fd3b4c5e564fe257567119c214c5b84403"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/mitochondrion-active.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/mitochondrion-active.png",
+          "bytes": 1458147,
+          "sha256": "84fdfb0d6e87e8b5c9ba295cd481e8013cedc0478976a9e1ae6db3bf7fa910ef"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/mitochondrion-low.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/mitochondrion-low.png",
+          "bytes": 1410327,
+          "sha256": "14e8e42d17af978f913831ba5846086bc51dd68c6a241c0ed44bd0f28ef39298"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/morning-clock.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/morning-clock.png",
+          "bytes": 825743,
+          "sha256": "8f491009bb57cb99cebed0c18edf6d82cdc5fe6d46cddd7090e285e954d6d040"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/not-lazy.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/not-lazy.png",
+          "bytes": 1348531,
+          "sha256": "9281f51fb065e571395452e4db90355fb1cf3fed4502c414cfdd0b6b315b50a0"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/oxygen-delivery.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/oxygen-delivery.png",
+          "bytes": 1187417,
+          "sha256": "ffd05b6fe6d2e6345499b74695ac8c129489b55c051ae5e0c7d91ecbdcd14e2e"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/poor-circulation.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/poor-circulation.png",
+          "bytes": 1234808,
+          "sha256": "cf73b0763bf7f7d9198bc1146d4e815800b375e9e5cc91a1cef30fd37dd5cf6c"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/prebiotic.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/prebiotic.png",
+          "bytes": 1230977,
+          "sha256": "573ef494b8f9274c3a639b167e03baf9f310cf19ecbf6ee751d293815d543103"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/protected-hero.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/protected-hero.png",
+          "bytes": 1388953,
+          "sha256": "6ff998568b207145ce753493d2e3003274b0c2ca1841e6ac64604931d762ccf4"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/stable-energy.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/stable-energy.png",
+          "bytes": 769532,
+          "sha256": "6e6e31d2a5824029c3f11192af4f246ed39c2ea020d07e290f102ca34a14401e"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/stress.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/stress.png",
+          "bytes": 1058534,
+          "sha256": "aaf46adc4d230195804e36502a40f4d0292fffb76ce3df9ea75cd551cedfaf10"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/tired.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/tired.png",
+          "bytes": 1163510,
+          "sha256": "09d445cec8e9e5ea7e8498cbe151a6b6f4a0eb2dd35886e9c0b3d073e985a680"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/underperforming-body.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/underperforming-body.png",
+          "bytes": 1206222,
+          "sha256": "0c2931e871ed3fb565347befcefc645017f0b98b1f72a6e7249e968e42da542a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/vitamin-c.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/vitamin-c.png",
+          "bytes": 733367,
+          "sha256": "653301491cf2a07e811131bc1bba8701063631160002fca957c6503bb26f8b00"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/weak-cell.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/weak-cell.png",
+          "bytes": 1222751,
+          "sha256": "cb7b76770f82887f9283d1e3dcc1a274b9412e92cad66af4d39942c6228181ce"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/weak-energy.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/weak-energy.png",
+          "bytes": 951244,
+          "sha256": "a180bfe774d1810d132f9c9dc26989f0fa540067c2d54b4f752fec069b6f16d4"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/graphics/weak-immunity.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/graphics/weak-immunity.png",
+          "bytes": 1099133,
+          "sha256": "af9ec8bd974218db457bf7c19a9693cf742ea5bc2466af4a37811fa427e8d841"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/A-science-host.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/A-science-host.png",
+          "bytes": 1283307,
+          "sha256": "6ebe61df1a22c39fdf474665dcda38a28fd6667e434f607a88e4271e02080ce2"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/D-casual-watcher.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/D-casual-watcher.png",
+          "bytes": 1352171,
+          "sha256": "025e69accde4930a286a9e580bcb74deb22da7892b25303e6aa5651c0bb7a57b"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/ascorbic-acid-structure.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/ascorbic-acid-structure.png",
+          "bytes": 2828,
+          "sha256": "b2fa1a57592143a4785cd7436f1c3fdaf4a2856fb74820ebf9e0fe3ef95bf4ae"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/glucose-structure.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/glucose-structure.png",
+          "bytes": 2291,
+          "sha256": "406dffe11779744e0e2b13aadd528f36626961d323c8f6422f12a7de877be848"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/red-zone-canvas.png",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/red-zone-canvas.png",
+          "bytes": 537660,
+          "sha256": "7f6ae94bf0abf770b5b36c3a4c14a94b14c1f7d80c1dba390510c9a05c04046b"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/references/sfx-manifest.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/references/sfx-manifest.json",
+          "bytes": 59173,
+          "sha256": "c97b70b7f31a7b382a5c5f9de35f0d818a7910283e3796fc4e6e9a5b102839ac"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+          "bytes": 82182,
+          "sha256": "c41ab00bbd9df6720dbb61cefe98f59535f71145459cc54c205cf61b8b2d9d7c"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B02_Dry_Shutter_Click_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B02_Dry_Shutter_Click_01.wav",
+          "bytes": 89958,
+          "sha256": "181659ac2b54a24cd8763cef976f10c860e30d8ed54aca5bdcd4ff6abd0fade8"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B06_Soft_Air_Brush_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B06_Soft_Air_Brush_01.wav",
+          "bytes": 143814,
+          "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+          "bytes": 68934,
+          "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B15_Rounded_Plop_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B15_Rounded_Plop_01.wav",
+          "bytes": 98598,
+          "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B19b_Metallic_Ting_Ring_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B19b_Metallic_Ting_Ring_01.wav",
+          "bytes": 472710,
+          "sha256": "119e22822431b72e13a1e1f9576427e3fb037a9868054e01a07b35e85776c5e9"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+          "bytes": 155622,
+          "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B27_Dry_Double_Tick_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B27_Dry_Double_Tick_01.wav",
+          "bytes": 87942,
+          "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/B31_Swiping_Whoosh_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/B31_Swiping_Whoosh_01.wav",
+          "bytes": 260742,
+          "sha256": "d652161774c8419aa204602637e4ec64fe653f40e6dba915320e825d4f36f70c"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/C01_Gear_Ratchet_Crank_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/C01_Gear_Ratchet_Crank_01.wav",
+          "bytes": 699654,
+          "sha256": "0181a98e556d7678df0027b1250844f8836f1cf5198f4c2aaeaba3181ae70d44"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/C14_Success_Notification_Blip_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/C14_Success_Notification_Blip_01.wav",
+          "bytes": 267654,
+          "sha256": "4b160779a193fe9b0e2897cda9cc4dbb25018b8c98ae7f0ace0b03b3e482ca8b"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/C18_Record_Scratch_Rewind_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/C18_Record_Scratch_Rewind_01.wav",
+          "bytes": 385158,
+          "sha256": "5ae8fff924af70a7e30281a003a96a6876827576b5357e52b410e3e976400d65"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/C20_Dry_Crack_Snap_01.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/C20_Dry_Crack_Snap_01.wav",
+          "bytes": 172326,
+          "sha256": "b898ae98e91203488dba0d6620e3326c79b120a290193f0439e5c5e7eb74a0cb"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+          "bytes": 123942,
+          "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/assets/vendor/gsap.min.js",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/assets/vendor/gsap.min.js",
+          "bytes": 72927,
+          "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/audio-edits.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/audio-edits.json",
+          "bytes": 21195,
+          "sha256": "bc81ca50c9acdddf81ec0e523cbe8d0e3f8d7c8a7e39a5bbbc917e9f5c609242"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/audio/effects.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/audio/effects.wav",
+          "bytes": 20352058,
+          "sha256": "d8fff73a3765f26f1c41b03158c8d7b8ec9092b9a288eaa07abe8d215fbb89c5"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/audio/mix.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/audio/mix.wav",
+          "bytes": 15264102,
+          "sha256": "870ca3cf2e8abe746ae510030db8eef158db86f1c88aa468c34d1d5206a2e84f"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/audio/narration.wav",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/audio/narration.wav",
+          "bytes": 10013640,
+          "sha256": "aaa0afb03b655e413235ee072d1a47e83f2a788208ca0c15229221059869fdcd"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/audio/original.mp3",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/audio/original.mp3",
+          "bytes": 986602,
+          "sha256": "874626cb42d201593dec7378fe3e35e83766755acb6d3fac34f0fd629c00b173"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/build.py",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/build.py",
+          "bytes": 7410,
+          "sha256": "907e48ad50f0978b0b527f395d277cb1d95593bec40b2d154d8d7323e1e07880"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/captions.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/captions.json",
+          "bytes": 4157,
+          "sha256": "524cdfca7829b38bff7351d4488183dfa22333736391737b680d6225d1bb65b3"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/index.html",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/index.html",
+          "bytes": 48767,
+          "sha256": "ccd4cf67950df320140ffc389ec02b97e8afb3052c0bca0d10d5b099d199a621"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/mix_audio.py",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/mix_audio.py",
+          "bytes": 4913,
+          "sha256": "2ff65fe79b37db00125832a516dc491922be7ca913b40df8b6d3ddeece406630"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/package-lock.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/package-lock.json",
+          "bytes": 92358,
+          "sha256": "c9bf36f4163867f89d489daa11cde36cdf7a5234fe0ba20b7e2ab92305766eb2"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/package.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/package.json",
+          "bytes": 285,
+          "sha256": "e4aec6f731f1aabf6b752d63458a9b0e4f74a30f574ce5f450640a309d9dea9a"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/render.mjs",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/render.mjs",
+          "bytes": 2418,
+          "sha256": "bd90ee9255164577a058b62b3e7d2f7d86773aeffa2f3e5b8013dc380804188d"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/requirements.txt",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/requirements.txt",
+          "bytes": 36,
+          "sha256": "bb39c46a0b02d4a13eead7b1e36f95b57f9f7bc44e83683586553942f5100f6b"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/rig-components.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/rig-components.json",
+          "bytes": 2152,
+          "sha256": "a3b538864139a98f8a0d55ec750f517e93d6b9b52a3a0b74be07b18d83e41741"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/rig-plan.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/rig-plan.json",
+          "bytes": 1493,
+          "sha256": "ca2ef7be0cbb7aa55792f107ceaa2739ea362acda6686a2560e0380556529c1f"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/script.txt",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/script.txt",
+          "bytes": 865,
+          "sha256": "7954cc8ec1fd1a83c1a6368a8c80f46a6f4eaf72dc947a8ea0b423762f98d659"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/sound-cues.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/sound-cues.json",
+          "bytes": 12520,
+          "sha256": "cf404270b3a74fbf51479ae5d6a5b737f7c4bbed26c4d505cde970f22226a9bf"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/storyboard-built.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/storyboard-built.json",
+          "bytes": 25268,
+          "sha256": "d612151765e059ee06b3cc2291527e2a4ec1bf4ac63577669d04d695af3f56d8"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/storyboard.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/storyboard.json",
+          "bytes": 17775,
+          "sha256": "d6e1e2d37e8a9a00dfe5d477011a62e405225ef35c233959f56ed98bf2129e49"
+        },
+        {
+          "source_member": "Superfoods-Cellular-Energy/words.json",
+          "repository_path": "21-Project-15-Superfoods-Cellular-Energy/words.json",
+          "bytes": 14471,
+          "sha256": "e28580136b10682c98ffe72ac086e2cb5cc4fee6e10560ebbbc4dd5bd5daf6a4"
         }
       ]
     }

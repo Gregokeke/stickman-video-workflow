@@ -1,0 +1,31 @@
+{
+  "title": "Collagen \u2014 The Hidden Scaffold",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1461,
+  "duration": 48.7,
+  "narration_duration": 48.345,
+  "removed_seconds": 8.889291666666667,
+  "principal_illustrations": 42,
+  "new_illustrations": 30,
+  "reused_illustrations": 12,
+  "source_hashes": {
+    "index.html": "4d0eab39ada1161adb1dd24448dac59003625d56c64d042404869c9bba162947",
+    "animation.js": "58e66cd46aed1a025686fb63e1cc04e77a156b8201913f3616f9aa9be55c920f",
+    "build.py": "5b0b0b38eca87cef5cddfb4cf67542d8d63c3b2023a83b7ed2513c38300e5df2",
+    "storyboard.json": "a8a878155d513efbb818545c297ba6752428f74a472279ee150b9272d94a9888",
+    "words.json": "676f2d2357d816aaca83f0f53f951f6a600c3f8f3b05de6b6968cb9e368e0de9",
+    "audio-edits.json": "23b1f379346e5f51609b2981a2a577d25f56a442dad1e288fb009a9626e946b2",
+    "assets/audio/narration.wav": "a29699b66786023b1643e24b5fbb6cc9480613aae32d7464460754f22844e8bb",
+    "assets/audio/mix.wav": "444e80a0b1165e9b9e771eb9bcc31b838d4ac682a969b3d194ff009d367f8f6f",
+    "assets/mesh-displacement.svg": "ae8df0e4496dfba3522d3307ec15b9d75216bd15648039891d8b2df10c1de7af",
+    "rigging.json": "6745d809dd740b48182b042eccbaa2379291e71d9994465d0608cfc5ae69b8e4"
+  },
+  "renders": {
+    "Initial-Render.mp4": "decb891dd3d50123533b6be5798c1ec192f55a79b65cad16a8677962e917f62d",
+    "Collagen-The-Hidden-Scaffold.mp4": "fcfbc3e4d5d603ebbde145ae5e346ae231854bfc49256972b76564a3aa93ce1a"
+  },
+  "revision": "Presenter coverage and despair/crumbling ending",
+  "final_encode_status": "Completed revised final: full decode passed,1461frames at1080x1920/30fps/48.7s;61encoded frames visually rechecked across37presenter targets, worker boundary and closing sequence."
+}

@@ -23,8 +23,12 @@ def main():
    bad=z.testzip()
    if bad:errors.append('Corrupt ZIP member: '+str(p)+' / '+bad)
  pairs=json.loads((R/'PROJECT-RENDERS-INDEX.json').read_text())
- if sorted(i['reference'] for i in pairs)!=list(range(1,m['reference_projects']+1)):errors.append('Expected all numbered project renders')
+ if sorted(i['reference'] for i in pairs)!=list(range(1,m['reference_projects']+1)):errors.append('Expected all numbered project entries')
  for i in pairs:
+  if i.get('render_status')=='source_only':
+   if i.get('layout')!='expanded' or i.get('render_path') or not (R/i['source_directory']/'README.md').is_file():
+    errors.append('Invalid source-only reference entry: '+str(i['reference']))
+   continue
   if i.get('layout')=='expanded':
    p=R/i['render_path']
    if not p.is_file() or p.stat().st_size!=i['render_size'] or sha(p)!=i['sha256']:errors.append('Expanded render mismatch: '+str(i['reference']))
@@ -68,6 +72,7 @@ def main():
   if item.get('browsable_render') and sha(R/item['browsable_render'])!=item['sha256']:errors.append('Browsable video changed: '+str(item['reference']))
  if (R/'04-Workflow-and-Animation/Stickman Animations Workflow.md').exists():errors.append('Duplicate standalone workflow')
  if errors:print('\n'.join(errors),file=sys.stderr);return 1
- print(f"Verified {len(m['files'])} files, {len(archives)} ZIPs, {len(pairs)} project renders and {imported} new-project members, {browsable_count} original-seven members and {restored_count} restored assets.")
+ render_count=sum(i.get('render_status')!='source_only' for i in pairs)
+ print(f"Verified {len(m['files'])} files, {len(archives)} ZIPs, {len(pairs)} references ({render_count} project renders) and {imported} new-project members, {browsable_count} original-seven members and {restored_count} restored assets.")
  return 0
 if __name__=='__main__':raise SystemExit(main())

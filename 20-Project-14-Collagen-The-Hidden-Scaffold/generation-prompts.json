@@ -1,0 +1,282 @@
+[
+  {
+    "id": "brushing-hook",
+    "prompt": "Expressive A/D haired red male leaning over a white pedestal sink, toothbrush held naturally at mouth, widened worried eyes looking down at two small red blood specks in basin. Three-quarter view, full character and complete basin. No mirror/tap water stream/background.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-266da645-ef59-40bf-95f0-fd305665a56f.png"
+  },
+  {
+    "id": "blood-drop",
+    "prompt": "One dimensional glossy saturated red blood droplet, rounded teardrop, no face or text.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-2a6c37dd-daff-4fc3-afec-6de12e0424e9.png"
+  },
+  {
+    "id": "tooth",
+    "prompt": "A pristine white three-root molar seated in a small saturated-red gum collar, realistic simplified dimensional dental model, no face. Label TOOTH beneath.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-0d472422-b2f3-49c3-ad92-5fdb6aabebfe.png"
+  },
+  {
+    "id": "collagen-body",
+    "prompt": "Hairless unclothed round stylized red stickman anatomy body, no gender anatomy, black simple worried face. A small open schematic torso window contains sparse red connective strands. Straight sturdy legs, rounded feet. Keep the figure flat with dimensional tissue in the window, no realistic muscles.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-9d77afc1-ca0c-4e99-b91c-d0a69bbc0a8a.png"
+  },
+  {
+    "id": "glue-bottle",
+    "prompt": "One dimensional red glue squeeze bottle with a short open nozzle and white inset label STRUCTURAL GLUE. No hand, no spill, no face. Clearly a visual metaphor.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-f3de6335-74ef-4b42-b6f2-3ac5db34cda0.png"
+  },
+  {
+    "id": "mouth-section",
+    "prompt": "Dimensional cutaway of one white molar with its exposed root in red gingival tissue and a pink-white tooth enamel crown, root extends into a clean rectangular tissue block. Gingival surface in red; no face, no tongue. Label GUM TISSUE beneath. Show clear separable tissue strata and white negative space.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-64870c9d-1c37-4fe3-bd8b-febaa5a63390.png"
+  },
+  {
+    "id": "weak-gum-scaffold",
+    "prompt": "A dimensional close-up of weakened sparse collagen fiber support under a smooth red gum surface, two disconnected red wavy bundles with visible gaps in a white open tissue window, red top epithelial layer. Label LOW COLLAGEN beneath. No tooth or person.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-8339c9fe-f717-43de-99ef-f74a93c0b2e4.png"
+  },
+  {
+    "id": "spongy-gum",
+    "prompt": "One dimensional red gum tissue block with a soft rounded top and visibly porous internal lower cross-section; white pore spaces; no faces or people. Label SOFT GUMS beneath. The upper rim and lower porous body can later move as separate masked components.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-6f1c4ca6-b6cc-4790-89a1-d6d649d797fe.png"
+  },
+  {
+    "id": "brush-head",
+    "prompt": "Standalone enlarged red toothbrush head with white flexible bristles. Long slim handle extends diagonally down-left from head; head points right; complete silhouette. Dimensional object, no hand/person, no toothpaste or lettering.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-e7362c6a-98d4-475e-bead-4baa9ccf9cc4.png"
+  },
+  {
+    "id": "surface-vessel",
+    "prompt": "One small horizontal red capillary directly beneath a thin red gum tissue surface, magnified cutaway with white open lumen, coherent wall. Upper capillary wall has a tiny central weak seam with NO flowing blood or rupture yet. Label SURFACE VESSEL beneath. Simple native structure for an actual tear reveal.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-d09a02a7-6360-4a65-a192-b0be67c5d1b9.png"
+  },
+  {
+    "id": "bleeding-gum",
+    "prompt": "Dimensional close-up of a white molar with red gum cuff, with a small controlled bead of red blood along gumline. Non-graphic dental educational model, no face, no separate puddles. Label GUM BLEEDING beneath.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-b867b150-824f-4cbc-b960-798de28d058b.png"
+  },
+  {
+    "id": "red-cell",
+    "prompt": "A single dimensional red biconcave red blood cell, three-quarter view, clear central depression, no face/text.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-d6456a26-a60b-4b67-84e8-3f3840865a46.png"
+  },
+  {
+    "id": "vessel-sleeve",
+    "prompt": "One dimensional open collagen support sleeve surrounding a thin horizontal capillary: braided red fibrous outer cuff around a pale translucent narrow red capillary lumen. Two visibly distinct longitudinal upper/lower cuff sections meet along the horizontal axis. Label COLLAGEN SUPPORT beneath. No metal, no gears, no people. Coherent biological fibrous material.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-bb095aec-d8a8-453a-892a-5639ccd7085a.png"
+  },
+  {
+    "id": "arm-bump",
+    "prompt": "One flat A/D-style red bent forearm/hand in a red jacket cuff gently contacting the edge of a simple black table corner. Contact near forearm, no injury, no wound. Isolated coherent illustration with ample white separation between hand and table surface; red/black/white only.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-3877a82a-272f-43ab-91f7-02a22c36711c.png"
+  },
+  {
+    "id": "ruptured-vessel",
+    "prompt": "Dimensional horizontal red capillary cutaway with a small central wall opening facing down. White empty lumen with two red cell shapes inside away from opening; no blood outside yet. Label FRAGILE CAPILLARY beneath. Complete left and right open ends, no people.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-03206237-823f-426a-b462-029d215934c6.png"
+  },
+  {
+    "id": "blood-pool",
+    "prompt": "Dimensional shallow pool of red blood cells nestled under a thin translucent skin surface, educational schematic localized subcutaneous hematoma, no cut on the intact top skin. Red and white palette, no purple. Label UNDER THE SKIN beneath.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-e106dc5d-220d-4975-9163-06e2c47fb389.png"
+  },
+  {
+    "id": "bruise",
+    "prompt": "A dimensional short rounded forearm patch in stylized red/white material, intact smooth pale surface with a dark red diffuse oval bruise beneath it. No open wounds, no blood drop, no person. Label BRUISE beneath.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-1fcd55ea-f5d1-434c-b152-dfd69adb7329.png"
+  },
+  {
+    "id": "face-anatomy",
+    "prompt": "Hairless stylized red stickman head in three-quarter view with a small cheek cross-section window, no realistic human skin, no clothes. Flat red head with bold black outline, sparse black calm facial features; cheek window shows dimensional red fibrous support. No captions, no arrow, no body.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-e39a5100-3fa9-40c6-b2b1-3f922e86a14b.png"
+  },
+  {
+    "id": "facial-mesh",
+    "prompt": "A free-standing dimensional red collagen lattice shaped as a shallow curved cheek-support scaffold, six crossing strands with large white openings, rounded upper and lower attachment beads. Sparse weak middle strands. Label FACIAL COLLAGEN beneath. No face or skin baked in; separable-looking upper and lower structure.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-64e118ea-d589-4b7e-b216-4d37fdac24d4.png"
+  },
+  {
+    "id": "sagging-face",
+    "prompt": "A/D red male torso-up with same messy black hair and red jacket/black tee, mildly drooping cheeks and concerned frown, fingertips gently touching one lower cheek. Expressive exaggerated cartoon, no realistic skin, no anatomy inset, no arrows.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-a429c070-8260-4ac9-ba2c-ff7bec3d96fd.png"
+  },
+  {
+    "id": "fine-lines",
+    "prompt": "Dimensional enlarged pale-red skin surface patch with three fine shallow crease lines, a small deeper skin cross-section beneath showing sparse red collagen. Label FINE LINES beneath. No face/person, no arrows.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-a8e5d5bd-09f5-469a-8aac-d78ab72259fe.png"
+  },
+  {
+    "id": "fibroblast",
+    "prompt": "Dimensional elongated red fibroblast cell in cutaway, visible red nucleus, a clean membrane opening on right facing a small bundle of short red collagen strands outside. Label FIBROBLAST beneath. Leave a clear empty right-side route from membrane outlet to emerging strands; no people, no literal factory or mechanical gears.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-abc30e14-b288-45a6-b409-a75bf0bbcd40.png"
+  },
+  {
+    "id": "acerola-cut",
+    "prompt": "One ripe lobed red acerola cherry cut cleanly in half beside its other whole half, dimensional glossy red skin, pale white flesh with red veins and three accurately suggested seed cavities. No orange, no green, no extra fruits. Transparent. No label.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-c01030f7-0f4e-4af3-aa7f-5edf9358a2cc.png"
+  },
+  {
+    "id": "bioflavonoids",
+    "prompt": "Dimensional schematic cluster of several red ball-and-stick flavonoid-like ring structures, no invented molecular formula or individual atom letters, neat biologically schematic cluster with white inset label BIOFLAVONOIDS. No people, no pill, no creature.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-e8d923f7-1a11-45f2-b85e-70a0e9ec954e.png"
+  },
+  {
+    "id": "reinforced-vessel",
+    "prompt": "One dimensional horizontal red capillary cutaway reinforced by a coherent red collagen-fiber braided support sleeve. White open lumen, intact wall, no blood leak, distinct raised fiber bundles wrapped around outside. Label SUPPORTED VESSEL beneath. No literal lock, metal, people or arrows.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-79e61df2-5f55-4810-b6dd-dbda666529e6.png"
+  },
+  {
+    "id": "skin-tight-face",
+    "prompt": "Torso-up A/D red male with same messy black hair, red jacket/black tee, relaxed smooth cheeks and confident slightly raised eyebrow; index finger lightly indicates cheek. No sparkles, no cosmetics, no realistic skin. Complete head/torso/hands.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-17b66d6b-ff8d-4f64-876c-84f9f30ebe82.png"
+  },
+  {
+    "id": "repair-cell",
+    "prompt": "Dimensional red animal cell cutaway, red nucleus and clear white cytoplasm, a small break in upper-right membrane edge with two clean rounded gap endpoints facing each other. Organelles stay internal and complete. Label CELL REPAIR beneath. No wrench, no person, no face, no arrows. Native membrane gap will visibly close during animation.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-931a9ecf-932f-4de9-b833-6e8fcd98f2b0.png"
+  },
+  {
+    "id": "immune-cell",
+    "prompt": "Dimensional red neutrophil-like immune cell, rounded irregular cell membrane, several connected red nuclear lobes, small red granules and white cytoplasm, no face. Label IMMUNE CELL beneath. No bacteria or shield baked in.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-206ef3e3-aeef-4708-a3fd-4724a85fe1d7.png"
+  },
+  {
+    "id": "healthy-brushing",
+    "prompt": "Same flat A/D haired red male standing upright, shoulders relaxed, cheerful confident expression, red jacket/black tee/red shorts and rounded sneakers, holding a red toothbrush casually at chest height with coherent closed grip, other palm open. Full body, no sink, no toothpaste, no other objects.",
+    "reference_files": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "output_filename": "exec-8dbc4e58-7986-4fc2-abc7-4d9d386b9cb7.png"
+  },
+  {
+    "id": "crumbling-despair",
+    "prompt": "Wrinkled hairless A/D-family man, hands at temples, looking up in despair; flush cracks on both elbow sleeves, coat hem and calf; intact PNG divided with native SVG masks.",
+    "references": [
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "file": "assets/graphics/crumbling-despair.png"
+  },
+  {
+    "id": "guide-downward",
+    "prompt": "Current flat instructor identity, arm and coherent held cane angled down-left, full tip visible for presenting above diagrams.",
+    "references": [
+      "assets/graphics/guide-diagonal.png",
+      "references/A-science-host.png",
+      "references/D-casual-watcher.png"
+    ],
+    "file": "assets/graphics/guide-downward.png"
+  }
+]

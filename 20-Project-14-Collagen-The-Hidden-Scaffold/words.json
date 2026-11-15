@@ -1,0 +1,860 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.22,
+    "word": "You",
+    "probability": 0.75506991147995
+  },
+  {
+    "start": 0.22,
+    "end": 0.5,
+    "word": "notice",
+    "probability": 0.9683797359466553
+  },
+  {
+    "start": 0.5,
+    "end": 0.88,
+    "word": "blood",
+    "probability": 0.9893989562988281
+  },
+  {
+    "start": 0.88,
+    "end": 1.06,
+    "word": "in",
+    "probability": 0.9968788623809814
+  },
+  {
+    "start": 1.06,
+    "end": 1.18,
+    "word": "your",
+    "probability": 0.9958598017692566
+  },
+  {
+    "start": 1.18,
+    "end": 1.5,
+    "word": "sink",
+    "probability": 0.9942290782928467
+  },
+  {
+    "start": 1.5,
+    "end": 1.8,
+    "word": "whenever",
+    "probability": 0.9541722536087036
+  },
+  {
+    "start": 1.8,
+    "end": 2.04,
+    "word": "you",
+    "probability": 0.9974892139434814
+  },
+  {
+    "start": 2.04,
+    "end": 2.2,
+    "word": "brush",
+    "probability": 0.9971363544464111
+  },
+  {
+    "start": 2.2,
+    "end": 2.4,
+    "word": "your",
+    "probability": 0.9964403510093689
+  },
+  {
+    "start": 2.4,
+    "end": 2.68,
+    "word": "teeth,",
+    "probability": 0.9989598989486694
+  },
+  {
+    "start": 2.84,
+    "end": 3.0,
+    "word": "and",
+    "probability": 0.9086893200874329
+  },
+  {
+    "start": 3.0,
+    "end": 3.3,
+    "word": "then",
+    "probability": 0.9623104333877563
+  },
+  {
+    "start": 3.3,
+    "end": 3.5,
+    "word": "you",
+    "probability": 0.9775216579437256
+  },
+  {
+    "start": 3.5,
+    "end": 3.68,
+    "word": "get",
+    "probability": 0.9932911396026611
+  },
+  {
+    "start": 3.68,
+    "end": 4.14,
+    "word": "worried?",
+    "probability": 0.9870992302894592
+  },
+  {
+    "start": 4.38,
+    "end": 4.6,
+    "word": "Well,",
+    "probability": 0.9251284003257751
+  },
+  {
+    "start": 5.16,
+    "end": 5.2,
+    "word": "relax.",
+    "probability": 0.9914125204086304
+  },
+  {
+    "start": 5.56,
+    "end": 5.7,
+    "word": "You",
+    "probability": 0.9857562184333801
+  },
+  {
+    "start": 5.7,
+    "end": 5.96,
+    "word": "aren't",
+    "probability": 0.9886437952518463
+  },
+  {
+    "start": 5.96,
+    "end": 6.36,
+    "word": "slowly",
+    "probability": 0.9953782558441162
+  },
+  {
+    "start": 6.36,
+    "end": 6.84,
+    "word": "approaching",
+    "probability": 0.9987795948982239
+  },
+  {
+    "start": 6.84,
+    "end": 7.06,
+    "word": "the",
+    "probability": 0.9977976083755493
+  },
+  {
+    "start": 7.06,
+    "end": 7.58,
+    "word": "afterlife.",
+    "probability": 0.9890915155410767
+  },
+  {
+    "start": 7.86,
+    "end": 7.96,
+    "word": "Your",
+    "probability": 0.9846088886260986
+  },
+  {
+    "start": 7.96,
+    "end": 8.32,
+    "word": "body",
+    "probability": 0.9994599223136902
+  },
+  {
+    "start": 8.32,
+    "end": 8.58,
+    "word": "is",
+    "probability": 0.9968013763427734
+  },
+  {
+    "start": 8.58,
+    "end": 8.8,
+    "word": "just",
+    "probability": 0.997164785861969
+  },
+  {
+    "start": 8.8,
+    "end": 9.38,
+    "word": "starving",
+    "probability": 0.9923985600471497
+  },
+  {
+    "start": 9.38,
+    "end": 9.74,
+    "word": "for",
+    "probability": 0.9990014433860779
+  },
+  {
+    "start": 9.74,
+    "end": 10.22,
+    "word": "collagen,",
+    "probability": 0.9860950708389282
+  },
+  {
+    "start": 10.42,
+    "end": 10.52,
+    "word": "the",
+    "probability": 0.9931649565696716
+  },
+  {
+    "start": 10.52,
+    "end": 10.9,
+    "word": "structural",
+    "probability": 0.9976142644882202
+  },
+  {
+    "start": 10.9,
+    "end": 11.36,
+    "word": "glue",
+    "probability": 0.994433581829071
+  },
+  {
+    "start": 11.36,
+    "end": 11.68,
+    "word": "holding",
+    "probability": 0.9971325397491455
+  },
+  {
+    "start": 11.68,
+    "end": 11.88,
+    "word": "you",
+    "probability": 0.9988304972648621
+  },
+  {
+    "start": 11.88,
+    "end": 12.24,
+    "word": "together.",
+    "probability": 0.9991186261177063
+  },
+  {
+    "start": 12.4,
+    "end": 12.52,
+    "word": "In",
+    "probability": 0.9893515706062317
+  },
+  {
+    "start": 12.52,
+    "end": 12.66,
+    "word": "your",
+    "probability": 0.9991880059242249
+  },
+  {
+    "start": 12.66,
+    "end": 12.98,
+    "word": "mouth,",
+    "probability": 0.999606192111969
+  },
+  {
+    "start": 13.14,
+    "end": 13.34,
+    "word": "low",
+    "probability": 0.99626225233078
+  },
+  {
+    "start": 13.34,
+    "end": 13.82,
+    "word": "collagen",
+    "probability": 0.9034121036529541
+  },
+  {
+    "start": 13.82,
+    "end": 14.22,
+    "word": "turns",
+    "probability": 0.9945873022079468
+  },
+  {
+    "start": 14.22,
+    "end": 14.52,
+    "word": "gums",
+    "probability": 0.9221284687519073
+  },
+  {
+    "start": 14.52,
+    "end": 14.98,
+    "word": "soft",
+    "probability": 0.9978927969932556
+  },
+  {
+    "start": 14.98,
+    "end": 15.24,
+    "word": "and",
+    "probability": 0.998304009437561
+  },
+  {
+    "start": 15.24,
+    "end": 15.72,
+    "word": "spongy,",
+    "probability": 0.9868327776590983
+  },
+  {
+    "start": 15.78,
+    "end": 15.96,
+    "word": "so",
+    "probability": 0.9886871576309204
+  },
+  {
+    "start": 15.96,
+    "end": 16.36,
+    "word": "brushing",
+    "probability": 0.995703399181366
+  },
+  {
+    "start": 16.36,
+    "end": 16.9,
+    "word": "easily",
+    "probability": 0.9971253275871277
+  },
+  {
+    "start": 16.9,
+    "end": 17.3,
+    "word": "tears",
+    "probability": 0.9773338437080383
+  },
+  {
+    "start": 17.3,
+    "end": 17.74,
+    "word": "surface",
+    "probability": 0.9952073693275452
+  },
+  {
+    "start": 17.74,
+    "end": 18.18,
+    "word": "vessels",
+    "probability": 0.9961642026901245
+  },
+  {
+    "start": 18.18,
+    "end": 18.44,
+    "word": "and",
+    "probability": 0.9887414574623108
+  },
+  {
+    "start": 18.44,
+    "end": 18.64,
+    "word": "makes",
+    "probability": 0.9920498728752136
+  },
+  {
+    "start": 18.64,
+    "end": 18.98,
+    "word": "gums",
+    "probability": 0.9978486001491547
+  },
+  {
+    "start": 18.98,
+    "end": 19.32,
+    "word": "bleed.",
+    "probability": 0.9997469782829285
+  },
+  {
+    "start": 19.52,
+    "end": 19.68,
+    "word": "Under",
+    "probability": 0.9919175505638123
+  },
+  {
+    "start": 19.68,
+    "end": 19.92,
+    "word": "your",
+    "probability": 0.9977643489837646
+  },
+  {
+    "start": 19.92,
+    "end": 20.28,
+    "word": "skin,",
+    "probability": 0.9995574355125427
+  },
+  {
+    "start": 20.52,
+    "end": 20.68,
+    "word": "tiny",
+    "probability": 0.9976073503494263
+  },
+  {
+    "start": 20.68,
+    "end": 21.02,
+    "word": "blood",
+    "probability": 0.9984778761863708
+  },
+  {
+    "start": 21.02,
+    "end": 21.38,
+    "word": "pipes",
+    "probability": 0.9730643630027771
+  },
+  {
+    "start": 21.38,
+    "end": 21.64,
+    "word": "called",
+    "probability": 0.8511507511138916
+  },
+  {
+    "start": 21.64,
+    "end": 22.3,
+    "word": "capillaries",
+    "probability": 0.995281994342804
+  },
+  {
+    "start": 22.3,
+    "end": 22.64,
+    "word": "lose",
+    "probability": 0.9239793419837952
+  },
+  {
+    "start": 22.64,
+    "end": 22.9,
+    "word": "their",
+    "probability": 0.998227059841156
+  },
+  {
+    "start": 22.9,
+    "end": 23.24,
+    "word": "protective",
+    "probability": 0.9985677003860474
+  },
+  {
+    "start": 23.24,
+    "end": 23.66,
+    "word": "wall,",
+    "probability": 0.8948999643325806
+  },
+  {
+    "start": 23.78,
+    "end": 23.96,
+    "word": "so",
+    "probability": 0.9939877986907959
+  },
+  {
+    "start": 23.96,
+    "end": 24.32,
+    "word": "small",
+    "probability": 0.9958446621894836
+  },
+  {
+    "start": 24.32,
+    "end": 24.74,
+    "word": "bumps",
+    "probability": 0.9975312948226929
+  },
+  {
+    "start": 24.74,
+    "end": 24.98,
+    "word": "make",
+    "probability": 0.9903771281242371
+  },
+  {
+    "start": 24.98,
+    "end": 25.2,
+    "word": "them",
+    "probability": 0.9982218146324158
+  },
+  {
+    "start": 25.2,
+    "end": 25.52,
+    "word": "burst",
+    "probability": 0.9970945119857788
+  },
+  {
+    "start": 25.52,
+    "end": 25.82,
+    "word": "and",
+    "probability": 0.9916261434555054
+  },
+  {
+    "start": 25.82,
+    "end": 26.08,
+    "word": "pool",
+    "probability": 0.8718416094779968
+  },
+  {
+    "start": 26.08,
+    "end": 26.42,
+    "word": "blood",
+    "probability": 0.994295060634613
+  },
+  {
+    "start": 26.42,
+    "end": 26.8,
+    "word": "underneath",
+    "probability": 0.9905659556388855
+  },
+  {
+    "start": 26.8,
+    "end": 27.04,
+    "word": "as",
+    "probability": 0.9958196878433228
+  },
+  {
+    "start": 27.04,
+    "end": 27.18,
+    "word": "a",
+    "probability": 0.997721254825592
+  },
+  {
+    "start": 27.18,
+    "end": 27.56,
+    "word": "bruise.",
+    "probability": 0.9977175891399384
+  },
+  {
+    "start": 27.56,
+    "end": 27.76,
+    "word": "On",
+    "probability": 0.8930385112762451
+  },
+  {
+    "start": 27.76,
+    "end": 27.92,
+    "word": "your",
+    "probability": 0.997163712978363
+  },
+  {
+    "start": 27.92,
+    "end": 28.26,
+    "word": "face,",
+    "probability": 0.9987679123878479
+  },
+  {
+    "start": 28.6,
+    "end": 28.66,
+    "word": "that",
+    "probability": 0.9760934710502625
+  },
+  {
+    "start": 28.66,
+    "end": 28.94,
+    "word": "weak",
+    "probability": 0.9762861728668213
+  },
+  {
+    "start": 28.94,
+    "end": 29.42,
+    "word": "collagen",
+    "probability": 0.9877476692199707
+  },
+  {
+    "start": 29.42,
+    "end": 29.66,
+    "word": "net",
+    "probability": 0.7729210257530212
+  },
+  {
+    "start": 29.66,
+    "end": 29.94,
+    "word": "caves",
+    "probability": 0.9600678086280823
+  },
+  {
+    "start": 29.94,
+    "end": 30.34,
+    "word": "in,",
+    "probability": 0.9909710884094238
+  },
+  {
+    "start": 30.4,
+    "end": 30.7,
+    "word": "causing",
+    "probability": 0.9930797219276428
+  },
+  {
+    "start": 30.7,
+    "end": 31.28,
+    "word": "sagging",
+    "probability": 0.9952537417411804
+  },
+  {
+    "start": 31.28,
+    "end": 31.7,
+    "word": "skin",
+    "probability": 0.9980319142341614
+  },
+  {
+    "start": 31.7,
+    "end": 31.94,
+    "word": "and",
+    "probability": 0.9822282195091248
+  },
+  {
+    "start": 31.94,
+    "end": 32.18,
+    "word": "fine",
+    "probability": 0.9336867928504944
+  },
+  {
+    "start": 32.18,
+    "end": 32.66,
+    "word": "lines.",
+    "probability": 0.9964393973350525
+  },
+  {
+    "start": 33.06,
+    "end": 33.12,
+    "word": "Since",
+    "probability": 0.910409688949585
+  },
+  {
+    "start": 33.12,
+    "end": 33.3,
+    "word": "your",
+    "probability": 0.9935171604156494
+  },
+  {
+    "start": 33.3,
+    "end": 33.54,
+    "word": "body",
+    "probability": 0.9981544613838196
+  },
+  {
+    "start": 33.54,
+    "end": 33.98,
+    "word": "can't",
+    "probability": 0.9930287301540375
+  },
+  {
+    "start": 33.98,
+    "end": 34.14,
+    "word": "weave",
+    "probability": 0.9828323721885681
+  },
+  {
+    "start": 34.14,
+    "end": 34.64,
+    "word": "collagen",
+    "probability": 0.9964095950126648
+  },
+  {
+    "start": 34.64,
+    "end": 34.96,
+    "word": "without",
+    "probability": 0.9926924705505371
+  },
+  {
+    "start": 34.96,
+    "end": 35.32,
+    "word": "vitamin",
+    "probability": 0.5473276376724243
+  },
+  {
+    "start": 35.32,
+    "end": 35.72,
+    "word": "C,",
+    "probability": 0.9081047177314758
+  },
+  {
+    "start": 35.92,
+    "end": 36.04,
+    "word": "eat",
+    "probability": 0.9877156615257263
+  },
+  {
+    "start": 36.04,
+    "end": 36.5,
+    "word": "acerola",
+    "probability": 0.6328826745351156
+  },
+  {
+    "start": 36.5,
+    "end": 37.04,
+    "word": "cherries.",
+    "probability": 0.9963680803775787
+  },
+  {
+    "start": 37.16,
+    "end": 37.26,
+    "word": "Their",
+    "probability": 0.8508608341217041
+  },
+  {
+    "start": 37.26,
+    "end": 37.76,
+    "word": "massive",
+    "probability": 0.9957335591316223
+  },
+  {
+    "start": 37.76,
+    "end": 38.1,
+    "word": "vitamin",
+    "probability": 0.9627556204795837
+  },
+  {
+    "start": 38.1,
+    "end": 38.46,
+    "word": "C",
+    "probability": 0.9808696508407593
+  },
+  {
+    "start": 38.46,
+    "end": 38.64,
+    "word": "and",
+    "probability": 0.990323543548584
+  },
+  {
+    "start": 38.64,
+    "end": 39.54,
+    "word": "bioflavonoids",
+    "probability": 0.9071555733680725
+  },
+  {
+    "start": 39.54,
+    "end": 39.86,
+    "word": "lock",
+    "probability": 0.9832057356834412
+  },
+  {
+    "start": 39.86,
+    "end": 40.2,
+    "word": "vessels",
+    "probability": 0.995475709438324
+  },
+  {
+    "start": 40.2,
+    "end": 40.44,
+    "word": "and",
+    "probability": 0.9919677376747131
+  },
+  {
+    "start": 40.44,
+    "end": 40.66,
+    "word": "skin",
+    "probability": 0.9987951517105103
+  },
+  {
+    "start": 40.66,
+    "end": 41.12,
+    "word": "tight,",
+    "probability": 0.9985195994377136
+  },
+  {
+    "start": 41.26,
+    "end": 41.52,
+    "word": "boosting",
+    "probability": 0.9958147406578064
+  },
+  {
+    "start": 41.52,
+    "end": 41.98,
+    "word": "cellular",
+    "probability": 0.9994569420814514
+  },
+  {
+    "start": 41.98,
+    "end": 42.48,
+    "word": "repair",
+    "probability": 0.9988179802894592
+  },
+  {
+    "start": 42.48,
+    "end": 42.82,
+    "word": "while",
+    "probability": 0.7966187596321106
+  },
+  {
+    "start": 42.82,
+    "end": 43.18,
+    "word": "also",
+    "probability": 0.9910876154899597
+  },
+  {
+    "start": 43.18,
+    "end": 43.38,
+    "word": "giving",
+    "probability": 0.9985713958740234
+  },
+  {
+    "start": 43.38,
+    "end": 43.62,
+    "word": "your",
+    "probability": 0.9946889877319336
+  },
+  {
+    "start": 43.62,
+    "end": 43.88,
+    "word": "immune",
+    "probability": 0.999315619468689
+  },
+  {
+    "start": 43.88,
+    "end": 44.26,
+    "word": "system",
+    "probability": 0.9823222756385803
+  },
+  {
+    "start": 44.26,
+    "end": 44.64,
+    "word": "defenses",
+    "probability": 0.8714046478271484
+  },
+  {
+    "start": 44.64,
+    "end": 44.86,
+    "word": "an",
+    "probability": 0.988206684589386
+  },
+  {
+    "start": 44.86,
+    "end": 45.14,
+    "word": "upgrade.",
+    "probability": 0.9994137287139893
+  },
+  {
+    "start": 45.32,
+    "end": 45.52,
+    "word": "So",
+    "probability": 0.9713256359100342
+  },
+  {
+    "start": 45.52,
+    "end": 45.76,
+    "word": "now",
+    "probability": 0.8965354561805725
+  },
+  {
+    "start": 45.76,
+    "end": 45.96,
+    "word": "you",
+    "probability": 0.9506691098213196
+  },
+  {
+    "start": 45.96,
+    "end": 46.3,
+    "word": "don't",
+    "probability": 0.9889424741268158
+  },
+  {
+    "start": 46.3,
+    "end": 46.44,
+    "word": "have",
+    "probability": 0.9935444593429565
+  },
+  {
+    "start": 46.44,
+    "end": 46.58,
+    "word": "to",
+    "probability": 0.9977810978889465
+  },
+  {
+    "start": 46.58,
+    "end": 46.78,
+    "word": "worry",
+    "probability": 0.9990394711494446
+  },
+  {
+    "start": 46.78,
+    "end": 47.04,
+    "word": "about",
+    "probability": 0.9977697134017944
+  },
+  {
+    "start": 47.04,
+    "end": 47.36,
+    "word": "falling",
+    "probability": 0.9984499216079712
+  },
+  {
+    "start": 47.36,
+    "end": 47.74,
+    "word": "apart",
+    "probability": 0.9943563342094421
+  },
+  {
+    "start": 47.74,
+    "end": 48.04,
+    "word": "early.",
+    "probability": 0.9963257908821106
+  }
+]

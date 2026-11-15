@@ -1,0 +1,35 @@
+{
+  "parts": {
+    "morning-clock": [
+      "left-bell native clip pivot at support",
+      "right-bell native clip pivot at support; clock hands are baked and not independently animated"
+    ],
+    "weak-energy": [
+      "three registered overlay fills fade to expose the baked one-bar low state"
+    ],
+    "stable-energy": [
+      "four registered native slot covers reveal the four red bars; fifth white slot remains empty"
+    ],
+    "healing-tissue": [
+      "left tissue half native clip",
+      "right tissue half native clip",
+      "repair gap bridging points"
+    ],
+    "gut-colony": [
+      "five native bacterial overlays emerge at surface positions",
+      "single delivery token follows the same SVG route as the progressive path"
+    ],
+    "juicer": [
+      "lid native clip",
+      "motor dial centered circular native clip",
+      "blade native polygon with stationary outer clip; fixed red backing",
+      "liquid stays baked at its original level"
+    ],
+    "oxygen-delivery": [
+      "coherent baked oxygen pair, O2 callout and red cell remain together",
+      "whole placement yields space above returned vessel; separate schematic route connects them"
+    ]
+  },
+  "counting": "All clipped parts remain the same original asset, never additional illustrations.",
+  "principle": "Separate only functional features. Shared native coordinate fitting and parent pose. Preserve intentional contact, parent-child transforms and mask registration; no detached baked hands."
+}

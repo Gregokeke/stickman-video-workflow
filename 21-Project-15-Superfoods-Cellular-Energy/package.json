@@ -1,0 +1,1 @@
+{"name":"superfoods-cellular-energy","version":"1.0.0","private":true,"type":"module","scripts":{"build":"python3 build.py","preview":"hyperframes preview","render":"node render.mjs"},"dependencies":{"hyperframes":"0.8.217","puppeteer-core":"24.15.0","@sparticuz/chromium":"153.0.0"}}

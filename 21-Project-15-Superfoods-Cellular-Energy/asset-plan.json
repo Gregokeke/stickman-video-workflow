@@ -1,0 +1,372 @@
+[
+  {
+    "id": "tired",
+    "start": 0,
+    "end": 1.8,
+    "phrase": "Tired all the time?",
+    "subject": "A weary black-haired red rounded stickman in red jacket over black shirt, full body, slumped shoulders, pronounced tired eyelids, one hand rubbing an eye, other hanging; sturdy straight limbs and rounded shoes. Clear readable expression.",
+    "motion": "Hero arrives from left with brief shoulder settle; yields right on focus cue.",
+    "file": "assets/graphics/tired.png",
+    "counted_original": true
+  },
+  {
+    "id": "focus",
+    "start": 1.56,
+    "end": 3.1,
+    "phrase": "Struggling to focus?",
+    "subject": "Same black-haired red character squinting at a red open book held coherently in both hands, full body; puzzled uneven eyebrows, leaning forward, tiny question mark above book.",
+    "motion": "Right-to-center reveal; book receives one focused push, then turns away.",
+    "file": "assets/graphics/focus.png",
+    "counted_original": true
+  },
+  {
+    "id": "exhausted",
+    "start": 2.86,
+    "end": 5.7,
+    "phrase": "Feel exhausted at the beginning of your day?",
+    "subject": "Same character sitting on the edge of a simple red bed, head drooping toward one palm and eyes half closed; coherent elbow/knee support; bed mattress and pillow black/red/white. Complete standalone scene, no extra room furniture.",
+    "motion": "Bed settles low-left; morning clock unfolds upper-right after phrase beginning.",
+    "file": "assets/graphics/exhausted.png",
+    "counted_original": true
+  },
+  {
+    "id": "morning-clock",
+    "start": 4.14,
+    "end": 5.7,
+    "phrase": "beginning of your day",
+    "subject": "A dimensional red bedside alarm clock with white face and black clean hands at seven oclock, small red sun emerging behind its top half. Two distinct bell housings, no text.",
+    "motion": "Bell parts rock once on separate native masks; hand rotates a short distance then holds.",
+    "file": "assets/graphics/morning-clock.png",
+    "counted_original": true
+  },
+  {
+    "id": "underperforming-body",
+    "start": 5.46,
+    "end": 7.9,
+    "phrase": "your body is underperforming",
+    "subject": "A hairless unclothed nonrealistic red rounded stickman anatomy silhouette, full body, simple nonmuscular sturdy limbs and round head, a large clean circular cutaway at torso revealing sparse dim red cells. Fatigued expression. No realistic skin or human anatomy.",
+    "motion": "Large body enters high, torso becomes semantic extraction source.",
+    "file": "assets/graphics/underperforming-body.png",
+    "counted_original": true
+  },
+  {
+    "id": "weak-cell",
+    "start": 6.78,
+    "end": 8.9,
+    "phrase": "on a cellular level",
+    "subject": "A dimensional rounded red biological cell cross section with clear membrane and nucleus, sparse simplified organelles, one inset low-energy mitochondrion. No person, no face, no text. Organic volume, black contours, white highlights.",
+    "motion": "Extract from torso cutaway, grow and shift upper-right; nucleus reacts once.",
+    "file": "assets/graphics/weak-cell.png",
+    "counted_original": true
+  },
+  {
+    "id": "mitochondrion-low",
+    "start": 7.88,
+    "end": 9.3,
+    "phrase": "cellular level",
+    "subject": "One volumetric red mitochondrion cutaway, oval double membrane and clearly folded inner cristae, subdued highlights, no attached battery, no text, no human.",
+    "motion": "Extract from cell inset with directed reveal of cristae; clear hold.",
+    "file": "assets/graphics/mitochondrion-low.png",
+    "counted_original": true
+  },
+  {
+    "id": "lazy-accusation",
+    "start": 8.96,
+    "end": 10.9,
+    "phrase": "you think youre just lazy?",
+    "subject": "Same black-haired red rounded character reclining on a simple red sofa, skeptical embarrassed expression, one eyebrow raised, one hand behind head; full readable scene, no other people or text.",
+    "motion": "Low lateral arrival; finite recoil on lazy; dismiss on not.",
+    "file": "assets/graphics/lazy-accusation.png",
+    "counted_original": true
+  },
+  {
+    "id": "not-lazy",
+    "start": 10.54,
+    "end": 12.4,
+    "phrase": "Youre not.",
+    "subject": "Same expressive red black-haired character, full body, confident firm expression, open stop palm toward camera, other hand on hip, red jacket black shirt red trousers rounded shoes.",
+    "motion": "Assertive diagonal arrival; open palm arrests previous scene; short hero push.",
+    "file": "assets/graphics/not-lazy.png",
+    "counted_original": true
+  },
+  {
+    "id": "stress",
+    "start": 11.48,
+    "end": 13.9,
+    "phrase": "its not just stress",
+    "subject": "Same character hunched at a minimal desk with three papers, both hands holding temples and frustrated raised eyebrows. Only essential desk and papers.",
+    "motion": "Travel in from right; brief head/shoulder compression; clear before circulatory cutaway.",
+    "file": "assets/graphics/stress.png",
+    "counted_original": true
+  },
+  {
+    "id": "poor-circulation",
+    "start": 13.64,
+    "end": 15.9,
+    "phrase": "poor circulation",
+    "subject": "Dimensional red blood vessel segment in longitudinal cutaway, broad black-lined vessel walls with a visibly narrowed central lumen and several red blood cells passing through slowly. No plaque label, no diagnosis text, no person. Horizontal complete vessel.",
+    "motion": "Retained tube; separately masked cells move toward constriction; no fabricated measurements.",
+    "file": "assets/graphics/poor-circulation.png",
+    "counted_original": true
+  },
+  {
+    "id": "weak-immunity",
+    "start": 15.4,
+    "end": 17.3,
+    "phrase": "inferior immune system",
+    "subject": "A dimensional red shield with a prominent hairline crack and small rounded schematic microbes outside, no medical cross, no words. One clear coherent immunological metaphor.",
+    "motion": "Shield interposes from lower-left; crack traces briefly; microbes stop outside.",
+    "file": "assets/graphics/weak-immunity.png",
+    "counted_original": true
+  },
+  {
+    "id": "weak-energy",
+    "start": 16.96,
+    "end": 19.6,
+    "phrase": "weak cellular energy levels",
+    "subject": "A volumetric red cellular energy capsule with a mitochondrion cutaway inside and a small five-slot energy indicator integrated into base, only one slot filled red; black shell white inactive slots; no words.",
+    "motion": "Extract from weak cell; five slots dim sequentially to one and hold.",
+    "file": "assets/graphics/weak-energy.png",
+    "counted_original": true
+  },
+  {
+    "id": "decisive-host",
+    "start": 19.24,
+    "end": 20.9,
+    "phrase": "To fix that, take nutrients",
+    "subject": "Same rounded red black-haired science host full body, encouraging knowing expression, open outward presentation palm and other hand resting on hip; red jacket black tee shorts rounded shoes, no clipboard.",
+    "motion": "Left hero arrival; presentation palm becomes origin for ingredient tray.",
+    "file": "assets/graphics/decisive-host.png",
+    "counted_original": true
+  },
+  {
+    "id": "ingredient-tray",
+    "start": 20.04,
+    "end": 21.5,
+    "phrase": "nutrients like",
+    "subject": "One clean dimensional shallow red tray holding six identifiable ingredients: ginger root, half lemon, acerola cherries, apple, small agave leaf cluster, slender cayenne chili. Entire coherent tray, restrained details and no text. All red/black/white palette.",
+    "motion": "Grow from host presentation area; ginger becomes independent hero, tray clears.",
+    "file": "assets/graphics/ingredient-tray.png",
+    "counted_original": true
+  },
+  {
+    "id": "ginger",
+    "start": 20.92,
+    "end": 23.4,
+    "phrase": "ginger",
+    "subject": "Single dimensional fresh knobby ginger root with one cut end showing fibrous concentric flesh, red monochrome with black outlines white highlights. No face, label or extra objects.",
+    "motion": "Ingredient travels in a curved extraction path; root rises as circulation takes focus.",
+    "file": "assets/graphics/ginger.png",
+    "counted_original": true
+  },
+  {
+    "id": "circulation-restored",
+    "start": 21.78,
+    "end": 24.4,
+    "phrase": "boosts circulation",
+    "subject": "Wide open dimensional red blood vessel cutaway, smooth interior and three distinct red blood cells with visible biconcave shape, horizontal vessel, no labels or human.",
+    "motion": "Root remains upper-left; vessel is hero; independent RBC transport through lumen.",
+    "file": "assets/graphics/circulation-restored.png",
+    "counted_original": true
+  },
+  {
+    "id": "mitochondrion-active",
+    "start": 22.98,
+    "end": 25.0,
+    "phrase": "restores cellular energy",
+    "subject": "A dimensional red mitochondrion cutaway with sharply readable folded cristae and three small separate-looking energy granules within the inner chamber; no lightning or face or label.",
+    "motion": "Emerge from vessel/RBC region schematically, inner membrane sequentially reveals highlight; do not imply direct anatomical cell identity.",
+    "file": "assets/graphics/mitochondrion-active.png",
+    "counted_original": true
+  },
+  {
+    "id": "lemon",
+    "start": 24.72,
+    "end": 26.8,
+    "phrase": "Lemon",
+    "subject": "Single dimensional red monochrome half lemon, juicy wedge cut face facing camera, distinct pith rind and six readable radial flesh sections, one small leaf attached, no other objects, no text.",
+    "motion": "Rotate from upper corner into hero; vitamin C emerges from exposed flesh feature.",
+    "file": "assets/graphics/lemon.png",
+    "counted_original": true
+  },
+  {
+    "id": "vitamin-c",
+    "start": 25.66,
+    "end": 31.5,
+    "phrase": "vitamin C",
+    "subject": "A single dimensional red molecular illustration representing ascorbic acid vitamin C, compact oxygen-rich molecular form with black connections and white highlights; integrated large clear name plaque reading VITAMIN C and smaller C6H8O6. Schematic scientific illustration, no bottle or pill or people.",
+    "motion": "Feature extraction from lemon; retain as context for acerola; one deliberate lift at ultra-high.",
+    "file": "assets/graphics/vitamin-c.png",
+    "counted_original": true
+  },
+  {
+    "id": "immune-defense",
+    "start": 26.26,
+    "end": 28.6,
+    "phrase": "strengthens immune defenses",
+    "subject": "A coherent dimensional red intact shield with three schematic round immune cells stationed behind it and two rounded microbe shapes outside; no person or text, clear sparse arrangement.",
+    "motion": "Shield rises between cells and microbes; finite contact recoil, no perpetual shaking.",
+    "file": "assets/graphics/immune-defense.png",
+    "counted_original": true
+  },
+  {
+    "id": "acerola",
+    "start": 28.28,
+    "end": 30.8,
+    "phrase": "Acerola",
+    "subject": "A small dimensional cluster of three ripe acerola cherries with their characteristic shallow lobes, a short stem and two leaves. Red monochrome with black contours white highlights. No faces or text.",
+    "motion": "Lemon hands off early while acerola sweeps in; retained C shifts upward.",
+    "file": "assets/graphics/acerola.png",
+    "counted_original": true
+  },
+  {
+    "id": "healing-tissue",
+    "start": 30.48,
+    "end": 32.2,
+    "phrase": "speeds up healing",
+    "subject": "A dimensional red simplified tissue cross section, a small shallow central gap between two healthy epithelial edges with several round cells beneath. No gore, no wound on a person, no text. Clean entire horizontal tissue block with clearly separable left and right edges.",
+    "motion": "Tissue halves close toward center by a small amount; individual repair points reveal inside the gap.",
+    "file": "assets/graphics/healing-tissue.png",
+    "counted_original": true
+  },
+  {
+    "id": "apple",
+    "start": 31.88,
+    "end": 33.8,
+    "phrase": "Apple",
+    "subject": "One dimensional red apple with one clean cutaway revealing pale red flesh, core and black seeds, short stem single leaf, no face or text.",
+    "motion": "New hero from left; fiber unfurls from cut face.",
+    "file": "assets/graphics/apple.png",
+    "counted_original": true
+  },
+  {
+    "id": "fiber",
+    "start": 32.58,
+    "end": 34.6,
+    "phrase": "Its fiber",
+    "subject": "One dimensional red pectin-like dietary fiber strand, thick soft interlinked rounded strand folded into a loose coil, clear uninterrupted shape with white highlight and black contour, integrated sparse readable label FIBER. No people or foods.",
+    "motion": "Curve extraction from apple cut face, settle upper-left of glucose chamber.",
+    "file": "assets/graphics/fiber.png",
+    "counted_original": true
+  },
+  {
+    "id": "glucose",
+    "start": 33.38,
+    "end": 35.1,
+    "phrase": "balances blood sugar",
+    "subject": "A dimensional red ring-shaped glucose molecule schematic with clearly integrated name GLUCOSE and smaller C6H12O6, black connections white highlights; no person, bottle or sugar cubes.",
+    "motion": "One molecular subject seeds controlled dots into gauge; gauge values unnumbered to avoid invented data.",
+    "file": "assets/graphics/glucose.png",
+    "counted_original": true
+  },
+  {
+    "id": "stable-energy",
+    "start": 34.34,
+    "end": 36.6,
+    "phrase": "fixes unstable energy",
+    "subject": "A dimensional red upright five-bar energy battery with black shell, four red slots and one white empty slot, bold clean outline no numbers or text. Front three-quarter view, clear separately maskable slots.",
+    "motion": "Variable bars stabilize to four; black trend path settles flat, no invented blood sugar values.",
+    "file": "assets/graphics/stable-energy.png",
+    "counted_original": true
+  },
+  {
+    "id": "agave",
+    "start": 36.26,
+    "end": 37.6,
+    "phrase": "Agave",
+    "subject": "Single dimensional agave plant rosette, characteristic thick pointed curved succulent leaves all in red monochrome black contours white highlights. No pot, no syrup, no faces or label.",
+    "motion": "Fan-style reveal; prebiotic strand extracts from a leaf base.",
+    "file": "assets/graphics/agave.png",
+    "counted_original": true
+  },
+  {
+    "id": "prebiotic",
+    "start": 36.94,
+    "end": 38.6,
+    "phrase": "Its prebiotics",
+    "subject": "One dimensional red schematic linked fructan prebiotic chain with six rounded bead units connected in a clean gently curved strand, integrated readable plaque PREBIOTIC FIBER. No faces or people.",
+    "motion": "Chain progresses toward retained gut entry; individual beads follow path rather than random floating.",
+    "file": "assets/graphics/prebiotic.png",
+    "counted_original": true
+  },
+  {
+    "id": "gut-colony",
+    "start": 37.78,
+    "end": 40.1,
+    "phrase": "restore healthy gut bacteria",
+    "subject": "Dimensional red intestinal wall cross-section with a shallow open lumen on top and a sparse colony of rounded rod-shaped beneficial bacteria along the surface; no people faces or labels, clear mucosal folds.",
+    "motion": "Bacteria appear in small ordered groups at mucosal surface; prebiotic path ends at correct surface.",
+    "file": "assets/graphics/gut-colony.png",
+    "counted_original": true
+  },
+  {
+    "id": "cayenne",
+    "start": 39.7,
+    "end": 41.5,
+    "phrase": "Cayenne pepper",
+    "subject": "One long slender gently curved cayenne chili pepper with tapered point and short curved stem, dimensional red monochrome black outlines white highlights, no face no text.",
+    "motion": "Curved lateral whip; pepper becomes small retained context as oxygen hero emerges.",
+    "file": "assets/graphics/cayenne.png",
+    "counted_original": true
+  },
+  {
+    "id": "oxygen-delivery",
+    "start": 40.98,
+    "end": 43.4,
+    "phrase": "oxygen delivery and circulation",
+    "subject": "One large dimensional red biconcave red blood cell three-quarter view with a small coherent molecular oxygen pair above its central depression, integrated readable label O2. No person, no vessel background, no text beyond O2.",
+    "motion": "Oxygen pair docks with RBC then travels with it along an accurate broad vessel route; clear ending hold.",
+    "file": "assets/graphics/oxygen-delivery.png",
+    "counted_original": true
+  },
+  {
+    "id": "healthy-hero",
+    "start": 43.28,
+    "end": 45.1,
+    "phrase": "stay healthy",
+    "subject": "Same black-haired rounded red character, full body, upright energetic stance, warm confident smile, one hand on waist and other raised in a lively open gesture; same red jacket black shirt rounded shoes.",
+    "motion": "Return to hero center; large confident single upward emphasis.",
+    "file": "assets/graphics/healthy-hero.png",
+    "counted_original": true
+  },
+  {
+    "id": "protected-hero",
+    "start": 44.42,
+    "end": 46.6,
+    "phrase": "boost your immune system",
+    "subject": "Same full-body red rounded character holding a large dimensional red shield naturally with one hand at its grip, other fist gently raised at waist; calm confident expression; red jacket black shirt shoes. No medical cross or words.",
+    "motion": "Shield/character coherent interaction from left; protect face and grip; preserve clear space to battery.",
+    "file": "assets/graphics/protected-hero.png",
+    "counted_original": true
+  },
+  {
+    "id": "daily-calendar",
+    "start": 47.9,
+    "end": 49.9,
+    "phrase": "take these superfoods daily",
+    "subject": "A dimensional red freestanding desk calendar with a white page showing a simple seven-column grid and seven clearly red checked day cells, no month names or dates or other lettering, thick red spiral binding black outline.",
+    "motion": "Seven checks reveal finite stagger; ingredient tray returns supporting context without duplicate art count.",
+    "file": "assets/graphics/daily-calendar.png",
+    "counted_original": true
+  },
+  {
+    "id": "juicer",
+    "start": 49.62,
+    "end": 51.2,
+    "phrase": "juice them all together",
+    "subject": "One dimensional red countertop blender/juicer, clear white transparent-style jug with black contours holding red liquid, red motor base and separate-looking circular lid firmly aligned on top, simple visible red blade inside lower jug, no brand or text. Entire appliance.",
+    "motion": "Registered lid lifts briefly as small existing ingredient art descends; blade rotates locally and liquid rises under mask.",
+    "file": "assets/graphics/juicer.png",
+    "counted_original": true
+  },
+  {
+    "id": "drinking-hero",
+    "start": 50.68,
+    "end": 53.0,
+    "phrase": "for easier consumption",
+    "subject": "Same full-body rounded red black-haired character happily drinking from a clear red smoothie glass held coherently to mouth, other hand at hip, relaxed confident posture, red jacket black shirt trousers rounded shoes. No text or other props.",
+    "motion": "Juicer exits early with glass-area handoff; connected cup/hand stays intact; small finite head nod and final hold.",
+    "file": "assets/graphics/drinking-hero.png",
+    "counted_original": true
+  }
+]

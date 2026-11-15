@@ -1,8 +1,8 @@
-# Thirteen finished reference projects
+# Fifteen reference projects
 
-Updated 2 November 2026. Study all twelve plus the supporting original-motion, micro-explanation and bouncy studies. Read the entire current workflow and Style-References.md; older project-specific workflows are historical, including those in expanded folders. Character approval remains A/D with hairless/plain-stickman flexibility and the anatomy exception. Do not copy source narration into a new script or treat every archived style as newly approved.
+Updated 15 November 2026. Study all fifteen plus the supporting original-motion, micro-explanation and bouncy studies. Read the entire current workflow and Style-References.md; older project-specific workflows are historical, including those in expanded folders. Character approval remains A/D with hairless/plain-stickman flexibility and the anatomy exception. Do not copy source narration into a new script or treat every archived style as newly approved.
 
-| # | Project | Editable source | Complete final video |
+| # | Project | Editable source | Final video or render instructions |
 | --- | --- | --- | --- |
 | 1 | Protect Their Peace | [Browsable source](02-Project-1-Protect-Their-Peace/source/) · [Setup](02-Project-1-Protect-Their-Peace/REFERENCE-SETUP.md) · [ZIP backup](02-Project-1-Protect-Their-Peace/Protect-Their-Peace-Source.zip) | [MP4](02-Project-1-Protect-Their-Peace/Protect-Their-Peace.mp4) |
 | 2 | When He Goes Quiet | [Browsable source](03-Project-2-When-He-Goes-Quiet/source/) · [Setup](03-Project-2-When-He-Goes-Quiet/REFERENCE-SETUP.md) · [ZIP backup](03-Project-2-When-He-Goes-Quiet/When-He-Goes-Quiet-Clean-Fades-Editable-Project.zip) | [MP4](03-Project-2-When-He-Goes-Quiet/When-He-Goes-Quiet-Clean-Fades.mp4) |
@@ -17,6 +17,8 @@ Updated 2 November 2026. Study all twelve plus the supporting original-motion, m
 | 11 | Brainwave Besties | [Expanded source folder](17-Project-11-Brainwave-Besties/) · [Setup](17-Project-11-Brainwave-Besties/REFERENCE-SETUP.md) | [MP4](17-Project-11-Brainwave-Besties/renders/Brainwave-Besties.mp4) |
 | 12 | Leg Power Brain Insurance | [Expanded source folder](18-Project-12-Leg-Power-Brain-Insurance/) · [Setup](18-Project-12-Leg-Power-Brain-Insurance/REFERENCE-SETUP.md) | [MP4](18-Project-12-Leg-Power-Brain-Insurance/renders/Leg-Power-Brain-Insurance.mp4) |
 | 13 | The Subtle Manipulator | [Expanded source folder](19-Project-13-The-Subtle-Manipulator/) · [Setup](19-Project-13-The-Subtle-Manipulator/REFERENCE-SETUP.md) | [MP4](19-Project-13-The-Subtle-Manipulator/renders/The-Subtle-Manipulator.mp4) |
+| 14 | Collagen — The Hidden Scaffold | [Expanded source folder](20-Project-14-Collagen-The-Hidden-Scaffold/) · [Setup](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) | [MP4](20-Project-14-Collagen-The-Hidden-Scaffold/renders/Collagen-The-Hidden-Scaffold.mp4) |
+| 15 | Superfoods — Cellular Energy | [Expanded source folder](21-Project-15-Superfoods-Cellular-Energy/) · [Setup](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | [Render from source](21-Project-15-Superfoods-Cellular-Energy/README.md#open-and-render) |
 
 References 1–7 retain their original repository packaging. References 6/7 require their existing restore_assets.py step before source editing. References 8–12 contain every original file directly and need no restore step; follow each original project README/lockfile. All individual files are below 100 MiB. Their original ZIP container bytes are not tracked as oversized files; the import audit records container hashes and every unchanged member.
 
@@ -35,3 +37,7 @@ Reference 7 has also been expanded under source/ in its existing numbered folder
 ## Thirteen is the current total — 2 November 2026
 
 The Subtle Manipulator is reference 13. All thirteen have browsable source; no references 1–12 were renumbered. This supersedes earlier twelve-reference counts in the retained layout notes. Read the current canonical workflow and all project setup/source notes.
+
+## References 14 and 15 — 15 November 2026
+
+All fifteen projects have browsable source. Collagen includes its final and initial MP4s. Superfoods includes the editable composition, mixed audio and local render instructions.

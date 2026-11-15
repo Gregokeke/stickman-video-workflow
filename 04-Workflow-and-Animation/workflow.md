@@ -1509,3 +1509,8 @@ The audience should experience continuous visual engagement through meaningful m
 
 Ultimate objective: Deliver animation that is not only visually impressive but also exceptionally effective at communicating the narration through movement, interaction, and cinematic visual storytelling.
 
+## References 14 and 15 and the downward instructor pose — 15 November 2026
+
+The [reference catalog](../REFERENCE-PROJECTS.md) lists all fifteen browsable projects. Reference 14 is Collagen — The Hidden Scaffold and includes its final MP4. Reference 15 is Superfoods — Cellular Energy. Use its original README to render the supplied composition.
+
+Use the [downward-pointing instructor](references/instructor/04-downward.png) when the target sits below the presenter. Follow the [Instructor Guide](Instructor-Guide.md) for the native cane-tip anchor and target tracking.

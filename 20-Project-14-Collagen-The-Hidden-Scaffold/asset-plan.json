@@ -1,0 +1,532 @@
+[
+  {
+    "id": "brushing-hook",
+    "first_time": 0,
+    "phrase": "You notice blood in your sink whenever you brush your teeth",
+    "prompt": "Expressive A/D haired red male leaning over a white pedestal sink, toothbrush held naturally at mouth, widened worried eyes looking down at two small red blood specks in basin. Three-quarter view, full character and complete basin. No mirror/tap water stream/background.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/brushing-hook.png",
+    "sha256": "5d44850b1c8e795e774a5c3959d3f5fd85b03a94bf721464278583abcd9fcd53",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "blood-drop",
+    "first_time": 0.5,
+    "phrase": "blood in your sink",
+    "prompt": "One dimensional glossy saturated red blood droplet, rounded teardrop, no face or text.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/blood-drop.png",
+    "sha256": "18a18d168d7d79650c2efdca26be92f53ea06dc670e7c8974ea06d3b46849486",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "tooth",
+    "first_time": 2.04,
+    "phrase": "brush your teeth",
+    "prompt": "A pristine white three-root molar seated in a small saturated-red gum collar, realistic simplified dimensional dental model, no face. Label TOOTH beneath.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/tooth.png",
+    "sha256": "6506ac4336e498bad734a339f9f0bda03a0c96fdbed03cb758d3b60dfed763a9",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "worried",
+    "first_time": 2.84,
+    "phrase": "and then you get worried",
+    "source": "reference-projects/Leg-Power-Brain-Insurance-Project/Leg-Power-Brain-Insurance/assets/graphics/alarmed-host.png",
+    "file": "assets/graphics/worried.png",
+    "sha256": "f7fa032f14ca61babcc545e9b34a90b362a8a1450e12702050cdb4394f466565",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "relax",
+    "first_time": 4.38,
+    "phrase": "Well relax",
+    "source": "reference-projects/Leg-Power-Brain-Insurance-Project/Leg-Power-Brain-Insurance/assets/graphics/common-sense-host.png",
+    "file": "assets/graphics/relax.png",
+    "sha256": "d0e1c9681ac08ce767f2336cf39a9c9bb4e483d5ab892fc15009ed58b6fd6370",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "afterlife",
+    "first_time": 6.36,
+    "phrase": "not approaching the afterlife",
+    "source": "reference-projects/Leg-Power-Brain-Insurance-Project/Leg-Power-Brain-Insurance/assets/graphics/afterlife-ticket.png",
+    "file": "assets/graphics/afterlife.png",
+    "sha256": "b5a0bad7b61b82d45464e9e3be35da71429bfdd290100c3f7820642f56e1b7f3",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "collagen-body",
+    "first_time": 7.86,
+    "phrase": "Your body is just starving for collagen",
+    "prompt": "Hairless unclothed round stylized red stickman anatomy body, no gender anatomy, black simple worried face. A small open schematic torso window contains sparse red connective strands. Straight sturdy legs, rounded feet. Keep the figure flat with dimensional tissue in the window, no realistic muscles.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/collagen-body.png",
+    "sha256": "4f9fdfe70b614aabeeb4f18a1ebd5b86aa9caad2fe7d487fca78e29c4f65f04b",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "collagen",
+    "first_time": 9.74,
+    "phrase": "collagen",
+    "source": "reused-art/Dimensional collagen triple helix.png",
+    "file": "assets/graphics/collagen.png",
+    "sha256": "128240ba08ea5ce3139809e9ce2145d922d8d61842c88e819a307a65ef93e045",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "glue-bottle",
+    "first_time": 10.52,
+    "phrase": "the structural glue holding you together",
+    "prompt": "One dimensional red glue squeeze bottle with a short open nozzle and white inset label STRUCTURAL GLUE. No hand, no spill, no face. Clearly a visual metaphor.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/glue-bottle.png",
+    "sha256": "a33c920ef65d82bc2216c49db00664ace62a74a9d395eca2db8e52b0af8910c6",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "collagen-mesh",
+    "first_time": 11.36,
+    "phrase": "holding you together",
+    "source": "reused-art/Red collagen fiber healing mesh.png",
+    "file": "assets/graphics/collagen-mesh.png",
+    "sha256": "ea9b92eb9ad23ce5c9242359af58db361eb3b0874257613e5f6b1547b358d78e",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "mouth-section",
+    "first_time": 12.4,
+    "phrase": "In your mouth",
+    "prompt": "Dimensional cutaway of one white molar with its exposed root in red gingival tissue and a pink-white tooth enamel crown, root extends into a clean rectangular tissue block. Gingival surface in red; no face, no tongue. Label GUM TISSUE beneath. Show clear separable tissue strata and white negative space.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/mouth-section.png",
+    "sha256": "62a419633187f1a5fe15076193c8f5cd020b1352d3af4f1726d2e3ebb0e28660",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "weak-gum-scaffold",
+    "first_time": 13.14,
+    "phrase": "low collagen turns gums",
+    "prompt": "A dimensional close-up of weakened sparse collagen fiber support under a smooth red gum surface, two disconnected red wavy bundles with visible gaps in a white open tissue window, red top epithelial layer. Label LOW COLLAGEN beneath. No tooth or person.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/weak-gum-scaffold.png",
+    "sha256": "e9b1a24488e0e4c42ee7ae167912c47d53d8eac0969674c9be3fe10e451986e8",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "spongy-gum",
+    "first_time": 14.52,
+    "phrase": "soft and spongy",
+    "prompt": "One dimensional red gum tissue block with a soft rounded top and visibly porous internal lower cross-section; white pore spaces; no faces or people. Label SOFT GUMS beneath. The upper rim and lower porous body can later move as separate masked components.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/spongy-gum.png",
+    "sha256": "215f40a8c8089c411914c90477ab408f83fab7cc3e8baecb714cccf2ae839abc",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "brush-head",
+    "first_time": 15.96,
+    "phrase": "so brushing easily",
+    "prompt": "Standalone enlarged red toothbrush head with white flexible bristles. Long slim handle extends diagonally down-left from head; head points right; complete silhouette. Dimensional object, no hand/person, no toothpaste or lettering.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/brush-head.png",
+    "sha256": "66b5ce018af47832ee9278075a5876e957bbf9c32ea7c2bf2376d9fcf69b9ef5",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "surface-vessel",
+    "first_time": 17.0,
+    "phrase": "tears surface vessels",
+    "prompt": "One small horizontal red capillary directly beneath a thin red gum tissue surface, magnified cutaway with white open lumen, coherent wall. Upper capillary wall has a tiny central weak seam with NO flowing blood or rupture yet. Label SURFACE VESSEL beneath. Simple native structure for an actual tear reveal.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/surface-vessel.png",
+    "sha256": "7b46f9f8e8b8c14eb76d3a0e0fc658b09eef1d9fc32d1bc01f4e71a0bd871dc1",
+    "native_size": [
+      1774,
+      887
+    ]
+  },
+  {
+    "id": "bleeding-gum",
+    "first_time": 18.45,
+    "phrase": "makes gums bleed",
+    "prompt": "Dimensional close-up of a white molar with red gum cuff, with a small controlled bead of red blood along gumline. Non-graphic dental educational model, no face, no separate puddles. Label GUM BLEEDING beneath.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/bleeding-gum.png",
+    "sha256": "8f8961ff3e1edb83d900a81a8be0b05070050d78826d497efaff22e5432c83cb",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "skin-section",
+    "first_time": 19.52,
+    "phrase": "Under your skin",
+    "source": "reference-projects/Sugar-Two-Weeks-Editable-Project/Sugar-Two-Weeks/assets/graphics/skin-section.png",
+    "file": "assets/graphics/skin-section.png",
+    "sha256": "693a53924f7e7a88248e1814a463a651d04e57ccfeedc455e3fe9b67e22feb3f",
+    "native_size": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "id": "capillary",
+    "first_time": 20.52,
+    "phrase": "tiny blood pipes called capillaries",
+    "source": "reused-art/Red capillary cutaway with open lumen.png",
+    "file": "assets/graphics/capillary.png",
+    "sha256": "dbc7609df464c9338ef01994ea6a5870731534f100d93bddf6b4f8d63e588872",
+    "native_size": [
+      1752,
+      897
+    ]
+  },
+  {
+    "id": "red-cell",
+    "first_time": 21.02,
+    "phrase": "tiny blood pipes",
+    "prompt": "A single dimensional red biconcave red blood cell, three-quarter view, clear central depression, no face/text.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/red-cell.png",
+    "sha256": "de27e3b2ced18ba789b8c34d596ee88848ec58d4a040ae983706f2156a3bd5e6",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "vessel-sleeve",
+    "first_time": 22.3,
+    "phrase": "lose their protective wall",
+    "prompt": "One dimensional open collagen support sleeve surrounding a thin horizontal capillary: braided red fibrous outer cuff around a pale translucent narrow red capillary lumen. Two visibly distinct longitudinal upper/lower cuff sections meet along the horizontal axis. Label COLLAGEN SUPPORT beneath. No metal, no gears, no people. Coherent biological fibrous material.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/vessel-sleeve.png",
+    "sha256": "6eceb8959de60a3e76f040a96b5d6c09e311a790ce56f302f68df0a449abe99f",
+    "native_size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "id": "arm-bump",
+    "first_time": 23.96,
+    "phrase": "small bumps",
+    "prompt": "One flat A/D-style red bent forearm/hand in a red jacket cuff gently contacting the edge of a simple black table corner. Contact near forearm, no injury, no wound. Isolated coherent illustration with ample white separation between hand and table surface; red/black/white only.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/arm-bump.png",
+    "sha256": "290dd1465ed669b7feaed7bef92c273c3017d86928e8bb884b94cebf31a6b366",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "ruptured-vessel",
+    "first_time": 25.2,
+    "phrase": "make them burst",
+    "prompt": "Dimensional horizontal red capillary cutaway with a small central wall opening facing down. White empty lumen with two red cell shapes inside away from opening; no blood outside yet. Label FRAGILE CAPILLARY beneath. Complete left and right open ends, no people.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/ruptured-vessel.png",
+    "sha256": "58e35f632167bc64348caf4f2a59c535f76faeeba57852fda12f8916a4c49f78",
+    "native_size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "id": "blood-pool",
+    "first_time": 26.08,
+    "phrase": "pool blood underneath",
+    "prompt": "Dimensional shallow pool of red blood cells nestled under a thin translucent skin surface, educational schematic localized subcutaneous hematoma, no cut on the intact top skin. Red and white palette, no purple. Label UNDER THE SKIN beneath.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/blood-pool.png",
+    "sha256": "8dd69a4374deb29ed200021978a6850a1d64abea28f62ae672f4415c39345f3c",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "bruise",
+    "first_time": 27.04,
+    "phrase": "as a bruise",
+    "prompt": "A dimensional short rounded forearm patch in stylized red/white material, intact smooth pale surface with a dark red diffuse oval bruise beneath it. No open wounds, no blood drop, no person. Label BRUISE beneath.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/bruise.png",
+    "sha256": "63572e907dee9b271712a5a5ff63dba601f0a45cb76763a48116ff743664b58d",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "face-anatomy",
+    "first_time": 27.72,
+    "phrase": "On your face",
+    "prompt": "Hairless stylized red stickman head in three-quarter view with a small cheek cross-section window, no realistic human skin, no clothes. Flat red head with bold black outline, sparse black calm facial features; cheek window shows dimensional red fibrous support. No captions, no arrow, no body.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/face-anatomy.png",
+    "sha256": "b8a7b11613f4a1469449588ba7f8349a229906d7c260d13f321db9a429f5b4bf",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "facial-mesh",
+    "first_time": 28.66,
+    "phrase": "that weak collagen net caves in",
+    "prompt": "A free-standing dimensional red collagen lattice shaped as a shallow curved cheek-support scaffold, six crossing strands with large white openings, rounded upper and lower attachment beads. Sparse weak middle strands. Label FACIAL COLLAGEN beneath. No face or skin baked in; separable-looking upper and lower structure.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/facial-mesh.png",
+    "sha256": "d6593117edd9c498a549402dd7103216e70be30cf2d2626a22e1b600fa7aaa76",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "sagging-face",
+    "first_time": 30.7,
+    "phrase": "causing sagging skin",
+    "prompt": "A/D red male torso-up with same messy black hair and red jacket/black tee, mildly drooping cheeks and concerned frown, fingertips gently touching one lower cheek. Expressive exaggerated cartoon, no realistic skin, no anatomy inset, no arrows.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/sagging-face.png",
+    "sha256": "7f1c2d9dfb1c1879ad54ee0e5c5b9537d04fec45f5fc38879b8a97a5d09ea0a6",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "fine-lines",
+    "first_time": 31.94,
+    "phrase": "and fine lines",
+    "prompt": "Dimensional enlarged pale-red skin surface patch with three fine shallow crease lines, a small deeper skin cross-section beneath showing sparse red collagen. Label FINE LINES beneath. No face/person, no arrows.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/fine-lines.png",
+    "sha256": "45f85e8e0d009fd68761a0bac75e5f804005ae14bd46756d80e600ed5c4167f1",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "fibroblast",
+    "first_time": 33.06,
+    "phrase": "your body cannot weave collagen",
+    "prompt": "Dimensional elongated red fibroblast cell in cutaway, visible red nucleus, a clean membrane opening on right facing a small bundle of short red collagen strands outside. Label FIBROBLAST beneath. Leave a clear empty right-side route from membrane outlet to emerging strands; no people, no literal factory or mechanical gears.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/fibroblast.png",
+    "sha256": "f737919db670e6116bf39458de49b758eec1a17fa5fee4db5e7fadf27f6b12fc",
+    "native_size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "id": "peptides",
+    "first_time": 34.14,
+    "phrase": "weave collagen",
+    "source": "reference-projects/Kiwi-Small-Fruit-Big-Attitude-Project/Kiwi-Small-Fruit-Big-Attitude/assets/graphics/peptides.png",
+    "file": "assets/graphics/peptides.png",
+    "sha256": "b926a818b3c41159abc00cbca7b84267b1425cde8ba07649b0ffafd8734850c1",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "vitamin-c",
+    "first_time": 34.96,
+    "phrase": "without vitamin C",
+    "source": "reference-projects/Kiwi-Small-Fruit-Big-Attitude-Project/Kiwi-Small-Fruit-Big-Attitude/assets/graphics/vitamin-c.png",
+    "file": "assets/graphics/vitamin-c.png",
+    "sha256": "ae107294504d4419386db5737a729d028ad8f5cf1fd4b4adc79fb98055b68b76",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "acerola",
+    "first_time": 35.92,
+    "phrase": "eat acerola cherries",
+    "source": "reused-art/Ripe acerola cherry cluster with leaves.png",
+    "file": "assets/graphics/acerola.png",
+    "sha256": "abfe7f2ea33b380854f7b402e14c356ac6b2a40b5eab5d0d02e7520391ce448a",
+    "native_size": [
+      1402,
+      1122
+    ]
+  },
+  {
+    "id": "acerola-cut",
+    "first_time": 37.16,
+    "phrase": "Their massive vitamin C",
+    "prompt": "One ripe lobed red acerola cherry cut cleanly in half beside its other whole half, dimensional glossy red skin, pale white flesh with red veins and three accurately suggested seed cavities. No orange, no green, no extra fruits. Transparent. No label.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/acerola-cut.png",
+    "sha256": "89c307e1e0eddf283499143a9fd6191342d1147a96374a57c0ae52a78973e7d7",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "bioflavonoids",
+    "first_time": 38.64,
+    "phrase": "and bioflavonoids",
+    "prompt": "Dimensional schematic cluster of several red ball-and-stick flavonoid-like ring structures, no invented molecular formula or individual atom letters, neat biologically schematic cluster with white inset label BIOFLAVONOIDS. No people, no pill, no creature.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/bioflavonoids.png",
+    "sha256": "bc0603c76ed2c0a5298a79b95b67acbd1d1ef7e1e1b035f159f1bde916b16822",
+    "native_size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "id": "reinforced-vessel",
+    "first_time": 39.54,
+    "phrase": "lock vessels",
+    "prompt": "One dimensional horizontal red capillary cutaway reinforced by a coherent red collagen-fiber braided support sleeve. White open lumen, intact wall, no blood leak, distinct raised fiber bundles wrapped around outside. Label SUPPORTED VESSEL beneath. No literal lock, metal, people or arrows.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/reinforced-vessel.png",
+    "sha256": "d92ef3e1dd3aa667b9ecaf1a5f04bb67dd695a0521876c7fcc4d8ed45a64937c",
+    "native_size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "id": "skin-tight-face",
+    "first_time": 40.44,
+    "phrase": "and skin tight",
+    "prompt": "Torso-up A/D red male with same messy black hair, red jacket/black tee, relaxed smooth cheeks and confident slightly raised eyebrow; index finger lightly indicates cheek. No sparkles, no cosmetics, no realistic skin. Complete head/torso/hands.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/skin-tight-face.png",
+    "sha256": "bcef69e5d85621246a74502d4cac572a5fed68e6b1ca275627439369e68c42cd",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "repair-cell",
+    "first_time": 41.18,
+    "phrase": "boosting cellular repair",
+    "prompt": "Dimensional red animal cell cutaway, red nucleus and clear white cytoplasm, a small break in upper-right membrane edge with two clean rounded gap endpoints facing each other. Organelles stay internal and complete. Label CELL REPAIR beneath. No wrench, no person, no face, no arrows. Native membrane gap will visibly close during animation.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/repair-cell.png",
+    "sha256": "261d840a43dc0302a9399b17c84da53539bb6372c242a0def7438e4f0f79ba06",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "healthy-cell",
+    "first_time": 42.48,
+    "phrase": "cellular repair resulting state",
+    "source": "reference-projects/Fasting-Self-Recycling-Project/Fasting-Self-Recycling/assets/graphics/fresh-cell.png",
+    "file": "assets/graphics/healthy-cell.png",
+    "sha256": "6bf96c9289a00aca37f8aab88cd20cee7168040c0532110090a4f97393551df9",
+    "native_size": [
+      1225,
+      1284
+    ]
+  },
+  {
+    "id": "immune-cell",
+    "first_time": 43.18,
+    "phrase": "your immune system defenses",
+    "prompt": "Dimensional red neutrophil-like immune cell, rounded irregular cell membrane, several connected red nuclear lobes, small red granules and white cytoplasm, no face. Label IMMUNE CELL beneath. No bacteria or shield baked in.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/immune-cell.png",
+    "sha256": "70b982e313837d0f614a3141bf3e6af918e09421a65c34ff21587d5686ec9e49",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "shield",
+    "first_time": 44.26,
+    "phrase": "defenses an upgrade",
+    "source": "reference-projects/Kiwi-Small-Fruit-Big-Attitude-Project/Kiwi-Small-Fruit-Big-Attitude/assets/graphics/shield.png",
+    "file": "assets/graphics/shield.png",
+    "sha256": "a99c98df5aca27c5a3887ab187ef2db8b61df7273df8a56108806a324696746d",
+    "native_size": [
+      1312,
+      1199
+    ]
+  },
+  {
+    "id": "healthy-brushing",
+    "first_time": 45.32,
+    "phrase": "worry about falling apart early",
+    "prompt": "Same flat A/D haired red male standing upright, shoulders relaxed, cheerful confident expression, red jacket/black tee/red shorts and rounded sneakers, holding a red toothbrush casually at chest height with coherent closed grip, other palm open. Full body, no sink, no toothpaste, no other objects.",
+    "source": "new_imagegen",
+    "file": "assets/graphics/healthy-brushing.png",
+    "sha256": "45ea58f303cc64b5cfcabf6f8f8d2f1a6bc3adce0a06cd03ac0a03175e69a419",
+    "native_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "id": "crumbling-despair",
+    "file": "assets/graphics/crumbling-despair.png",
+    "first_time": 47.04,
+    "phrase": "falling apart early",
+    "source": "new_imagegen",
+    "prompt": "Wrinkled hairless character in despair, hands at temples, face visible, cracked outer limbs/coat prepared for actual fragment animation.",
+    "sha256": "581fb605011d694628658ece1a7e0d6465d69f045c12e3db3ea30b90aad23318"
+  }
+]

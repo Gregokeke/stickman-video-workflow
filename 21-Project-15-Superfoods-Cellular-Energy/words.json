@@ -1,0 +1,818 @@
+[
+  {
+    "word": " Tired",
+    "start": 0.0,
+    "end": 0.34,
+    "probability": 0.7452811002731323
+  },
+  {
+    "word": " all",
+    "start": 0.34,
+    "end": 0.54,
+    "probability": 0.9614168405532837
+  },
+  {
+    "word": " the",
+    "start": 0.54,
+    "end": 0.68,
+    "probability": 0.9908361434936523
+  },
+  {
+    "word": " time?",
+    "start": 0.68,
+    "end": 0.98,
+    "probability": 0.9981234669685364
+  },
+  {
+    "word": " Struggling",
+    "start": 1.56,
+    "end": 1.84,
+    "probability": 0.9595484336217245
+  },
+  {
+    "word": " to",
+    "start": 1.84,
+    "end": 2.02,
+    "probability": 0.992398202419281
+  },
+  {
+    "word": " focus?",
+    "start": 2.02,
+    "end": 2.42,
+    "probability": 0.9942477941513062
+  },
+  {
+    "word": " Feel",
+    "start": 2.86,
+    "end": 3.02,
+    "probability": 0.8993929028511047
+  },
+  {
+    "word": " exhausted",
+    "start": 3.02,
+    "end": 3.56,
+    "probability": 0.9986528158187866
+  },
+  {
+    "word": " at",
+    "start": 3.56,
+    "end": 4.04,
+    "probability": 0.9892286062240601
+  },
+  {
+    "word": " the",
+    "start": 4.04,
+    "end": 4.14,
+    "probability": 0.9968554973602295
+  },
+  {
+    "word": " beginning",
+    "start": 4.14,
+    "end": 4.42,
+    "probability": 0.9857463836669922
+  },
+  {
+    "word": " of",
+    "start": 4.42,
+    "end": 4.66,
+    "probability": 0.9957491159439087
+  },
+  {
+    "word": " your",
+    "start": 4.66,
+    "end": 4.78,
+    "probability": 0.9894827604293823
+  },
+  {
+    "word": " day?",
+    "start": 4.78,
+    "end": 5.04,
+    "probability": 0.99921715259552
+  },
+  {
+    "word": " These",
+    "start": 5.46,
+    "end": 5.6,
+    "probability": 0.6958054900169373
+  },
+  {
+    "word": " are",
+    "start": 5.6,
+    "end": 5.78,
+    "probability": 0.9971756935119629
+  },
+  {
+    "word": " signs",
+    "start": 5.78,
+    "end": 6.1,
+    "probability": 0.9944183826446533
+  },
+  {
+    "word": " your",
+    "start": 6.1,
+    "end": 6.28,
+    "probability": 0.9798842668533325
+  },
+  {
+    "word": " body",
+    "start": 6.28,
+    "end": 6.56,
+    "probability": 0.9991651773452759
+  },
+  {
+    "word": " is",
+    "start": 6.56,
+    "end": 6.78,
+    "probability": 0.9965221881866455
+  },
+  {
+    "word": " underperforming",
+    "start": 6.78,
+    "end": 7.44,
+    "probability": 0.904784768819809
+  },
+  {
+    "word": " on",
+    "start": 7.44,
+    "end": 7.8,
+    "probability": 0.9944813251495361
+  },
+  {
+    "word": " a",
+    "start": 7.8,
+    "end": 7.88,
+    "probability": 0.9940357208251953
+  },
+  {
+    "word": " cellular",
+    "start": 7.88,
+    "end": 8.22,
+    "probability": 0.9935271739959717
+  },
+  {
+    "word": " level,",
+    "start": 8.22,
+    "end": 8.76,
+    "probability": 0.9973504543304443
+  },
+  {
+    "word": " and",
+    "start": 8.96,
+    "end": 9.06,
+    "probability": 0.9802844524383545
+  },
+  {
+    "word": " you",
+    "start": 9.06,
+    "end": 9.2,
+    "probability": 0.9922429919242859
+  },
+  {
+    "word": " think",
+    "start": 9.2,
+    "end": 9.4,
+    "probability": 0.9909167885780334
+  },
+  {
+    "word": " you're",
+    "start": 9.4,
+    "end": 9.58,
+    "probability": 0.9755789041519165
+  },
+  {
+    "word": " just",
+    "start": 9.58,
+    "end": 9.76,
+    "probability": 0.9371171593666077
+  },
+  {
+    "word": " lazy?",
+    "start": 9.76,
+    "end": 10.08,
+    "probability": 0.9914878606796265
+  },
+  {
+    "word": " You're",
+    "start": 10.54,
+    "end": 10.68,
+    "probability": 0.5047873007133603
+  },
+  {
+    "word": " not.",
+    "start": 10.68,
+    "end": 11.24,
+    "probability": 0.9974357485771179
+  },
+  {
+    "word": " Thing",
+    "start": 11.48,
+    "end": 11.62,
+    "probability": 0.5112566351890564
+  },
+  {
+    "word": " is,",
+    "start": 11.62,
+    "end": 11.88,
+    "probability": 0.9986458420753479
+  },
+  {
+    "word": " it's",
+    "start": 12.18,
+    "end": 12.36,
+    "probability": 0.9814363718032837
+  },
+  {
+    "word": " not",
+    "start": 12.36,
+    "end": 12.54,
+    "probability": 0.993217408657074
+  },
+  {
+    "word": " just",
+    "start": 12.54,
+    "end": 12.8,
+    "probability": 0.9964569211006165
+  },
+  {
+    "word": " stress.",
+    "start": 12.8,
+    "end": 13.18,
+    "probability": 0.9990876913070679
+  },
+  {
+    "word": " It's",
+    "start": 13.64,
+    "end": 13.74,
+    "probability": 0.9947322607040405
+  },
+  {
+    "word": " due",
+    "start": 13.74,
+    "end": 13.9,
+    "probability": 0.9995949864387512
+  },
+  {
+    "word": " to",
+    "start": 13.9,
+    "end": 14.0,
+    "probability": 0.9990541338920593
+  },
+  {
+    "word": " poor",
+    "start": 14.0,
+    "end": 14.24,
+    "probability": 0.9976855516433716
+  },
+  {
+    "word": " circulation,",
+    "start": 14.24,
+    "end": 14.88,
+    "probability": 0.9971035122871399
+  },
+  {
+    "word": " inferior",
+    "start": 15.4,
+    "end": 15.58,
+    "probability": 0.9920676946640015
+  },
+  {
+    "word": " immune",
+    "start": 15.58,
+    "end": 16.12,
+    "probability": 0.9990240335464478
+  },
+  {
+    "word": " system,",
+    "start": 16.12,
+    "end": 16.6,
+    "probability": 0.9931290149688721
+  },
+  {
+    "word": " and",
+    "start": 16.96,
+    "end": 17.06,
+    "probability": 0.9987478256225586
+  },
+  {
+    "word": " weak",
+    "start": 17.06,
+    "end": 17.26,
+    "probability": 0.9998515844345093
+  },
+  {
+    "word": " cellular",
+    "start": 17.26,
+    "end": 17.76,
+    "probability": 0.9857721924781799
+  },
+  {
+    "word": " energy",
+    "start": 17.76,
+    "end": 18.16,
+    "probability": 0.9952031373977661
+  },
+  {
+    "word": " levels.",
+    "start": 18.16,
+    "end": 18.58,
+    "probability": 0.9979634284973145
+  },
+  {
+    "word": " To",
+    "start": 19.24,
+    "end": 19.4,
+    "probability": 0.9905394315719604
+  },
+  {
+    "word": " fix",
+    "start": 19.4,
+    "end": 19.58,
+    "probability": 0.9980093836784363
+  },
+  {
+    "word": " that,",
+    "start": 19.58,
+    "end": 19.86,
+    "probability": 0.9985452890396118
+  },
+  {
+    "word": " take",
+    "start": 20.04,
+    "end": 20.16,
+    "probability": 0.9952902793884277
+  },
+  {
+    "word": " nutrients",
+    "start": 20.16,
+    "end": 20.44,
+    "probability": 0.9963059425354004
+  },
+  {
+    "word": " like",
+    "start": 20.44,
+    "end": 20.92,
+    "probability": 0.9577556252479553
+  },
+  {
+    "word": " ginger.",
+    "start": 20.92,
+    "end": 21.36,
+    "probability": 0.855025053024292
+  },
+  {
+    "word": " It",
+    "start": 21.78,
+    "end": 21.78,
+    "probability": 0.9877541661262512
+  },
+  {
+    "word": " boosts",
+    "start": 21.78,
+    "end": 22.0,
+    "probability": 0.9941611886024475
+  },
+  {
+    "word": " circulation",
+    "start": 22.0,
+    "end": 22.52,
+    "probability": 0.9982446432113647
+  },
+  {
+    "word": " and",
+    "start": 22.52,
+    "end": 22.98,
+    "probability": 0.8898620009422302
+  },
+  {
+    "word": " restores",
+    "start": 22.98,
+    "end": 23.2,
+    "probability": 0.9971320629119873
+  },
+  {
+    "word": " cellular",
+    "start": 23.2,
+    "end": 23.82,
+    "probability": 0.9977254271507263
+  },
+  {
+    "word": " energy.",
+    "start": 23.82,
+    "end": 24.26,
+    "probability": 0.9992990493774414
+  },
+  {
+    "word": " Lemon.",
+    "start": 24.72,
+    "end": 25.12,
+    "probability": 0.9471285939216614
+  },
+  {
+    "word": " Its",
+    "start": 25.56,
+    "end": 25.66,
+    "probability": 0.8888196647167206
+  },
+  {
+    "word": " vitamin",
+    "start": 25.66,
+    "end": 25.82,
+    "probability": 0.8574929237365723
+  },
+  {
+    "word": " C",
+    "start": 25.82,
+    "end": 26.26,
+    "probability": 0.9653392434120178
+  },
+  {
+    "word": " strengthens",
+    "start": 26.26,
+    "end": 26.6,
+    "probability": 0.9623358845710754
+  },
+  {
+    "word": " immune",
+    "start": 26.6,
+    "end": 27.22,
+    "probability": 0.9949659705162048
+  },
+  {
+    "word": " defenses.",
+    "start": 27.22,
+    "end": 27.52,
+    "probability": 0.9880138635635376
+  },
+  {
+    "word": " Acerola.",
+    "start": 28.28,
+    "end": 28.92,
+    "probability": 0.3832826266686122
+  },
+  {
+    "word": " Its",
+    "start": 29.14,
+    "end": 29.22,
+    "probability": 0.8786088824272156
+  },
+  {
+    "word": " ultra",
+    "start": 29.22,
+    "end": 29.54,
+    "probability": 0.8363770246505737
+  },
+  {
+    "word": "-high",
+    "start": 29.54,
+    "end": 29.82,
+    "probability": 0.7448573857545853
+  },
+  {
+    "word": " vitamin",
+    "start": 29.82,
+    "end": 30.14,
+    "probability": 0.8491518497467041
+  },
+  {
+    "word": " C",
+    "start": 30.14,
+    "end": 30.48,
+    "probability": 0.969937801361084
+  },
+  {
+    "word": " speeds",
+    "start": 30.48,
+    "end": 30.92,
+    "probability": 0.9858306050300598
+  },
+  {
+    "word": " up",
+    "start": 30.92,
+    "end": 31.12,
+    "probability": 0.991061270236969
+  },
+  {
+    "word": " healing.",
+    "start": 31.12,
+    "end": 31.32,
+    "probability": 0.9874023795127869
+  },
+  {
+    "word": " Apple.",
+    "start": 31.88,
+    "end": 32.24,
+    "probability": 0.9860092997550964
+  },
+  {
+    "word": " Its",
+    "start": 32.54,
+    "end": 32.58,
+    "probability": 0.8167166709899902
+  },
+  {
+    "word": " fiber",
+    "start": 32.58,
+    "end": 32.84,
+    "probability": 0.955333411693573
+  },
+  {
+    "word": " balances",
+    "start": 32.84,
+    "end": 33.38,
+    "probability": 0.8886817097663879
+  },
+  {
+    "word": " blood",
+    "start": 33.38,
+    "end": 33.72,
+    "probability": 0.9922353625297546
+  },
+  {
+    "word": " sugar",
+    "start": 33.72,
+    "end": 34.0,
+    "probability": 0.9847773313522339
+  },
+  {
+    "word": " and",
+    "start": 34.0,
+    "end": 34.34,
+    "probability": 0.9377434849739075
+  },
+  {
+    "word": " fixes",
+    "start": 34.34,
+    "end": 34.66,
+    "probability": 0.9936941266059875
+  },
+  {
+    "word": " unstable",
+    "start": 34.66,
+    "end": 35.0,
+    "probability": 0.9724875688552856
+  },
+  {
+    "word": " energy.",
+    "start": 35.0,
+    "end": 35.76,
+    "probability": 0.9972165822982788
+  },
+  {
+    "word": " Agave.",
+    "start": 36.26,
+    "end": 36.5,
+    "probability": 0.8759172558784485
+  },
+  {
+    "word": " Its",
+    "start": 36.86,
+    "end": 36.94,
+    "probability": 0.8589324951171875
+  },
+  {
+    "word": " prebiotics",
+    "start": 36.94,
+    "end": 37.46,
+    "probability": 0.9198847611745199
+  },
+  {
+    "word": " restore",
+    "start": 37.46,
+    "end": 37.78,
+    "probability": 0.9671607613563538
+  },
+  {
+    "word": " healthy",
+    "start": 37.78,
+    "end": 38.34,
+    "probability": 0.99430251121521
+  },
+  {
+    "word": " gut",
+    "start": 38.34,
+    "end": 38.7,
+    "probability": 0.9959961175918579
+  },
+  {
+    "word": " bacteria.",
+    "start": 38.7,
+    "end": 39.06,
+    "probability": 0.9982282519340515
+  },
+  {
+    "word": " Cayenne",
+    "start": 39.7,
+    "end": 40.0,
+    "probability": 0.6926579624414444
+  },
+  {
+    "word": " pepper.",
+    "start": 40.0,
+    "end": 40.22,
+    "probability": 0.6845717430114746
+  },
+  {
+    "word": " It",
+    "start": 40.6,
+    "end": 40.62,
+    "probability": 0.9745486974716187
+  },
+  {
+    "word": " improves",
+    "start": 40.62,
+    "end": 40.98,
+    "probability": 0.9990052580833435
+  },
+  {
+    "word": " oxygen",
+    "start": 40.98,
+    "end": 41.42,
+    "probability": 0.9933224320411682
+  },
+  {
+    "word": " delivery",
+    "start": 41.42,
+    "end": 41.82,
+    "probability": 0.9910550117492676
+  },
+  {
+    "word": " and",
+    "start": 41.82,
+    "end": 42.3,
+    "probability": 0.9872565269470215
+  },
+  {
+    "word": " circulation.",
+    "start": 42.3,
+    "end": 42.68,
+    "probability": 0.9964003562927246
+  },
+  {
+    "word": " If",
+    "start": 43.28,
+    "end": 43.3,
+    "probability": 0.9901888966560364
+  },
+  {
+    "word": " you",
+    "start": 43.3,
+    "end": 43.4,
+    "probability": 0.9984228610992432
+  },
+  {
+    "word": " want",
+    "start": 43.4,
+    "end": 43.56,
+    "probability": 0.9152002334594727
+  },
+  {
+    "word": " to",
+    "start": 43.56,
+    "end": 43.64,
+    "probability": 0.9958576560020447
+  },
+  {
+    "word": " stay",
+    "start": 43.64,
+    "end": 43.84,
+    "probability": 0.9983250498771667
+  },
+  {
+    "word": " healthy",
+    "start": 43.84,
+    "end": 44.12,
+    "probability": 0.998153030872345
+  },
+  {
+    "word": " and",
+    "start": 44.12,
+    "end": 44.42,
+    "probability": 0.9856334328651428
+  },
+  {
+    "word": " boost",
+    "start": 44.42,
+    "end": 44.64,
+    "probability": 0.9912458062171936
+  },
+  {
+    "word": " your",
+    "start": 44.64,
+    "end": 44.86,
+    "probability": 0.9947598576545715
+  },
+  {
+    "word": " immune",
+    "start": 44.86,
+    "end": 45.1,
+    "probability": 0.9993801116943359
+  },
+  {
+    "word": " system",
+    "start": 45.1,
+    "end": 45.54,
+    "probability": 0.9967001080513
+  },
+  {
+    "word": " while",
+    "start": 45.54,
+    "end": 45.92,
+    "probability": 0.7427024245262146
+  },
+  {
+    "word": " maintaining",
+    "start": 45.92,
+    "end": 46.4,
+    "probability": 0.998846173286438
+  },
+  {
+    "word": " stable",
+    "start": 46.4,
+    "end": 46.78,
+    "probability": 0.9936510920524597
+  },
+  {
+    "word": " energy",
+    "start": 46.78,
+    "end": 47.18,
+    "probability": 0.993682861328125
+  },
+  {
+    "word": " levels,",
+    "start": 47.18,
+    "end": 47.62,
+    "probability": 0.9967111349105835
+  },
+  {
+    "word": " take",
+    "start": 47.9,
+    "end": 48.04,
+    "probability": 0.9869105219841003
+  },
+  {
+    "word": " these",
+    "start": 48.04,
+    "end": 48.26,
+    "probability": 0.9469183087348938
+  },
+  {
+    "word": " superfoods",
+    "start": 48.26,
+    "end": 48.96,
+    "probability": 0.9179507295290629
+  },
+  {
+    "word": " daily,",
+    "start": 48.96,
+    "end": 49.12,
+    "probability": 0.9970429539680481
+  },
+  {
+    "word": " or",
+    "start": 49.62,
+    "end": 49.76,
+    "probability": 0.9960618615150452
+  },
+  {
+    "word": " juice",
+    "start": 49.76,
+    "end": 50.06,
+    "probability": 0.9856845140457153
+  },
+  {
+    "word": " them",
+    "start": 50.06,
+    "end": 50.3,
+    "probability": 0.9983950257301331
+  },
+  {
+    "word": " all",
+    "start": 50.3,
+    "end": 50.44,
+    "probability": 0.8878200054168701
+  },
+  {
+    "word": " together",
+    "start": 50.44,
+    "end": 50.68,
+    "probability": 0.9987533092498779
+  },
+  {
+    "word": " for",
+    "start": 50.68,
+    "end": 51.04,
+    "probability": 0.9963204860687256
+  },
+  {
+    "word": " easier",
+    "start": 51.04,
+    "end": 51.3,
+    "probability": 0.9958912134170532
+  },
+  {
+    "word": " consumption.",
+    "start": 51.3,
+    "end": 51.64,
+    "probability": 0.9972836971282959
+  }
+]

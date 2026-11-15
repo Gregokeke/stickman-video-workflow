@@ -1,0 +1,552 @@
+[
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 0.03515,
+    "attack_target": 0.1,
+    "gain_db": -8,
+    "purpose": "opening approach",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "A11",
+    "file": "assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+    "start": 0.61885,
+    "attack_target": 0.67,
+    "gain_db": -8,
+    "purpose": "blood bead",
+    "duration": 0.285,
+    "sha256": "c41ab00bbd9df6720dbb61cefe98f59535f71145459cc54c205cf61b8b2d9d7c"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 2.14875,
+    "attack_target": 2.2,
+    "gain_db": -8,
+    "purpose": "tooth detail",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "C22",
+    "file": "assets/sfx/C22_Low_to_High_Boing_01.wav",
+    "start": 2.99483,
+    "attack_target": 3.05,
+    "gain_db": -10,
+    "purpose": "worried reaction",
+    "duration": 0.559,
+    "sha256": "3da5237a324743311028732287342b1ba203ea29a28625bbd3ae3cf74c00cda8"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 4.50769,
+    "attack_target": 4.55,
+    "gain_db": -10,
+    "purpose": "relax",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "B20",
+    "file": "assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+    "start": 6.42396,
+    "attack_target": 6.48,
+    "gain_db": -10,
+    "purpose": "afterlife ticket",
+    "duration": 0.54,
+    "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+  },
+  {
+    "source_id": "B27",
+    "file": "assets/sfx/B27_Dry_Double_Tick_01.wav",
+    "start": 6.89165,
+    "attack_target": 6.95,
+    "gain_db": -12,
+    "purpose": "ticket negation",
+    "duration": 0.305,
+    "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+  },
+  {
+    "source_id": "B21",
+    "file": "assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+    "start": 7.95635,
+    "attack_target": 8.04,
+    "gain_db": -11,
+    "purpose": "anatomy reveal",
+    "duration": 1.163,
+    "sha256": "1b08a84c261a1dbafd4964edf977d02f15ab53c69804f6b6e4b69782ab514cce"
+  },
+  {
+    "source_id": "A04",
+    "file": "assets/sfx/A04_Rising_Digital_Boing_01.wav",
+    "start": 9.86535,
+    "attack_target": 9.92,
+    "gain_db": -12,
+    "purpose": "collagen extraction",
+    "duration": 0.584,
+    "sha256": "6a60553d401fa07dc10722406c91ab3173b1b08e5739f1e3a2db10538b42e97e"
+  },
+  {
+    "source_id": "B15",
+    "file": "assets/sfx/B15_Rounded_Plop_01.wav",
+    "start": 10.62738,
+    "attack_target": 10.68,
+    "gain_db": -10,
+    "purpose": "glue metaphor",
+    "duration": 0.342,
+    "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+  },
+  {
+    "source_id": "C08",
+    "file": "assets/sfx/C08_Bubble_Plop_05.wav",
+    "start": 11.52465,
+    "attack_target": 11.58,
+    "gain_db": -11,
+    "purpose": "mesh connection",
+    "duration": 0.232,
+    "sha256": "08039b619c44d4f4d6b9551fb96c6670b1149fa3d1b3ed8ae20a63dce0dbfc30"
+  },
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 12.50515,
+    "attack_target": 12.57,
+    "gain_db": -9,
+    "purpose": "gum magnification",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 13.25875,
+    "attack_target": 13.31,
+    "gain_db": -12,
+    "purpose": "weak support",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "C10",
+    "file": "assets/sfx/C10_Short_Cartoon_Plop_Swoop_01.wav",
+    "start": 14.63502,
+    "attack_target": 14.69,
+    "gain_db": -11,
+    "purpose": "porous gum",
+    "duration": 0.302,
+    "sha256": "574663669d88ccb3360d2853cd613ca188dcc2320b2ecac170ea87eaab8cc52b"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 15.29769,
+    "attack_target": 15.34,
+    "gain_db": -11,
+    "purpose": "compression",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "B20",
+    "file": "assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+    "start": 16.06396,
+    "attack_target": 16.12,
+    "gain_db": -13,
+    "purpose": "brush approach",
+    "duration": 0.54,
+    "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 16.67769,
+    "attack_target": 16.72,
+    "gain_db": -14,
+    "purpose": "gentle bristle contact",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "B02",
+    "file": "assets/sfx/B02_Dry_Shutter_Click_01.wav",
+    "start": 17.39071,
+    "attack_target": 17.44,
+    "gain_db": -15,
+    "purpose": "surface vessel",
+    "duration": 0.312,
+    "sha256": "181659ac2b54a24cd8763cef976f10c860e30d8ed54aca5bdcd4ff6abd0fade8"
+  },
+  {
+    "source_id": "B27",
+    "file": "assets/sfx/B27_Dry_Double_Tick_01.wav",
+    "start": 17.76165,
+    "attack_target": 17.82,
+    "gain_db": -17,
+    "purpose": "tiny surface tear",
+    "duration": 0.305,
+    "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+  },
+  {
+    "source_id": "A11",
+    "file": "assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+    "start": 18.76885,
+    "attack_target": 18.82,
+    "gain_db": -11,
+    "purpose": "gum bleed consequence",
+    "duration": 0.285,
+    "sha256": "c41ab00bbd9df6720dbb61cefe98f59535f71145459cc54c205cf61b8b2d9d7c"
+  },
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 19.63515,
+    "attack_target": 19.7,
+    "gain_db": -9,
+    "purpose": "skin cutaway",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 20.64875,
+    "attack_target": 20.7,
+    "gain_db": -10,
+    "purpose": "capillary magnification",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "C08",
+    "file": "assets/sfx/C08_Bubble_Plop_05.wav",
+    "start": 21.14465,
+    "attack_target": 21.2,
+    "gain_db": -14,
+    "purpose": "red cell",
+    "duration": 0.232,
+    "sha256": "08039b619c44d4f4d6b9551fb96c6670b1149fa3d1b3ed8ae20a63dce0dbfc30"
+  },
+  {
+    "source_id": "B21",
+    "file": "assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+    "start": 22.38635,
+    "attack_target": 22.47,
+    "gain_db": -13,
+    "purpose": "support sleeve",
+    "duration": 1.163,
+    "sha256": "1b08a84c261a1dbafd4964edf977d02f15ab53c69804f6b6e4b69782ab514cce"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 22.99769,
+    "attack_target": 23.04,
+    "gain_db": -10,
+    "purpose": "support separates",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "A02",
+    "file": "assets/sfx/A02_Slap_Clap_Reverb_01.wav",
+    "start": 24.38492,
+    "attack_target": 24.43,
+    "gain_db": -17,
+    "purpose": "small bump",
+    "duration": 1.288,
+    "sha256": "98a4c218efa5011d50525bcca9246bbbe609b0d480fbd49ab25e3d7acdbdfed2"
+  },
+  {
+    "source_id": "C20",
+    "file": "assets/sfx/C20_Dry_Crack_Snap_01.wav",
+    "start": 25.38654,
+    "attack_target": 25.43,
+    "gain_db": -18,
+    "purpose": "fragile vessel",
+    "duration": 0.598,
+    "sha256": "b898ae98e91203488dba0d6620e3326c79b120a290193f0439e5c5e7eb74a0cb"
+  },
+  {
+    "source_id": "C09",
+    "file": "assets/sfx/C09_Liquid_Boing_Plop_01.wav",
+    "start": 26.20321,
+    "attack_target": 26.25,
+    "gain_db": -16,
+    "purpose": "subsurface pool",
+    "duration": 1.276,
+    "sha256": "cb8394e49fb522f74121ff17c068911156b104dd04e730b162944dc214ff5c54"
+  },
+  {
+    "source_id": "B15",
+    "file": "assets/sfx/B15_Rounded_Plop_01.wav",
+    "start": 27.15738,
+    "attack_target": 27.21,
+    "gain_db": -11,
+    "purpose": "bruise",
+    "duration": 0.342,
+    "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+  },
+  {
+    "source_id": "B31",
+    "file": "assets/sfx/B31_Swiping_Whoosh_01.wav",
+    "start": 27.67802,
+    "attack_target": 27.74,
+    "gain_db": -12,
+    "purpose": "face turn",
+    "duration": 0.905,
+    "sha256": "d652161774c8419aa204602637e4ec64fe653f40e6dba915320e825d4f36f70c"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 28.78875,
+    "attack_target": 28.84,
+    "gain_db": -12,
+    "purpose": "facial lattice",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "C19",
+    "file": "assets/sfx/C19_Cartoon_Pitch_Rise_01.wav",
+    "start": 29.81931,
+    "attack_target": 29.88,
+    "gain_db": -15,
+    "purpose": "mesh bows",
+    "duration": 0.507,
+    "sha256": "099b705cfc9129c9fe09631e19036f311de3be3667303325272147493f80b780"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 30.83769,
+    "attack_target": 30.88,
+    "gain_db": -13,
+    "purpose": "sagging consequence",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "B27",
+    "file": "assets/sfx/B27_Dry_Double_Tick_01.wav",
+    "start": 32.22165,
+    "attack_target": 32.28,
+    "gain_db": -15,
+    "purpose": "crease detail",
+    "duration": 0.305,
+    "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+  },
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 33.17515,
+    "attack_target": 33.24,
+    "gain_db": -10,
+    "purpose": "fibroblast",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "C10",
+    "file": "assets/sfx/C10_Short_Cartoon_Plop_Swoop_01.wav",
+    "start": 34.24502,
+    "attack_target": 34.3,
+    "gain_db": -13,
+    "purpose": "peptide secretion",
+    "duration": 0.302,
+    "sha256": "574663669d88ccb3360d2853cd613ca188dcc2320b2ecac170ea87eaab8cc52b"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 35.06875,
+    "attack_target": 35.12,
+    "gain_db": -11,
+    "purpose": "cofactor",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "B21",
+    "file": "assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+    "start": 36.01635,
+    "attack_target": 36.1,
+    "gain_db": -10,
+    "purpose": "acerola hero",
+    "duration": 1.163,
+    "sha256": "1b08a84c261a1dbafd4964edf977d02f15ab53c69804f6b6e4b69782ab514cce"
+  },
+  {
+    "source_id": "B15",
+    "file": "assets/sfx/B15_Rounded_Plop_01.wav",
+    "start": 37.28738,
+    "attack_target": 37.34,
+    "gain_db": -12,
+    "purpose": "cut fruit",
+    "duration": 0.342,
+    "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+  },
+  {
+    "source_id": "A11",
+    "file": "assets/sfx/A11_Soft_Bubble_Plop_01.wav",
+    "start": 37.88885,
+    "attack_target": 37.94,
+    "gain_db": -12,
+    "purpose": "vitamin source",
+    "duration": 0.285,
+    "sha256": "c41ab00bbd9df6720dbb61cefe98f59535f71145459cc54c205cf61b8b2d9d7c"
+  },
+  {
+    "source_id": "C08",
+    "file": "assets/sfx/C08_Bubble_Plop_05.wav",
+    "start": 38.76465,
+    "attack_target": 38.82,
+    "gain_db": -12,
+    "purpose": "bioflavonoids",
+    "duration": 0.232,
+    "sha256": "08039b619c44d4f4d6b9551fb96c6670b1149fa3d1b3ed8ae20a63dce0dbfc30"
+  },
+  {
+    "source_id": "B20",
+    "file": "assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+    "start": 39.67396,
+    "attack_target": 39.73,
+    "gain_db": -11,
+    "purpose": "reinforced vessel",
+    "duration": 0.54,
+    "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+  },
+  {
+    "source_id": "B27",
+    "file": "assets/sfx/B27_Dry_Double_Tick_01.wav",
+    "start": 40.10165,
+    "attack_target": 40.16,
+    "gain_db": -12,
+    "purpose": "support closes",
+    "duration": 0.305,
+    "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 40.57769,
+    "attack_target": 40.62,
+    "gain_db": -12,
+    "purpose": "healthy face",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 41.37515,
+    "attack_target": 41.44,
+    "gain_db": -11,
+    "purpose": "repair cell",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "C14",
+    "file": "assets/sfx/C14_Success_Notification_Blip_01.wav",
+    "start": 42.13033,
+    "attack_target": 42.17,
+    "gain_db": -14,
+    "purpose": "membrane closes",
+    "duration": 0.929,
+    "sha256": "4b160779a193fe9b0e2897cda9cc4dbb25018b8c98ae7f0ace0b03b3e482ca8b"
+  },
+  {
+    "source_id": "B08",
+    "file": "assets/sfx/B08_Soft_Bubble_Plop_02.wav",
+    "start": 42.60875,
+    "attack_target": 42.66,
+    "gain_db": -13,
+    "purpose": "healthy cell result",
+    "duration": 0.239,
+    "sha256": "62f51515854826b0777871d1e3aae3c6c1e32f4d6341ca0323be4fc15c2ca193"
+  },
+  {
+    "source_id": "B21",
+    "file": "assets/sfx/B21_Low_Whoosh_Pulse_01.wav",
+    "start": 43.27635,
+    "attack_target": 43.36,
+    "gain_db": -12,
+    "purpose": "immune defense",
+    "duration": 1.163,
+    "sha256": "1b08a84c261a1dbafd4964edf977d02f15ab53c69804f6b6e4b69782ab514cce"
+  },
+  {
+    "source_id": "B15",
+    "file": "assets/sfx/B15_Rounded_Plop_01.wav",
+    "start": 44.38738,
+    "attack_target": 44.44,
+    "gain_db": -12,
+    "purpose": "shield",
+    "duration": 0.342,
+    "sha256": "201f78068cadbdb4e1586dff169b98903091a22a2e70d296e73497b17531e34e"
+  },
+  {
+    "source_id": "B19b",
+    "file": "assets/sfx/B19b_Metallic_Ting_Ring_01.wav",
+    "start": 44.9701,
+    "attack_target": 44.98,
+    "gain_db": -17,
+    "purpose": "upgrade",
+    "duration": 1.641,
+    "sha256": "119e22822431b72e13a1e1f9576427e3fb037a9868054e01a07b35e85776c5e9"
+  },
+  {
+    "source_id": "O01",
+    "file": "assets/sfx/O01_Original_Project_Whoosh_Level_Matched.wav",
+    "start": 45.43515,
+    "attack_target": 45.5,
+    "gain_db": -10,
+    "purpose": "healthy toothbrush centered closing",
+    "duration": 0.43,
+    "sha256": "0eda27faa3e38ec3d06e273013ca685fbfd32ecefc75be13587c5c38973a2968"
+  },
+  {
+    "source_id": "B06",
+    "file": "assets/sfx/B06_Soft_Air_Brush_01.wav",
+    "start": 46.93769,
+    "attack_target": 46.98,
+    "gain_db": -12,
+    "purpose": "toothbrush character sidelines",
+    "duration": 0.499,
+    "sha256": "2ef83770d54b33aa4563c6d9074771ead42f319bf1c8b174af699638a5f51f26"
+  },
+  {
+    "source_id": "B20",
+    "file": "assets/sfx/B20_Fast_Whip_Swoosh_01.wav",
+    "start": 47.10396,
+    "attack_target": 47.16,
+    "gain_db": -12,
+    "purpose": "despair character takes focus",
+    "duration": 0.54,
+    "sha256": "02cdc66718e48e581c43fb2f1933215bc28a39f05f3f5a490321f1d7fa573040"
+  },
+  {
+    "source_id": "C20",
+    "file": "assets/sfx/C20_Dry_Crack_Snap_01.wav",
+    "start": 47.49654,
+    "attack_target": 47.54,
+    "gain_db": -18,
+    "purpose": "body chunks detach",
+    "duration": 0.598,
+    "sha256": "b898ae98e91203488dba0d6620e3326c79b120a290193f0439e5c5e7eb74a0cb"
+  },
+  {
+    "source_id": "B27",
+    "file": "assets/sfx/B27_Dry_Double_Tick_01.wav",
+    "start": 47.70165,
+    "attack_target": 47.76,
+    "gain_db": -17,
+    "purpose": "last fragment releases",
+    "duration": 0.305,
+    "sha256": "39b9cf6688a9ba9d32348df709e0f55b30e03fba68118ef1bdf742459e9f2120"
+  }
+]

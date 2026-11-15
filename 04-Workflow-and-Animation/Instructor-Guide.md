@@ -7,12 +7,15 @@ Read full workflow section 20. These are the actual transparent production illus
 | 01-diagonal.png | Left/right explanations with a conventional diagonal cane; flip deliberately where needed | (1144, 96) |
 | 02-upward.png | Large lower-corner presenter under an upper object | (449, 43) |
 | 03-straight-head-tilt.png | Vertical cane, grip beside face, modest gap and head tilted away | (525, 52) |
+| 04-downward.png | Presenter above and to the right of a lower feature, with the cane pointing down-left | (37, 1310) |
 
 ![Conventional diagonal pose](references/instructor/01-diagonal.png)
 
 ![Upward pose](references/instructor/02-upward.png)
 
 ![Straight cane with head tilt](references/instructor/03-straight-head-tilt.png)
+
+![Downward cane pose](references/instructor/04-downward.png)
 
 Coordinates are production anchors for these exact PNGs, not for future regenerated poses. Fit using actual alpha bounds; update coordinates after an asset edit. See Project 6 build.py and audit-pointing.mjs for transforms and measured alignment. Preserve the natural aspect ratio. The measured target must correspond to an actual feature of the object, not just be a convenient number.
 
@@ -48,3 +51,7 @@ Read workflow sections 28 and 31 and [Style-References.md](Style-References.md).
 Keep the explanation established before a new presenter entrance. For an existing presenter, begin retargeting as the new subject enters; follow its actual transformed feature throughout motion. Leg's approximately 0.23 s retarget and Project 6's 0.28 s are examples, adapted to the spoken beat. Move and scale together, keep the grip coherent, vary sides and use readable intentional corner crops. Check all transition frames as well as holds, with deliberate cane contact distinguished from unintended collisions.
 
 Character-variation clarification (2 November): preserve the same rounded body shape/composition and proportions across variants. Ordinary characters may be hairless, and normal stickman illustrations are allowed. For two-character scenes, use one hairless and one haired figure for distinction unless the current brief requires otherwise. A/D establish the family, not compulsory hair or clothing; anatomy bodies remain hairless and unclothed.
+
+## Downward pose — 15 November 2026
+
+The fourth pose is the user-supplied flat red instructor. Use it to point at a lower target. If the scene calls for a horizontal flip, mirror the cane-tip anchor with the image.

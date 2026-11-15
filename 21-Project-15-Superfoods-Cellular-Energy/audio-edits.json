@@ -1,0 +1,673 @@
+{
+  "original_duration": 60.604083333333335,
+  "candidate_duration": 52.15414583333333,
+  "removed_seconds": 8.4499375,
+  "sample_rate": 48000,
+  "cuts": [
+    {
+      "start_sample": 0,
+      "end_sample": 4417,
+      "start": 0.0,
+      "end": 0.09202083333333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 39216,
+      "end_sample": 40657,
+      "start": 0.817,
+      "end": 0.8470208333333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 72816,
+      "end_sample": 88897,
+      "start": 1.517,
+      "end": 1.8520208333333332,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 158016,
+      "end_sample": 171937,
+      "start": 3.292,
+      "end": 3.5820208333333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 297936,
+      "end_sample": 310657,
+      "start": 6.207,
+      "end": 6.472020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 477456,
+      "end_sample": 492577,
+      "start": 9.947,
+      "end": 10.262020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 564576,
+      "end_sample": 577777,
+      "start": 11.762,
+      "end": 12.037020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 599616,
+      "end_sample": 602737,
+      "start": 12.492,
+      "end": 12.557020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 630576,
+      "end_sample": 644497,
+      "start": 13.137,
+      "end": 13.427020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 678816,
+      "end_sample": 685297,
+      "start": 14.142,
+      "end": 14.277020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 707616,
+      "end_sample": 710017,
+      "start": 14.742,
+      "end": 14.792020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 753936,
+      "end_sample": 764737,
+      "start": 15.707,
+      "end": 15.932020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 925296,
+      "end_sample": 929617,
+      "start": 19.277,
+      "end": 19.367020833333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1026096,
+      "end_sample": 1038817,
+      "start": 21.377,
+      "end": 21.642020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1058496,
+      "end_sample": 1075057,
+      "start": 22.052,
+      "end": 22.397020833333332,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1108416,
+      "end_sample": 1118017,
+      "start": 23.092,
+      "end": 23.292020833333332,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1172256,
+      "end_sample": 1178497,
+      "start": 24.422,
+      "end": 24.552020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1205376,
+      "end_sample": 1215217,
+      "start": 25.112,
+      "end": 25.317020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1351056,
+      "end_sample": 1364497,
+      "start": 28.147,
+      "end": 28.427020833333334,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1383456,
+      "end_sample": 1396417,
+      "start": 28.822,
+      "end": 29.092020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1422096,
+      "end_sample": 1428817,
+      "start": 29.627,
+      "end": 29.767020833333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1552656,
+      "end_sample": 1564657,
+      "start": 32.347,
+      "end": 32.59702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1580736,
+      "end_sample": 1595617,
+      "start": 32.932,
+      "end": 33.242020833333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1629456,
+      "end_sample": 1637617,
+      "start": 33.947,
+      "end": 34.117020833333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1648176,
+      "end_sample": 1650097,
+      "start": 34.337,
+      "end": 34.37702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1721376,
+      "end_sample": 1723057,
+      "start": 35.862,
+      "end": 35.897020833333336,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1763136,
+      "end_sample": 1775857,
+      "start": 36.732,
+      "end": 36.99702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1792176,
+      "end_sample": 1808257,
+      "start": 37.337,
+      "end": 37.672020833333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 1831056,
+      "end_sample": 1839217,
+      "start": 38.147,
+      "end": 38.31702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2006736,
+      "end_sample": 2020657,
+      "start": 41.807,
+      "end": 42.09702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2033376,
+      "end_sample": 2051617,
+      "start": 42.362,
+      "end": 42.742020833333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2080656,
+      "end_sample": 2090017,
+      "start": 43.347,
+      "end": 43.54202083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2099856,
+      "end_sample": 2101297,
+      "start": 43.747,
+      "end": 43.77702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2186256,
+      "end_sample": 2188417,
+      "start": 45.547,
+      "end": 45.592020833333336,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2196336,
+      "end_sample": 2198497,
+      "start": 45.757,
+      "end": 45.80202083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2219136,
+      "end_sample": 2232577,
+      "start": 46.232,
+      "end": 46.51202083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2246496,
+      "end_sample": 2263057,
+      "start": 46.802,
+      "end": 47.147020833333336,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2304096,
+      "end_sample": 2313937,
+      "start": 48.002,
+      "end": 48.20702083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2441376,
+      "end_sample": 2453857,
+      "start": 50.862,
+      "end": 51.12202083333333,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2680656,
+      "end_sample": 2692417,
+      "start": 55.847,
+      "end": 56.092020833333336,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2769216,
+      "end_sample": 2773057,
+      "start": 57.692,
+      "end": 57.772020833333336,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    },
+    {
+      "start_sample": 2900256,
+      "end_sample": 2908996,
+      "start": 60.422,
+      "end": 60.604083333333335,
+      "reason": "interior of sustained acoustic floor below -55dBFS; adjacent quiet tails protected; listening pending"
+    }
+  ],
+  "keeps": [
+    {
+      "source_start": 0.09202083333333333,
+      "source_end": 0.817,
+      "destination_start": 0.0,
+      "destination_end": 0.7249791666666666
+    },
+    {
+      "source_start": 0.8470208333333333,
+      "source_end": 1.517,
+      "destination_start": 0.7249791666666666,
+      "destination_end": 1.3949583333333333
+    },
+    {
+      "source_start": 1.8520208333333332,
+      "source_end": 3.292,
+      "destination_start": 1.3949583333333333,
+      "destination_end": 2.8349375
+    },
+    {
+      "source_start": 3.5820208333333334,
+      "source_end": 6.207,
+      "destination_start": 2.8349375,
+      "destination_end": 5.4599166666666665
+    },
+    {
+      "source_start": 6.472020833333334,
+      "source_end": 9.947,
+      "destination_start": 5.4599166666666665,
+      "destination_end": 8.934895833333334
+    },
+    {
+      "source_start": 10.262020833333333,
+      "source_end": 11.762,
+      "destination_start": 8.934895833333334,
+      "destination_end": 10.434875
+    },
+    {
+      "source_start": 12.037020833333333,
+      "source_end": 12.492,
+      "destination_start": 10.434875,
+      "destination_end": 10.889854166666666
+    },
+    {
+      "source_start": 12.557020833333333,
+      "source_end": 13.137,
+      "destination_start": 10.889854166666666,
+      "destination_end": 11.469833333333334
+    },
+    {
+      "source_start": 13.427020833333334,
+      "source_end": 14.142,
+      "destination_start": 11.469833333333334,
+      "destination_end": 12.1848125
+    },
+    {
+      "source_start": 14.277020833333333,
+      "source_end": 14.742,
+      "destination_start": 12.1848125,
+      "destination_end": 12.649791666666667
+    },
+    {
+      "source_start": 14.792020833333334,
+      "source_end": 15.707,
+      "destination_start": 12.649791666666667,
+      "destination_end": 13.564770833333334
+    },
+    {
+      "source_start": 15.932020833333333,
+      "source_end": 19.277,
+      "destination_start": 13.564770833333334,
+      "destination_end": 16.90975
+    },
+    {
+      "source_start": 19.367020833333335,
+      "source_end": 21.377,
+      "destination_start": 16.90975,
+      "destination_end": 18.919729166666666
+    },
+    {
+      "source_start": 21.642020833333333,
+      "source_end": 22.052,
+      "destination_start": 18.919729166666666,
+      "destination_end": 19.329708333333333
+    },
+    {
+      "source_start": 22.397020833333332,
+      "source_end": 23.092,
+      "destination_start": 19.329708333333333,
+      "destination_end": 20.0246875
+    },
+    {
+      "source_start": 23.292020833333332,
+      "source_end": 24.422,
+      "destination_start": 20.0246875,
+      "destination_end": 21.154666666666667
+    },
+    {
+      "source_start": 24.552020833333334,
+      "source_end": 25.112,
+      "destination_start": 21.154666666666667,
+      "destination_end": 21.714645833333332
+    },
+    {
+      "source_start": 25.317020833333334,
+      "source_end": 28.147,
+      "destination_start": 21.714645833333332,
+      "destination_end": 24.544625
+    },
+    {
+      "source_start": 28.427020833333334,
+      "source_end": 28.822,
+      "destination_start": 24.544625,
+      "destination_end": 24.939604166666665
+    },
+    {
+      "source_start": 29.092020833333333,
+      "source_end": 29.627,
+      "destination_start": 24.939604166666665,
+      "destination_end": 25.47458333333333
+    },
+    {
+      "source_start": 29.767020833333333,
+      "source_end": 32.347,
+      "destination_start": 25.47458333333333,
+      "destination_end": 28.0545625
+    },
+    {
+      "source_start": 32.59702083333333,
+      "source_end": 32.932,
+      "destination_start": 28.0545625,
+      "destination_end": 28.389541666666666
+    },
+    {
+      "source_start": 33.242020833333335,
+      "source_end": 33.947,
+      "destination_start": 28.389541666666666,
+      "destination_end": 29.094520833333334
+    },
+    {
+      "source_start": 34.117020833333335,
+      "source_end": 34.337,
+      "destination_start": 29.094520833333334,
+      "destination_end": 29.3145
+    },
+    {
+      "source_start": 34.37702083333333,
+      "source_end": 35.862,
+      "destination_start": 29.3145,
+      "destination_end": 30.799479166666668
+    },
+    {
+      "source_start": 35.897020833333336,
+      "source_end": 36.732,
+      "destination_start": 30.799479166666668,
+      "destination_end": 31.634458333333335
+    },
+    {
+      "source_start": 36.99702083333333,
+      "source_end": 37.337,
+      "destination_start": 31.634458333333335,
+      "destination_end": 31.9744375
+    },
+    {
+      "source_start": 37.672020833333335,
+      "source_end": 38.147,
+      "destination_start": 31.9744375,
+      "destination_end": 32.449416666666664
+    },
+    {
+      "source_start": 38.31702083333333,
+      "source_end": 41.807,
+      "destination_start": 32.449416666666664,
+      "destination_end": 35.939395833333336
+    },
+    {
+      "source_start": 42.09702083333333,
+      "source_end": 42.362,
+      "destination_start": 35.939395833333336,
+      "destination_end": 36.204375
+    },
+    {
+      "source_start": 42.742020833333335,
+      "source_end": 43.347,
+      "destination_start": 36.204375,
+      "destination_end": 36.809354166666665
+    },
+    {
+      "source_start": 43.54202083333333,
+      "source_end": 43.747,
+      "destination_start": 36.809354166666665,
+      "destination_end": 37.01433333333333
+    },
+    {
+      "source_start": 43.77702083333333,
+      "source_end": 45.547,
+      "destination_start": 37.01433333333333,
+      "destination_end": 38.7843125
+    },
+    {
+      "source_start": 45.592020833333336,
+      "source_end": 45.757,
+      "destination_start": 38.7843125,
+      "destination_end": 38.94929166666667
+    },
+    {
+      "source_start": 45.80202083333333,
+      "source_end": 46.232,
+      "destination_start": 38.94929166666667,
+      "destination_end": 39.37927083333334
+    },
+    {
+      "source_start": 46.51202083333333,
+      "source_end": 46.802,
+      "destination_start": 39.37927083333334,
+      "destination_end": 39.66925
+    },
+    {
+      "source_start": 47.147020833333336,
+      "source_end": 48.002,
+      "destination_start": 39.66925,
+      "destination_end": 40.524229166666665
+    },
+    {
+      "source_start": 48.20702083333333,
+      "source_end": 50.862,
+      "destination_start": 40.524229166666665,
+      "destination_end": 43.179208333333335
+    },
+    {
+      "source_start": 51.12202083333333,
+      "source_end": 55.847,
+      "destination_start": 43.179208333333335,
+      "destination_end": 47.9041875
+    },
+    {
+      "source_start": 56.092020833333336,
+      "source_end": 57.692,
+      "destination_start": 47.9041875,
+      "destination_end": 49.50416666666667
+    },
+    {
+      "source_start": 57.772020833333336,
+      "source_end": 60.422,
+      "destination_start": 49.50416666666667,
+      "destination_end": 52.15414583333333
+    }
+  ],
+  "retained_candidates": [
+    {
+      "start": 2.4,
+      "end": 2.425,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 2.84,
+      "end": 2.875,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 7.875,
+      "end": 7.915,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 9.855,
+      "end": 9.88,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 13.035,
+      "end": 13.08,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 16.15,
+      "end": 16.19,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 17.665,
+      "end": 17.71,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 18.95,
+      "end": 18.985,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 19.81,
+      "end": 19.84,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 24.305,
+      "end": 24.345,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 26.865,
+      "end": 26.9,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 29.585,
+      "end": 29.61,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 29.795,
+      "end": 29.82,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 41.03,
+      "end": 41.055,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 44.695,
+      "end": 44.73,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 48.465,
+      "end": 48.5,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 49.86,
+      "end": 49.885,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 51.15,
+      "end": 51.175,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 54.65,
+      "end": 54.675,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 56.265,
+      "end": 56.305,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 56.31,
+      "end": 56.345,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 57.185,
+      "end": 57.21,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 57.8,
+      "end": 57.85,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    },
+    {
+      "start": 58.755,
+      "end": 58.785,
+      "reason": "short articulation-scale interval: retained pending auditory discrimination"
+    }
+  ],
+  "status": "CANDIDATE: acoustic pass only; every-join and full-recording listening not yet verified. Not approved definitive timing."
+}

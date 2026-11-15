@@ -1,0 +1,779 @@
+[
+  {
+    "id": "tired",
+    "file": "assets/graphics/tired.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      192,
+      40,
+      843,
+      1521
+    ],
+    "sha256": "09d445cec8e9e5ea7e8498cbe151a6b6f4a0eb2dd35886e9c0b3d073e985a680",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A weary black-haired red rounded stickman in red jacket over black shirt, full body, slumped shoulders, pronounced tired eyelids, one hand rubbing an eye, other hanging; sturdy straight limbs and rounded shoes. Clear readable expression."
+  },
+  {
+    "id": "focus",
+    "file": "assets/graphics/focus.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      130,
+      43,
+      893,
+      1525
+    ],
+    "sha256": "d757ca58c0455eafc04def338cb622a3ba0e704e635e5519379ee0f9660a9759",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same black-haired red character squinting at a red open book held coherently in both hands, full body; puzzled uneven eyebrows, leaning forward, tiny question mark above book."
+  },
+  {
+    "id": "exhausted",
+    "file": "assets/graphics/exhausted.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      169,
+      12,
+      1369,
+      1021
+    ],
+    "sha256": "9f9c7ca3706a1ed706a5fd5dbd6665cab08324ff4422a56f20a10f01a1ec547e",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same character sitting on the edge of a simple red bed, head drooping toward one palm and eyes half closed; coherent elbow/knee support; bed mattress and pillow black/red/white. Complete standalone scene, no extra room furniture."
+  },
+  {
+    "id": "morning-clock",
+    "file": "assets/graphics/morning-clock.png",
+    "native": [
+      1312,
+      1199
+    ],
+    "ink_bounds": [
+      250,
+      13,
+      1052,
+      1192
+    ],
+    "sha256": "8f491009bb57cb99cebed0c18edf6d82cdc5fe6d46cddd7090e285e954d6d040",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red bedside alarm clock with white face and black clean hands at seven oclock, small red sun emerging behind its top half. Two distinct bell housings, no text."
+  },
+  {
+    "id": "underperforming-body",
+    "file": "assets/graphics/underperforming-body.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      195,
+      62,
+      786,
+      1493
+    ],
+    "sha256": "0c2931e871ed3fb565347befcefc645017f0b98b1f72a6e7249e968e42da542a",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A hairless unclothed nonrealistic red rounded stickman anatomy silhouette, full body, simple nonmuscular sturdy limbs and round head, a large clean circular cutaway at torso revealing sparse dim red cells. Fatigued expression. No realistic skin or human anatomy."
+  },
+  {
+    "id": "weak-cell",
+    "file": "assets/graphics/weak-cell.png",
+    "native": [
+      1448,
+      1086
+    ],
+    "ink_bounds": [
+      159,
+      21,
+      1271,
+      1074
+    ],
+    "sha256": "cb7b76770f82887f9283d1e3dcc1a274b9412e92cad66af4d39942c6228181ce",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional rounded red biological cell cross section with clear membrane and nucleus, sparse simplified organelles, one inset low-energy mitochondrion. No person, no face, no text. Organic volume, black contours, white highlights."
+  },
+  {
+    "id": "mitochondrion-low",
+    "file": "assets/graphics/mitochondrion-low.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      94,
+      76,
+      1445,
+      973
+    ],
+    "sha256": "14e8e42d17af978f913831ba5846086bc51dd68c6a241c0ed44bd0f28ef39298",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One volumetric red mitochondrion cutaway, oval double membrane and clearly folded inner cristae, subdued highlights, no attached battery, no text, no human."
+  },
+  {
+    "id": "lazy-accusation",
+    "file": "assets/graphics/lazy-accusation.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      94,
+      6,
+      1440,
+      1024
+    ],
+    "sha256": "ca85eca0c39c79ba0b3db6aad6a52d05e9969eeca5d059c42ee2b532b1d4164b",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same black-haired red rounded character reclining on a simple red sofa, skeptical embarrassed expression, one eyebrow raised, one hand behind head; full readable scene, no other people or text."
+  },
+  {
+    "id": "not-lazy",
+    "file": "assets/graphics/not-lazy.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      106,
+      9,
+      949,
+      1532
+    ],
+    "sha256": "9281f51fb065e571395452e4db90355fb1cf3fed4502c414cfdd0b6b315b50a0",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same expressive red black-haired character, full body, confident firm expression, open stop palm toward camera, other hand on hip, red jacket black shirt red trousers rounded shoes."
+  },
+  {
+    "id": "stress",
+    "file": "assets/graphics/stress.png",
+    "native": [
+      1208,
+      1302
+    ],
+    "ink_bounds": [
+      57,
+      13,
+      1148,
+      1298
+    ],
+    "sha256": "aaf46adc4d230195804e36502a40f4d0292fffb76ce3df9ea75cd551cedfaf10",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same character hunched at a minimal desk with three papers, both hands holding temples and frustrated raised eyebrows. Only essential desk and papers."
+  },
+  {
+    "id": "poor-circulation",
+    "file": "assets/graphics/poor-circulation.png",
+    "native": [
+      2172,
+      724
+    ],
+    "ink_bounds": [
+      14,
+      60,
+      2158,
+      672
+    ],
+    "sha256": "cf73b0763bf7f7d9198bc1146d4e815800b375e9e5cc91a1cef30fd37dd5cf6c",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Dimensional red blood vessel segment in longitudinal cutaway, broad black-lined vessel walls with a visibly narrowed central lumen and several red blood cells passing through slowly. No plaque label, no diagnosis text, no person. Horizontal complete vessel."
+  },
+  {
+    "id": "weak-immunity",
+    "file": "assets/graphics/weak-immunity.png",
+    "native": [
+      1312,
+      1199
+    ],
+    "ink_bounds": [
+      7,
+      7,
+      1300,
+      1191
+    ],
+    "sha256": "af9ec8bd974218db457bf7c19a9693cf742ea5bc2466af4a37811fa427e8d841",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red shield with a prominent hairline crack and small rounded schematic microbes outside, no medical cross, no words. One clear coherent immunological metaphor."
+  },
+  {
+    "id": "weak-energy",
+    "file": "assets/graphics/weak-energy.png",
+    "native": [
+      1312,
+      1199
+    ],
+    "ink_bounds": [
+      243,
+      46,
+      1067,
+      1172
+    ],
+    "sha256": "a180bfe774d1810d132f9c9dc26989f0fa540067c2d54b4f752fec069b6f16d4",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A volumetric red cellular energy capsule with a mitochondrion cutaway inside and a small five-slot energy indicator integrated into base, only one slot filled red; black shell white inactive slots; no words."
+  },
+  {
+    "id": "decisive-host",
+    "file": "assets/graphics/decisive-host.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      100,
+      13,
+      1013,
+      1517
+    ],
+    "sha256": "8510237279b5504f670af8ce04e2465c9e7c465afde6574181418759f34f6512",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same rounded red black-haired science host full body, encouraging knowing expression, open outward presentation palm and other hand resting on hip; red jacket black tee shorts rounded shoes, no clipboard."
+  },
+  {
+    "id": "ingredient-tray",
+    "file": "assets/graphics/ingredient-tray.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      30,
+      118,
+      1504,
+      962
+    ],
+    "sha256": "9c76c5c6b33655634f5e9b277a5268dfb7f1445290f1b2aaeb99cdd8414cf274",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One clean dimensional shallow red tray holding six identifiable ingredients: ginger root, half lemon, acerola cherries, apple, small agave leaf cluster, slender cayenne chili. Entire coherent tray, restrained details and no text. All red/black/white palette."
+  },
+  {
+    "id": "ginger",
+    "file": "assets/graphics/ginger.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      65,
+      28,
+      1473,
+      1012
+    ],
+    "sha256": "de16164dff788aeed9ba7c24def3d57c9b5264bb8891525cb47a16f0f757fd5d",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Single dimensional fresh knobby ginger root with one cut end showing fibrous concentric flesh, red monochrome with black outlines white highlights. No face, label or extra objects."
+  },
+  {
+    "id": "circulation-restored",
+    "file": "assets/graphics/circulation-restored.png",
+    "native": [
+      1774,
+      887
+    ],
+    "ink_bounds": [
+      36,
+      99,
+      1736,
+      828
+    ],
+    "sha256": "8b9dc4d15395fd43ec86e744deeb0a4b5a4c2772c04461f637347ae2ef2de53a",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Wide open dimensional red blood vessel cutaway, smooth interior and three distinct red blood cells with visible biconcave shape, horizontal vessel, no labels or human."
+  },
+  {
+    "id": "mitochondrion-active",
+    "file": "assets/graphics/mitochondrion-active.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      116,
+      74,
+      1415,
+      986
+    ],
+    "sha256": "84fdfb0d6e87e8b5c9ba295cd481e8013cedc0478976a9e1ae6db3bf7fa910ef",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red mitochondrion cutaway with sharply readable folded cristae and three small separate-looking energy granules within the inner chamber; no lightning or face or label."
+  },
+  {
+    "id": "lemon",
+    "file": "assets/graphics/lemon.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      304,
+      39,
+      1205,
+      1007
+    ],
+    "sha256": "61e6976d0523d6530f70ebc51cae07fd3b4c5e564fe257567119c214c5b84403",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Single dimensional red monochrome half lemon, juicy wedge cut face facing camera, distinct pith rind and six readable radial flesh sections, one small leaf attached, no other objects, no text."
+  },
+  {
+    "id": "vitamin-c",
+    "file": "assets/graphics/vitamin-c.png",
+    "native": [
+      1199,
+      1312
+    ],
+    "ink_bounds": [
+      137,
+      16,
+      1057,
+      1292
+    ],
+    "sha256": "653301491cf2a07e811131bc1bba8701063631160002fca957c6503bb26f8b00",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A single dimensional red molecular illustration representing ascorbic acid vitamin C, compact oxygen-rich molecular form with black connections and white highlights; integrated large clear name plaque reading VITAMIN C and smaller C6H8O6. Schematic scientific illustration, no bottle or pill or people."
+  },
+  {
+    "id": "immune-defense",
+    "file": "assets/graphics/immune-defense.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      40,
+      20,
+      1498,
+      1024
+    ],
+    "sha256": "874e2d3713956a2d34d5ea881b28b58e3bdd4cb293e101e716191c7bb2f5f218",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A coherent dimensional red intact shield with three schematic round immune cells stationed behind it and two rounded microbe shapes outside; no person or text, clear sparse arrangement."
+  },
+  {
+    "id": "acerola",
+    "file": "assets/graphics/acerola.png",
+    "native": [
+      1402,
+      1122
+    ],
+    "ink_bounds": [
+      165,
+      102,
+      1209,
+      1026
+    ],
+    "sha256": "abfe7f2ea33b380854f7b402e14c356ac6b2a40b5eab5d0d02e7520391ce448a",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A small dimensional cluster of three ripe acerola cherries with their characteristic shallow lobes, a short stem and two leaves. Red monochrome with black contours white highlights. No faces or text."
+  },
+  {
+    "id": "healing-tissue",
+    "file": "assets/graphics/healing-tissue.png",
+    "native": [
+      1774,
+      887
+    ],
+    "ink_bounds": [
+      41,
+      156,
+      1733,
+      788
+    ],
+    "sha256": "0d0720e92973f0ab531fd2b75edaade61aa4e1a50a645e116ef57c699ed53add",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red simplified tissue cross section, a small shallow central gap between two healthy epithelial edges with several round cells beneath. No gore, no wound on a person, no text. Clean entire horizontal tissue block with clearly separable left and right edges."
+  },
+  {
+    "id": "apple",
+    "file": "assets/graphics/apple.png",
+    "native": [
+      1254,
+      1254
+    ],
+    "ink_bounds": [
+      118,
+      53,
+      1109,
+      1210
+    ],
+    "sha256": "51fd907aeb376c359421ac3a84f64ee0b0208af31da4a63d77b77dab5755416d",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One dimensional red apple with one clean cutaway revealing pale red flesh, core and black seeds, short stem single leaf, no face or text."
+  },
+  {
+    "id": "fiber",
+    "file": "assets/graphics/fiber.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      70,
+      63,
+      1469,
+      999
+    ],
+    "sha256": "7196ac686438878c9674494251e0c324d3baf19090d0ab9cbed12dfa78893176",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One dimensional red pectin-like dietary fiber strand, thick soft interlinked rounded strand folded into a loose coil, clear uninterrupted shape with white highlight and black contour, integrated sparse readable label FIBER. No people or foods."
+  },
+  {
+    "id": "glucose",
+    "file": "assets/graphics/glucose.png",
+    "native": [
+      1312,
+      1199
+    ],
+    "ink_bounds": [
+      179,
+      13,
+      1133,
+      1179
+    ],
+    "sha256": "cb66deb3fa834582d01dd6ec9092484bc5de6d3ab0d17224d589a6f1ae2006ee",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red ring-shaped glucose molecule schematic with clearly integrated name GLUCOSE and smaller C6H12O6, black connections white highlights; no person, bottle or sugar cubes."
+  },
+  {
+    "id": "stable-energy",
+    "file": "assets/graphics/stable-energy.png",
+    "native": [
+      1312,
+      1199
+    ],
+    "ink_bounds": [
+      291,
+      15,
+      1021,
+      1189
+    ],
+    "sha256": "6e6e31d2a5824029c3f11192af4f246ed39c2ea020d07e290f102ca34a14401e",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red upright five-bar energy battery with black shell, four red slots and one white empty slot, bold clean outline no numbers or text. Front three-quarter view, clear separately maskable slots."
+  },
+  {
+    "id": "agave",
+    "file": "assets/graphics/agave.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      46,
+      8,
+      1490,
+      1016
+    ],
+    "sha256": "3f7d31cfa621e00c3a0306067d9e4839b12563e3bcc36ca8f06c621bcbafcff3",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Single dimensional agave plant rosette, characteristic thick pointed curved succulent leaves all in red monochrome black contours white highlights. No pot, no syrup, no faces or label."
+  },
+  {
+    "id": "prebiotic",
+    "file": "assets/graphics/prebiotic.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      24,
+      185,
+      1510,
+      866
+    ],
+    "sha256": "573ef494b8f9274c3a639b167e03baf9f310cf19ecbf6ee751d293815d543103",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One dimensional red schematic linked fructan prebiotic chain with six rounded bead units connected in a clean gently curved strand, integrated readable plaque PREBIOTIC FIBER. No faces or people."
+  },
+  {
+    "id": "gut-colony",
+    "file": "assets/graphics/gut-colony.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      27,
+      49,
+      1510,
+      994
+    ],
+    "sha256": "829079538b4124d678195812c44fbe2be35e44b9d9f5e3c95fea935ae1f16625",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Dimensional red intestinal wall cross-section with a shallow open lumen on top and a sparse colony of rounded rod-shaped beneficial bacteria along the surface; no people faces or labels, clear mucosal folds."
+  },
+  {
+    "id": "cayenne",
+    "file": "assets/graphics/cayenne.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      118,
+      80,
+      899,
+      1462
+    ],
+    "sha256": "57c784bd59f0ab61191d38824f1bfbcb79413dbf04bd42abb706bd5ed7ce5bf8",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One long slender gently curved cayenne chili pepper with tapered point and short curved stem, dimensional red monochrome black outlines white highlights, no face no text."
+  },
+  {
+    "id": "oxygen-delivery",
+    "file": "assets/graphics/oxygen-delivery.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      221,
+      21,
+      1299,
+      1012
+    ],
+    "sha256": "ffd05b6fe6d2e6345499b74695ac8c129489b55c051ae5e0c7d91ecbdcd14e2e",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One large dimensional red biconcave red blood cell three-quarter view with a small coherent molecular oxygen pair above its central depression, integrated readable label O2. No person, no vessel background, no text beyond O2."
+  },
+  {
+    "id": "healthy-hero",
+    "file": "assets/graphics/healthy-hero.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      118,
+      11,
+      1009,
+      1526
+    ],
+    "sha256": "9312245808ef200d3a455ddee850237e891af55881a6898c1fdc989263770858",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same black-haired rounded red character, full body, upright energetic stance, warm confident smile, one hand on waist and other raised in a lively open gesture; same red jacket black shirt rounded shoes."
+  },
+  {
+    "id": "protected-hero",
+    "file": "assets/graphics/protected-hero.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      99,
+      26,
+      982,
+      1517
+    ],
+    "sha256": "6ff998568b207145ce753493d2e3003274b0c2ca1841e6ac64604931d762ccf4",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same full-body red rounded character holding a large dimensional red shield naturally with one hand at its grip, other fist gently raised at waist; calm confident expression; red jacket black shirt shoes. No medical cross or words."
+  },
+  {
+    "id": "daily-calendar",
+    "file": "assets/graphics/daily-calendar.png",
+    "native": [
+      1536,
+      1024
+    ],
+    "ink_bounds": [
+      99,
+      89,
+      1437,
+      985
+    ],
+    "sha256": "43f31e0a05bac9d600c34c50923d271f2c15455fd1ea344844bff2a8b0b67998",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "A dimensional red freestanding desk calendar with a white page showing a simple seven-column grid and seven clearly red checked day cells, no month names or dates or other lettering, thick red spiral binding black outline."
+  },
+  {
+    "id": "juicer",
+    "file": "assets/graphics/juicer.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      118,
+      66,
+      933,
+      1490
+    ],
+    "sha256": "7fae824b9a7be18143d91ecce4e551db52be6d408e8eea53ac77a4edd11aadb4",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "One dimensional red countertop blender/juicer, clear white transparent-style jug with black contours holding red liquid, red motor base and separate-looking circular lid firmly aligned on top, simple visible red blade inside lower jug, no brand or text. Entire appliance."
+  },
+  {
+    "id": "drinking-hero",
+    "file": "assets/graphics/drinking-hero.png",
+    "native": [
+      1024,
+      1536
+    ],
+    "ink_bounds": [
+      138,
+      14,
+      834,
+      1528
+    ],
+    "sha256": "d7248ac7e2ece9a06e4519b1b777dc8793e413553cec8b66355a2d7d17acd16a",
+    "generator": "built-in ImageGen",
+    "references": [
+      "A-science-host.png",
+      "D-casual-watcher.png"
+    ],
+    "prompt_subject": "Same full-body rounded red black-haired character happily drinking from a clear red smoothie glass held coherently to mouth, other hand at hip, relaxed confident posture, red jacket black shirt trousers rounded shoes. No text or other props."
+  }
+]

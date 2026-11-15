@@ -1,0 +1,67 @@
+{
+  "language": "en",
+  "duration": 48.345,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.14,
+      "text": " You notice blood in your sink whenever you brush your teeth, and then you get worried?"
+    },
+    {
+      "start": 4.38,
+      "end": 7.58,
+      "text": " Well, relax. You aren't slowly approaching the afterlife."
+    },
+    {
+      "start": 7.86,
+      "end": 12.24,
+      "text": " Your body is just starving for collagen, the structural glue holding you together."
+    },
+    {
+      "start": 12.4,
+      "end": 15.72,
+      "text": " In your mouth, low collagen turns gums soft and spongy,"
+    },
+    {
+      "start": 15.78,
+      "end": 19.32,
+      "text": " so brushing easily tears surface vessels and makes gums bleed."
+    },
+    {
+      "start": 19.52,
+      "end": 23.66,
+      "text": " Under your skin, tiny blood pipes called capillaries lose their protective wall,"
+    },
+    {
+      "start": 23.78,
+      "end": 27.56,
+      "text": " so small bumps make them burst and pool blood underneath as a bruise."
+    },
+    {
+      "start": 27.56,
+      "end": 32.66,
+      "text": " On your face, that weak collagen net caves in, causing sagging skin and fine lines."
+    },
+    {
+      "start": 33.06,
+      "end": 37.04,
+      "text": " Since your body can't weave collagen without vitamin C, eat acerola cherries."
+    },
+    {
+      "start": 37.16,
+      "end": 41.12,
+      "text": " Their massive vitamin C and bioflavonoids lock vessels and skin tight,"
+    },
+    {
+      "start": 41.26,
+      "end": 45.14,
+      "text": " boosting cellular repair while also giving your immune system defenses an upgrade."
+    },
+    {
+      "start": 45.32,
+      "end": 48.04,
+      "text": " So now you don't have to worry about falling apart early."
+    }
+  ],
+  "timing_note": "Single local inference on 48.250s clock; final edit restores 0.095s after all speech. Spoken segment and word times unchanged; exact final duration48.345."
+}

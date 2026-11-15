@@ -1,5 +1,7 @@
 # Individual project downloads
 
+The [reference catalog](REFERENCE-PROJECTS.md) now lists fifteen browsable projects, including [Reference 14, Collagen — The Hidden Scaffold](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) and [Reference 15, Superfoods — Cellular Energy](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md). Collagen includes its final MP4. Superfoods can be rendered locally using its README. The [instructor guide](04-Workflow-and-Animation/Instructor-Guide.md) includes the supplied downward-pointing pose.
+
 All seven editable ZIPs are ordinary files in the repository. No Git LFS or separate release download is required. Each contains its complete matching rendered MP4.
 
 | Reference | Project ZIP | Size (MB) |
