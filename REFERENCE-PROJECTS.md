@@ -1,6 +1,6 @@
-# Fifteen reference projects
+# Sixteen reference projects
 
-Updated 15 November 2026. Study all fifteen plus the supporting original-motion, micro-explanation and bouncy studies. Read the entire current workflow and Style-References.md; older project-specific workflows are historical, including those in expanded folders. Character approval remains A/D with hairless/plain-stickman flexibility and the anatomy exception. Do not copy source narration into a new script or treat every archived style as newly approved.
+Updated 18 November 2026. Study all sixteen plus the supporting original-motion, micro-explanation and bouncy studies. Read the entire current workflow and Style-References.md; older project-specific workflows are historical, including those in expanded folders. Character approval remains A/D with hairless/plain-stickman flexibility and the anatomy exception. Do not copy source narration into a new script or treat every archived style as newly approved.
 
 | # | Project | Editable source | Final video or render instructions |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Updated 15 November 2026. Study all fifteen plus the supporting original-motion,
 | 13 | The Subtle Manipulator | [Expanded source folder](19-Project-13-The-Subtle-Manipulator/) · [Setup](19-Project-13-The-Subtle-Manipulator/REFERENCE-SETUP.md) | [MP4](19-Project-13-The-Subtle-Manipulator/renders/The-Subtle-Manipulator.mp4) |
 | 14 | Collagen — The Hidden Scaffold | [Expanded source folder](20-Project-14-Collagen-The-Hidden-Scaffold/) · [Setup](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) | [MP4](20-Project-14-Collagen-The-Hidden-Scaffold/renders/Collagen-The-Hidden-Scaffold.mp4) |
 | 15 | Superfoods — Cellular Energy | [Expanded source folder](21-Project-15-Superfoods-Cellular-Energy/) · [Setup](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md) | [MP4](21-Project-15-Superfoods-Cellular-Energy/renders/Superfoods-Cellular-Energy.mp4) |
+| 16 | Chosen Company | [Expanded source folder](22-Project-16-Chosen-Company/) · [Setup](22-Project-16-Chosen-Company/REFERENCE-SETUP.md) | [MP4](22-Project-16-Chosen-Company/renders/Chosen-Company.mp4) |
 
 References 1–7 retain their original repository packaging. References 6/7 require their existing restore_assets.py step before source editing. References 8–12 contain every original file directly and need no restore step; follow each original project README/lockfile. All individual files are below 100 MiB. Their original ZIP container bytes are not tracked as oversized files; the import audit records container hashes and every unchanged member.
 

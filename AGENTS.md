@@ -1,6 +1,6 @@
 # Instructions for agents using this workspace
 
-The [reference catalog](REFERENCE-PROJECTS.md) now lists fifteen browsable projects, including [Reference 14, Collagen — The Hidden Scaffold](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) and [Reference 15, Superfoods — Cellular Energy](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md). Collagen includes its final MP4. Superfoods can be rendered locally using its README. The [instructor guide](04-Workflow-and-Animation/Instructor-Guide.md) includes the supplied downward-pointing pose.
+The [reference catalog](REFERENCE-PROJECTS.md) now lists sixteen browsable projects, including [Reference 14, Collagen — The Hidden Scaffold](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md), [Reference 15, Superfoods — Cellular Energy](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md), and [Reference 16, Chosen Company](22-Project-16-Chosen-Company/REFERENCE-SETUP.md). Collagen includes its final MP4. Superfoods can be rendered locally using its README. The [instructor guide](04-Workflow-and-Animation/Instructor-Guide.md) includes the supplied downward-pointing pose.
 
 Before new production, follow README.md, START-HERE.md and STUDY-CATALOG.md fully.
 

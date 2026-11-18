@@ -1,0 +1,431 @@
+{
+  "acetylcholine": {
+    "width": 1921,
+    "height": 819,
+    "bbox": [
+      84,
+      30,
+      1838,
+      796
+    ],
+    "sha256": "b2408ea5743ab4531770db5a44791b159a39c7f353beb7b51d1d23d51f13e967"
+  },
+  "adrenal": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      160,
+      32,
+      1039,
+      1283
+    ],
+    "sha256": "dc7949b47f91298763decaec06abfe89cac32b6e0d7edd06ca4d4de90510e7d6"
+  },
+  "best-friends": {
+    "width": 1312,
+    "height": 1199,
+    "bbox": [
+      80,
+      30,
+      1231,
+      1176
+    ],
+    "sha256": "619d11c3cef5bcf6280d1acf7ee95323c96af4c8ebbaab9df953a67e692dfd22"
+  },
+  "brain": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      176,
+      32,
+      1349,
+      1003
+    ],
+    "sha256": "e3af5dab24a10d356620206fc78262cae30f9548840cd061acfef7efd21b10c6"
+  },
+  "chosen-friend": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      50,
+      82,
+      892,
+      1486
+    ],
+    "sha256": "2a8e534b0c64953a8e11159636ef0ce4477890128a1823f7a9a34860b2e70149"
+  },
+  "cortisol": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      87,
+      72,
+      1441,
+      984
+    ],
+    "sha256": "c66adf1789b9a1242df74bbfc5cf82d60249b362715f5d60e2a9d9c43932ade9"
+  },
+  "deep-focus": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      121,
+      19,
+      1024,
+      1304
+    ],
+    "sha256": "a6b9ee60d87daf9a4598ce92564657bfa4c8dacd3777962b1eca0049e5fa81d2"
+  },
+  "doorway": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      145,
+      66,
+      1040,
+      1271
+    ],
+    "sha256": "cb0ce305297897ef1199a2f01cb9a72e9bca12e8805d1d0d64115c3e8eedb083"
+  },
+  "getting-dressed": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      102,
+      21,
+      800,
+      1517
+    ],
+    "sha256": "5e5629923c0dd487c0ca1447cf8ddf4264191c06a953a9341d693186a81fd0f1"
+  },
+  "helping": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      81,
+      15,
+      1457,
+      1009
+    ],
+    "sha256": "da880c55408322f62bede2203f722af53b8fcf26bbef4a7acf887ffa197b33f5"
+  },
+  "homebody": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      115,
+      29,
+      1062,
+      1297
+    ],
+    "sha256": "81eeff1337210eb4e8a0911b5f0db2c2586220c6b88fb59fa32ec4836fa9fc12"
+  },
+  "hour-clock": {
+    "width": 1261,
+    "height": 1247,
+    "bbox": [
+      74,
+      76,
+      1165,
+      1188
+    ],
+    "sha256": "99ccf5eed6b838513541d1145da257874cb6b66c805a9c9f270a41f5c1a543fe"
+  },
+  "inner-thought": {
+    "width": 1312,
+    "height": 1199,
+    "bbox": [
+      171,
+      147,
+      1147,
+      1065
+    ],
+    "sha256": "3f6ea360e4fe1ef2fc16b3a6c950475c1654ba8b4b3fe09864c2db1581b12d21"
+  },
+  "instructor-diagonal": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      56,
+      183,
+      982,
+      1393
+    ],
+    "sha256": "47c3234038964fabc1a41627d0a616621beba0da9da3174840011b5d83f03bfe"
+  },
+  "instructor-down": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      31,
+      206,
+      990,
+      1349
+    ],
+    "sha256": "f9a906d4b00884d996fcf02e53474fa80b50769dc4999d46d9e98abbf28a676c"
+  },
+  "instructor-vertical": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      243,
+      63,
+      818,
+      1451
+    ],
+    "sha256": "aa38a915dd8bc74eb9edaa63d22897210ee3c416902964f61cea960fbc534a63"
+  },
+  "loneliness": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      151,
+      245,
+      849,
+      1389
+    ],
+    "sha256": "f75ece4e81f611b206b32ab8b633ef303da24304e4e9af32dfba797ed423cac7"
+  },
+  "loner": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      181,
+      19,
+      1352,
+      1016
+    ],
+    "sha256": "3b86530b82fb81c96524a45d3e872f11a21eb63a035122c4aee53a5839f7aad0"
+  },
+  "loyalty": {
+    "width": 1222,
+    "height": 1287,
+    "bbox": [
+      151,
+      15,
+      1060,
+      1279
+    ],
+    "sha256": "7ed02a152451fa0eb5f96b54d416961042b02d1c21646379c8f3d46220ad8caa"
+  },
+  "nerves": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      67,
+      37,
+      948,
+      1513
+    ],
+    "sha256": "ffc1f53b824dafadc35f461f6b9f56cae15309ac7d3f30e8d91bcb0382ef1d53"
+  },
+  "neural-net": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      16,
+      20,
+      1518,
+      998
+    ],
+    "sha256": "3dc31ecde0b172a38fe15baaeb3230b95106d4969838b62ccfd6783806307c6f"
+  },
+  "passing-peers": {
+    "width": 1312,
+    "height": 1199,
+    "bbox": [
+      26,
+      69,
+      1281,
+      1171
+    ],
+    "sha256": "1eb0ed0fe07e623f30786e6f8d572e1e847335e6dd20fb54dedcf3c159a8b51b"
+  },
+  "peace-alone": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      126,
+      28,
+      1062,
+      1295
+    ],
+    "sha256": "27da2913bcc37eccb8c3740cf6dea03a79c3e37596f17083e6150489b37f4960"
+  },
+  "quiet-observer": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      245,
+      32,
+      764,
+      1511
+    ],
+    "sha256": "c16d2b24d6d7d1f3cf2184d896fe203f355380537738ac9d316a3cb35a9f25eb"
+  },
+  "reserved": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      231,
+      27,
+      747,
+      1517
+    ],
+    "sha256": "db92b3ce41c92997f42f6a2a483f3d13e5cd6126f66a68fb08f96d0aff69ee78"
+  },
+  "restless": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      262,
+      76,
+      892,
+      1279
+    ],
+    "sha256": "4f484205964b00fbe7bb818833f4b1a73e77be5736ef4aa51766d0f1c93fbadb"
+  },
+  "self-respect": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      237,
+      28,
+      781,
+      1513
+    ],
+    "sha256": "527c6f3e320ff317d2b5af15ba781e10afb1d8dce81776f41ee77f2468c214df"
+  },
+  "small-talk": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      202,
+      27,
+      1246,
+      1010
+    ],
+    "sha256": "eac1365334b4743b335d7a8806e700f2bab41dc175b76aa065dfb8a6eefbe32c"
+  },
+  "social-circle": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      162,
+      9,
+      1326,
+      1020
+    ],
+    "sha256": "797f8f5c72733538ec73370b1a7278cc00457147dddb7c26692da4054180658b"
+  },
+  "social-effort": {
+    "width": 1312,
+    "height": 1199,
+    "bbox": [
+      210,
+      7,
+      1096,
+      1193
+    ],
+    "sha256": "c1b399b376a06aebfbdb5deddb12aaa253cfe469b26e325ab02f0bb6337d60b4"
+  },
+  "social-host": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      12,
+      149,
+      1015,
+      1457
+    ],
+    "sha256": "7f321ebfc80acffb804e5907f84a55a6c08c373f61f54e41a48d9e49bef5955b"
+  },
+  "social-invite": {
+    "width": 1024,
+    "height": 1536,
+    "bbox": [
+      55,
+      108,
+      955,
+      1476
+    ],
+    "sha256": "11d0f0b5a9df1fe966a9a6263463a2397336fa82bbb589ac03eaca7495837c76"
+  },
+  "synapse": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      86,
+      0,
+      1451,
+      1024
+    ],
+    "sha256": "60daa17d3bf5eafc8a703d10e4bbeb1bd59d276c2f860a51ea140f665e3948e2"
+  },
+  "they-like-you": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      144,
+      26,
+      1056,
+      1293
+    ],
+    "sha256": "7d0aa49af1cc777e876674fb306f9e528e102ee5f566e79c91eb53ee879fbc23"
+  },
+  "transmitter": {
+    "width": 1536,
+    "height": 1024,
+    "bbox": [
+      144,
+      206,
+      1365,
+      813
+    ],
+    "sha256": "a747d74bbb6baeac6af757366252e8208e49dfff254f7fc568aeae7f38a70726"
+  },
+  "trousers": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      156,
+      56,
+      1036,
+      1269
+    ],
+    "sha256": "4391221c523c11e3d670b25aaa129f55f16729437d21157ff668148e28efa7cc"
+  },
+  "validation": {
+    "width": 1312,
+    "height": 1199,
+    "bbox": [
+      155,
+      80,
+      1176,
+      1150
+    ],
+    "sha256": "33b90c9a2a0ba5666d8463dc7a693c888872adff3478e9f3667a3e045d622376"
+  },
+  "vesicle": {
+    "width": 1263,
+    "height": 1246,
+    "bbox": [
+      125,
+      121,
+      1118,
+      1142
+    ],
+    "sha256": "4c4f11845fe7426184d1ebcb3adeef1e4591d5817627557fc45340ffdaeb2957"
+  },
+  "windowseat": {
+    "width": 1199,
+    "height": 1312,
+    "bbox": [
+      200,
+      37,
+      996,
+      1277
+    ],
+    "sha256": "2e88b5d3994c41753592002b442ee90429ea5633da6a8cfaca140398d2519d80"
+  }
+}

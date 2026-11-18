@@ -1,0 +1,269 @@
+{
+  "reserved": {
+    "asset": "assets/graphics/reserved.png",
+    "source": "exec-26fea427-a6b0-464b-83f6-64af8c578922.png",
+    "subject_prompt": "Full-body recurring young man tousled black hair red jacket over black T-shirt red shorts, standing at left-facing three-quarter angle, thoughtful and reserved, arms held gently to body, eyes calmly assessing room",
+    "first_cue": 0,
+    "counts_as_principal": true
+  },
+  "passing-peers": {
+    "asset": "assets/graphics/passing-peers.png",
+    "source": "exec-f6402337-365c-4e9d-9055-1de68b31ff71.png",
+    "subject_prompt": "Two casual peers in a compact little pair greeting each other, one hairless man one short dark-haired woman, backs partly toward camera, cheerful open body language, complete legs, red black",
+    "first_cue": 0.88,
+    "counts_as_principal": true
+  },
+  "loner": {
+    "asset": "assets/graphics/loner.png",
+    "source": "exec-a2407369-42aa-4c26-942b-0622a416747d.png",
+    "subject_prompt": "Recurring black-haired red-jacket man sitting alone on a small park bench, shoulders relaxed, thoughtful sideways gaze, plenty of room on the bench, no environment",
+    "first_cue": 1.94,
+    "counts_as_principal": true
+  },
+  "homebody": {
+    "asset": "assets/graphics/homebody.png",
+    "source": "exec-013eb809-e1e1-4ada-9109-acc442b348cd.png",
+    "subject_prompt": "Recurring black-haired homebody cozily seated cross-legged on a compact red armchair, folded red blanket over knees, content resting expression, black shirt, no book or mug",
+    "first_cue": 2.69,
+    "counts_as_principal": true
+  },
+  "loyalty": {
+    "asset": "assets/graphics/loyalty.png",
+    "source": "exec-aa9820f5-15ef-4002-ad60-b3213835ee2c.png",
+    "subject_prompt": "Two friends during rain, hairless friend shielding the recurring dark-haired man with a single red umbrella, strong caring expression and umbrella physically held, entire pair and canopy",
+    "first_cue": 4.81,
+    "counts_as_principal": true
+  },
+  "helping": {
+    "asset": "assets/graphics/helping.png",
+    "source": "exec-e5a38fd1-41d8-4653-8f3d-c30146b9db46.png",
+    "subject_prompt": "Recurring dark-haired same man bending and helping a hairless friend to their feet with one clearly joined hand grip, grounded footwear, confident kind expression",
+    "first_cue": 6.24,
+    "counts_as_principal": true
+  },
+  "best-friends": {
+    "asset": "assets/graphics/best-friends.png",
+    "source": "exec-4c9c8e59-03ac-403a-b518-dd64a5b384a9.png",
+    "subject_prompt": "Recurring tousled man and hairless red-clad friend shoulder to shoulder laughing, one arm resting naturally across friend's shoulder, complete waist-up silhouettes",
+    "first_cue": 7.03,
+    "counts_as_principal": true
+  },
+  "social-host": {
+    "asset": "assets/graphics/social-host.png",
+    "source": "exec-2492fd2d-864f-4d72-9f2e-edfcce4ef80c.png",
+    "subject_prompt": "Full-body outgoing hairless red-jacket man turned slightly right with sparkling smile and both arms wide inviting a crowd, one simple figure",
+    "first_cue": 8.22,
+    "counts_as_principal": true
+  },
+  "social-circle": {
+    "asset": "assets/graphics/social-circle.png",
+    "source": "exec-05c7e61b-c6fb-4537-ae2a-0526d5766e5a.png",
+    "subject_prompt": "Compact cluster of three red black peers exchanging friendly animated gestures, one animated gesturing woman and two attentive men, complete bodies and no extra figures",
+    "first_cue": 9.1,
+    "counts_as_principal": true
+  },
+  "validation": {
+    "asset": "assets/graphics/validation.png",
+    "source": "exec-01f5a91e-6f0c-4ec1-9d66-b7e090fc0153.png",
+    "subject_prompt": "One small three-dimensional social notification cluster with three stacked rounded red in-app reaction tiles, one heart, one human silhouette, one speech symbol, no text, literal social feedback",
+    "first_cue": 10.28,
+    "counts_as_principal": true
+  },
+  "restless": {
+    "asset": "assets/graphics/restless.png",
+    "source": "exec-e50c8c12-841f-44cb-8502-e4bef75910ad.png",
+    "subject_prompt": "Outgoing bald red-jacket man seated alone on a tiny bench nervously clasping his knees and biting lip, shoulders raised, fingers joined carefully, expressive tense eyebrows and eyes",
+    "first_cue": 11.63,
+    "counts_as_principal": true
+  },
+  "inner-thought": {
+    "asset": "assets/graphics/inner-thought.png",
+    "source": "exec-13701eb3-7565-40ea-8bcb-1e561ccd915a.png",
+    "subject_prompt": "One compact three-dimensional sculptural cluster of two looping translucent pink-red thought spirals around a tiny silhouette of a red brain; visualize repetitive thinking, no lettering",
+    "first_cue": 12.91,
+    "counts_as_principal": true
+  },
+  "hour-clock": {
+    "asset": "assets/graphics/hour-clock.png",
+    "source": "exec-6c699c52-97d5-4ff0-9f9c-bac0bc01d52c.png",
+    "subject_prompt": "Straight-on isolated red analog circular clock frame with white dial and twelve distinct black tick marks, absolutely NO HANDS no text; center available for animated hands",
+    "first_cue": 13.55,
+    "counts_as_principal": true
+  },
+  "adrenal": {
+    "asset": "assets/graphics/adrenal.png",
+    "source": "exec-cabcd525-18f5-4427-92cb-136042f17d35.png",
+    "subject_prompt": "Three-dimensional anatomically recognizable single human kidney cutaway with small triangular adrenal gland visibly perched on top, rich red cream highlights, kidney and adrenal clearly differentiated; no text",
+    "first_cue": 14.18,
+    "counts_as_principal": true
+  },
+  "cortisol": {
+    "asset": "assets/graphics/cortisol.png",
+    "source": "exec-df3c1bdb-193a-4885-8c40-4fd9eb72485f.png",
+    "subject_prompt": "Single dimensional cortisol molecular schematic using small glossy red beads and short dark geometry, no exact chemical connectivity claimed, with integrated clearly legible small badge 'CORTISOL'",
+    "first_cue": 14.85,
+    "counts_as_principal": true
+  },
+  "quiet-observer": {
+    "asset": "assets/graphics/quiet-observer.png",
+    "source": "exec-c8538805-6e52-4b26-bce8-af953c9f5587.png",
+    "subject_prompt": "Recurring dark-haired homebody standing in a thoughtful composed posture, looking sideways with subtle confident smile, arms loosely crossed, full length",
+    "first_cue": 15.93,
+    "counts_as_principal": true
+  },
+  "neural-net": {
+    "asset": "assets/graphics/neural-net.png",
+    "source": "exec-9673d9dc-eb61-43f6-887f-05e6d30260a1.png",
+    "subject_prompt": "Dimensional scientific schematic of a small network of three connected realistic stylized human neurons, exactly red white black, line of sight clear across pathways, no text or person",
+    "first_cue": 16.53,
+    "counts_as_principal": true
+  },
+  "brain": {
+    "asset": "assets/graphics/brain.png",
+    "source": "exec-05b369c2-37c5-470e-9dee-70df42fa6a92.png",
+    "subject_prompt": "Single realistic stylized side-view human brain, glossy deep crimson, rendered volume with clearly readable frontal cortical sulci, red black, clean silhouette",
+    "first_cue": 17.69,
+    "counts_as_principal": true
+  },
+  "synapse": {
+    "asset": "assets/graphics/synapse.png",
+    "source": "exec-d182fa3a-67c9-4863-aa29-8b70382f93b2.png",
+    "subject_prompt": "A large educational dimensional synapse cutaway drawn as two separated red cell membranes facing each other across a clear wide horizontal gap. Upper rounded presynaptic nerve bulb with EMPTY interior visible, no vesicles or molecules. Lower receiving membrane with one open Y-shaped ligand receptor clearly visible facing up. Two clear layers, bold outline, no labels or background, zoomed in. Preserve completely clear cleft for separate particles.",
+    "first_cue": 18.53,
+    "counts_as_principal": true
+  },
+  "acetylcholine": {
+    "asset": "assets/graphics/acetylcholine.png",
+    "source": "exec-1a6e9496-cfa5-401f-b4b7-13ac745ebe8f.png",
+    "subject_prompt": "One dimensional acetylcholine molecule schematic, glossy small space-filling stylized bead assembly with red white black volumes and a neat integrated label 'ACETYLCHOLINE'. Avoid implying exact chemical bonds.",
+    "first_cue": 19.64,
+    "counts_as_principal": true
+  },
+  "windowseat": {
+    "asset": "assets/graphics/windowseat.png",
+    "source": "exec-1bad43e6-2ce3-4a7e-a8cd-8214fee5d1f3.png",
+    "subject_prompt": "Recurring dark-haired homebody in comfortable red indoor clothes sitting calmly at a simple standalone tall window with a small sliver of white light, hands rested and eyes closed contentedly, no room backdrop, complete figure",
+    "first_cue": 20.5,
+    "counts_as_principal": true
+  },
+  "deep-focus": {
+    "asset": "assets/graphics/deep-focus.png",
+    "source": "exec-aeb4bbb9-aa2c-41e2-83b4-2c0f576e5a72.png",
+    "subject_prompt": "Recurring black-haired red-jacket man seated leaning forward writing notes intently at one compact red desk, pencil naturally gripped, warm small smile of concentration, complete pose",
+    "first_cue": 21.87,
+    "counts_as_principal": true
+  },
+  "small-talk": {
+    "asset": "assets/graphics/small-talk.png",
+    "source": "exec-b47c05b4-78c9-4659-8493-5544f69d37b0.png",
+    "subject_prompt": "Two adults standing and facing each other physically separated, one hairless red man smiling too broadly with hand gesturing, one recurring dark-haired man replying with tense fake smile raised brow, full figures coherent exchange, no speech graphics",
+    "first_cue": 23.09,
+    "counts_as_principal": true
+  },
+  "social-effort": {
+    "asset": "assets/graphics/social-effort.png",
+    "source": "exec-dcc5919c-6e39-400d-a65d-23a0e3c25246.png",
+    "subject_prompt": "Close portrait bust of recurring dark-haired homebody whose polite smile looks strained, slightly furrowed eyebrows, one small sweat mark, gaze diverted, clear expressive facial acting",
+    "first_cue": 24.15,
+    "counts_as_principal": true
+  },
+  "nerves": {
+    "asset": "assets/graphics/nerves.png",
+    "source": "exec-11986df5-7e68-44cf-b870-16e431332459.png",
+    "subject_prompt": "Head-to-toe stylized flat rounded plain red hairless unclothed nonrealistic stick figure anatomical body, no genital details no realistic skin, with dimensional branching pale-red peripheral nervous system visible from spine to hands, legs and feet, crisp black silhouette, standing symmetrically",
+    "first_cue": 25.13,
+    "counts_as_principal": true
+  },
+  "peace-alone": {
+    "asset": "assets/graphics/peace-alone.png",
+    "source": "exec-a9484643-dd0a-4212-b5ed-ee4004bf04ea.png",
+    "subject_prompt": "Recurring black-haired homely young man quietly drinking tea while sitting on a red floor cushion, both hands cupping mug, deeply peaceful eyes closed, compact whole image",
+    "first_cue": 26.61,
+    "counts_as_principal": true
+  },
+  "self-respect": {
+    "asset": "assets/graphics/self-respect.png",
+    "source": "exec-31e9e38e-7d8f-492c-be60-e740bbcd5f43.png",
+    "subject_prompt": "Recurring black-haired red-jacket man standing upright with warm calm boundaries, open hand held gently at sternum, direct gaze and firm feet, distinct quietly assertive full body",
+    "first_cue": 28.7,
+    "counts_as_principal": true
+  },
+  "social-invite": {
+    "asset": "assets/graphics/social-invite.png",
+    "source": "exec-8a2ea42b-56fc-4e62-93a6-dab3a521805a.png",
+    "subject_prompt": "Friendly hairless acquaintance holding out a smartphone displaying a small simple chat invitation icon, on a respectful distance and willing not pushy expression, full pose, no typography",
+    "first_cue": 30.03,
+    "counts_as_principal": true
+  },
+  "loneliness": {
+    "asset": "assets/graphics/loneliness.png",
+    "source": "exec-33061c68-ed1e-4b9a-8dea-e88e79ac85b5.png",
+    "subject_prompt": "Introspective side view of a solitary hairless red-clad adult on a small stool with shoulders slumped and hands loosely clasped, gentle melancholy, whole figure, no symbols",
+    "first_cue": 31.09,
+    "counts_as_principal": true
+  },
+  "getting-dressed": {
+    "asset": "assets/graphics/getting-dressed.png",
+    "source": "exec-cebe4234-801d-471e-bc6a-3ac3938ef6ab.png",
+    "subject_prompt": "Recurring black-haired same man in black undershirt and red overshirt, lifting one foot and tugging on a real pair of long deep-red trousers, playful balance and determined warm expression, limbs coherent, complete cutout",
+    "first_cue": 32.2,
+    "counts_as_principal": true
+  },
+  "trousers": {
+    "asset": "assets/graphics/trousers.png",
+    "source": "exec-739070f8-5719-47ae-ac13-d984b6c57963.png",
+    "subject_prompt": "One standalone pair of deep-red real long trousers with black seams and rolled cuffs, bold editorial dimension and neatly spread silhouette, no human",
+    "first_cue": 33.43,
+    "counts_as_principal": true
+  },
+  "doorway": {
+    "asset": "assets/graphics/doorway.png",
+    "source": "exec-0d97a7fb-c1f1-4a26-a393-c14c6c47d7ad.png",
+    "subject_prompt": "A compact stylized red outlined open doorway with the recurring black-haired man in long red trousers stepping out of it, smiling warmly, heel lifted naturally, no scenery",
+    "first_cue": 34.07,
+    "counts_as_principal": true
+  },
+  "chosen-friend": {
+    "asset": "assets/graphics/chosen-friend.png",
+    "source": "exec-b93741c4-94d1-40cc-8ec1-5ef6a8fc8ecc.png",
+    "subject_prompt": "A hairless young adult in red jacket ready to greet the arriving friend, open genuine smile and one palm lifted in welcome, whole body in three-quarter profile facing left",
+    "first_cue": 34.75,
+    "counts_as_principal": true
+  },
+  "they-like-you": {
+    "asset": "assets/graphics/they-like-you.png",
+    "source": "exec-d3f1eb60-334a-40ab-b5a6-db9a141b26b4.png",
+    "subject_prompt": "Recurring black-haired homebody wearing long deep red trousers and black undershirt playfully leaning shoulder to shoulder with his hairless red-jacket friend, both laughing warmly, coherent whole figures, relaxed natural hands",
+    "first_cue": 36.06,
+    "counts_as_principal": true
+  },
+  "vesicle": {
+    "asset": "assets/graphics/vesicle.png",
+    "source": "exec-5c4be717-daa6-4938-90c9-5508deab916a.png",
+    "subject_prompt": "A single independent spherical translucent red synaptic vesicle, highly dimensional, cropped as a complete isolated clear bubble with reddish granules inside and a bright rim, isolated, no text",
+    "first_cue": 19,
+    "counts_as_principal": false
+  },
+  "transmitter": {
+    "asset": "assets/graphics/transmitter.png",
+    "source": "exec-e7b3f98a-8304-49b0-8c0d-7b1867d84c9c.png",
+    "subject_prompt": "A single tiny independent acetylcholine signaling particle rendered as a small rounded off-white bead cluster with pale pink edges and strong outline, stylized educational symbol, no text",
+    "first_cue": 19.16,
+    "counts_as_principal": false
+  },
+  "instructor-diagonal": {
+    "asset": "assets/graphics/instructor-diagonal.png",
+    "source": "Existing approved red instructor pose",
+    "counts_as_principal": false
+  },
+  "instructor-vertical": {
+    "asset": "assets/graphics/instructor-vertical.png",
+    "source": "Existing approved red instructor pose",
+    "counts_as_principal": false
+  },
+  "instructor-down": {
+    "asset": "assets/graphics/instructor-down.png",
+    "source": "Existing approved red instructor pose",
+    "counts_as_principal": false
+  }
+}

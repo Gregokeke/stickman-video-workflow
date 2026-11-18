@@ -1,6 +1,6 @@
 # Complete setup and study catalog
 
-The [reference catalog](REFERENCE-PROJECTS.md) now lists fifteen browsable projects, including [Reference 14, Collagen — The Hidden Scaffold](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md) and [Reference 15, Superfoods — Cellular Energy](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md). Collagen includes its final MP4. Superfoods can be rendered locally using its README. The [instructor guide](04-Workflow-and-Animation/Instructor-Guide.md) includes the supplied downward-pointing pose.
+The [reference catalog](REFERENCE-PROJECTS.md) now lists sixteen browsable projects, including [Reference 14, Collagen — The Hidden Scaffold](20-Project-14-Collagen-The-Hidden-Scaffold/REFERENCE-SETUP.md), [Reference 15, Superfoods — Cellular Energy](21-Project-15-Superfoods-Cellular-Energy/REFERENCE-SETUP.md), and [Reference 16, Chosen Company](22-Project-16-Chosen-Company/REFERENCE-SETUP.md). Collagen includes its final MP4. Superfoods can be rendered locally using its README. The [instructor guide](04-Workflow-and-Animation/Instructor-Guide.md) includes the supplied downward-pointing pose.
 
 Read the root README and START-HERE, import every manifest component and verify all seven ordinary project ZIPs. Read all of the current workflow and all guides. Inspect every archive member listed in FILE-INDEX.md / ARCHIVE-CONTENTS.json after extracting into separate writable locations. Preserve the repository's ZIPs and internal source paths.
 

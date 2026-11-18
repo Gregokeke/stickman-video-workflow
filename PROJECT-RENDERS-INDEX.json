@@ -155,5 +155,15 @@
     "render_size": 16871567,
     "sha256": "e2d6839dbc543baaf4b44244b710fce81ce44978ee9a782a4c714e40ca03c43a",
     "render_origin": "Separately supplied final MP4"
+  },
+  {
+    "reference": 16,
+    "layout": "expanded",
+    "source_directory": "22-Project-16-Chosen-Company",
+    "source_archive": "Chosen-Company-Complete-Editable.zip",
+    "render_path": "22-Project-16-Chosen-Company/renders/Chosen-Company.mp4",
+    "render_size": 16384500,
+    "sha256": "941cead984d855a8c2e66edddf3f2c66b8f45e604494b79d0178b1dbd820c1b3",
+    "source_member": "Chosen-Company/renders/Chosen-Company.mp4"
   }
 ]

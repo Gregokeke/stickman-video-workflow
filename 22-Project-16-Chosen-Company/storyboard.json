@@ -1,0 +1,1432 @@
+{
+  "duration": 38.13333333333333,
+  "actors": [
+    {
+      "id": "reserved",
+      "start": 0.0,
+      "end": 2.16,
+      "x": 470,
+      "y": 1040,
+      "scale": 0.7315436241610739,
+      "bbox": [
+        231,
+        27,
+        747,
+        1517
+      ],
+      "nativeCenter": [
+        489.0,
+        772.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 0.39,
+          "x": 254,
+          "y": 1110,
+          "scale": 0.77,
+          "d": 0.46
+        },
+        {
+          "t": 1.48,
+          "x": 320,
+          "y": 1065,
+          "scale": 0.85,
+          "d": 0.39
+        }
+      ],
+      "route": "first",
+      "action": "Lean back and slide left when the peer pair passes",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "passing-peers",
+      "start": 0.72,
+      "end": 2.69,
+      "x": 633,
+      "y": 830,
+      "scale": 0.3314741035856574,
+      "bbox": [
+        26,
+        69,
+        1281,
+        1171
+      ],
+      "nativeCenter": [
+        653.5,
+        620.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 1.47,
+          "x": 680,
+          "y": 718,
+          "scale": 0.76,
+          "d": 0.49
+        }
+      ],
+      "route": "right",
+      "action": "Pass the reserved man and hold their own conversation",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "loner",
+      "start": 1.94,
+      "end": 3.22,
+      "x": 450,
+      "y": 1170,
+      "scale": 0.5977796754910333,
+      "bbox": [
+        181,
+        19,
+        1352,
+        1016
+      ],
+      "nativeCenter": [
+        766.5,
+        517.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 2.4,
+          "x": 232,
+          "y": 1260,
+          "scale": 0.52,
+          "d": 0.41
+        }
+      ],
+      "route": "low",
+      "action": "Feature the adjacent empty seat",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "homebody",
+      "start": 2.62,
+      "end": 5.74,
+      "x": 649,
+      "y": 992,
+      "scale": 0.498416050686378,
+      "bbox": [
+        115,
+        29,
+        1062,
+        1297
+      ],
+      "nativeCenter": [
+        588.5,
+        663.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 3.15,
+          "x": 471,
+          "y": 1007,
+          "scale": 1.4,
+          "d": 0.55
+        },
+        {
+          "t": 4.6,
+          "x": 267,
+          "y": 1137,
+          "scale": 1.0,
+          "d": 0.45
+        }
+      ],
+      "route": "depth",
+      "action": "Settle from public to private calm",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "loyalty",
+      "start": 4.98,
+      "end": 6.87,
+      "x": 661,
+      "y": 865,
+      "scale": 0.5115511551155115,
+      "bbox": [
+        151,
+        15,
+        1060,
+        1279
+      ],
+      "nativeCenter": [
+        605.5,
+        647.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 5.33,
+          "x": 520,
+          "y": 963,
+          "scale": 1.3,
+          "d": 0.45
+        },
+        {
+          "t": 5.86,
+          "x": 691,
+          "y": 805,
+          "scale": 0.8,
+          "d": 0.43
+        }
+      ],
+      "route": "high",
+      "action": "Reveal umbrella before the sheltered figures settle fully",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "helping",
+      "start": 6.19,
+      "end": 7.44,
+      "x": 403,
+      "y": 1190,
+      "scale": 0.48691860465116277,
+      "bbox": [
+        81,
+        15,
+        1457,
+        1009
+      ],
+      "nativeCenter": [
+        769.0,
+        512.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 6.7,
+          "x": 263,
+          "y": 1347,
+          "scale": 0.67,
+          "d": 0.37
+        }
+      ],
+      "route": "left",
+      "action": "Arc toward held hand connection",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "best-friends",
+      "start": 6.99,
+      "end": 8.49,
+      "x": 542,
+      "y": 837,
+      "scale": 0.5456125108601216,
+      "bbox": [
+        80,
+        30,
+        1231,
+        1176
+      ],
+      "nativeCenter": [
+        655.5,
+        603.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 7.23,
+          "x": 470,
+          "y": 984,
+          "scale": 1.13,
+          "d": 0.49
+        }
+      ],
+      "route": "depth",
+      "action": "Push in to authentic shared amusement",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "social-host",
+      "start": 8.2,
+      "end": 10.83,
+      "x": 467,
+      "y": 1045,
+      "scale": 0.7178464606181456,
+      "bbox": [
+        12,
+        149,
+        1015,
+        1457
+      ],
+      "nativeCenter": [
+        513.5,
+        803.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 8.72,
+          "x": 270,
+          "y": 1018,
+          "scale": 0.66,
+          "d": 0.42
+        },
+        {
+          "t": 10.19,
+          "x": 255,
+          "y": 903,
+          "scale": 0.51,
+          "d": 0.42
+        }
+      ],
+      "route": "left",
+      "action": "Open wide then travel left as group enters",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "social-circle",
+      "start": 8.98,
+      "end": 11.84,
+      "x": 650,
+      "y": 1230,
+      "scale": 0.34621993127147765,
+      "bbox": [
+        162,
+        9,
+        1326,
+        1020
+      ],
+      "nativeCenter": [
+        744.0,
+        514.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 10.43,
+          "x": 346,
+          "y": 1171,
+          "scale": 1.12,
+          "d": 0.44
+        }
+      ],
+      "route": "right",
+      "action": "Hold while reaction feedback takes focus",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "validation",
+      "start": 10.19,
+      "end": 11.83,
+      "x": 645,
+      "y": 746,
+      "scale": 0.26635514018691586,
+      "bbox": [
+        155,
+        80,
+        1176,
+        1150
+      ],
+      "nativeCenter": [
+        665.5,
+        615.0
+      ],
+      "parent": "social-circle",
+      "anchor": [
+        0.43,
+        0.3
+      ],
+      "moves": [
+        {
+          "t": 10.85,
+          "x": 660,
+          "y": 828,
+          "scale": 1.1,
+          "d": 0.46
+        }
+      ],
+      "route": "feature",
+      "action": "Extract social response from the interaction clear of hand",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "restless",
+      "start": 11.58,
+      "end": 14.38,
+      "x": 464,
+      "y": 1040,
+      "scale": 0.7921862011637573,
+      "bbox": [
+        262,
+        76,
+        892,
+        1279
+      ],
+      "nativeCenter": [
+        577.0,
+        677.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 12.52,
+          "x": 310,
+          "y": 1112,
+          "scale": 0.8,
+          "d": 0.45
+        }
+      ],
+      "route": "depth",
+      "action": "Contract shoulder silhouette when left alone",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "inner-thought",
+      "start": 12.88,
+      "end": 14.32,
+      "x": 667,
+      "y": 775,
+      "scale": 0.32889344262295084,
+      "bbox": [
+        171,
+        147,
+        1147,
+        1065
+      ],
+      "nativeCenter": [
+        659.0,
+        606.0
+      ],
+      "parent": "restless",
+      "anchor": [
+        0.6,
+        0.19
+      ],
+      "moves": [],
+      "route": "feature",
+      "action": "Grow from the visible temple and roll forward once",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "hour-clock",
+      "start": 13.47,
+      "end": 14.42,
+      "x": 645,
+      "y": 1098,
+      "scale": 0.24280575539568344,
+      "bbox": [
+        74,
+        76,
+        1165,
+        1188
+      ],
+      "nativeCenter": [
+        619.5,
+        632.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [],
+      "route": "high",
+      "action": "Sweep centered minute hand once as the hour hand advances",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "adrenal",
+      "start": 14.12,
+      "end": 16.08,
+      "x": 305,
+      "y": 973,
+      "scale": 0.602957906712173,
+      "bbox": [
+        160,
+        32,
+        1039,
+        1283
+      ],
+      "nativeCenter": [
+        599.5,
+        657.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 14.72,
+          "x": 275,
+          "y": 951,
+          "scale": 0.94,
+          "d": 0.4
+        }
+      ],
+      "route": "left",
+      "action": "Sidestep after cortisol emerges and maintain visible source",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "cortisol",
+      "start": 14.75,
+      "end": 16.1,
+      "x": 690,
+      "y": 1065,
+      "scale": 0.21122599704579026,
+      "bbox": [
+        87,
+        72,
+        1441,
+        984
+      ],
+      "nativeCenter": [
+        764.0,
+        528.0
+      ],
+      "parent": "adrenal",
+      "anchor": [
+        0.66,
+        0.12
+      ],
+      "moves": [],
+      "route": "feature",
+      "action": "Extract directly from the gland with legible identity",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "quiet-observer",
+      "start": 15.92,
+      "end": 17.92,
+      "x": 469,
+      "y": 1040,
+      "scale": 0.6369168356997972,
+      "bbox": [
+        245,
+        32,
+        764,
+        1511
+      ],
+      "nativeCenter": [
+        504.5,
+        771.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 16.18,
+          "x": 268,
+          "y": 1100,
+          "scale": 0.79,
+          "d": 0.43
+        },
+        {
+          "t": 17.16,
+          "x": 245,
+          "y": 1068,
+          "scale": 0.74,
+          "d": 0.38
+        }
+      ],
+      "route": "depth",
+      "action": "Confident counterpose with measured shift down-left",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "neural-net",
+      "start": 16.49,
+      "end": 18.62,
+      "x": 621,
+      "y": 746,
+      "scale": 0.2802929427430093,
+      "bbox": [
+        16,
+        20,
+        1518,
+        998
+      ],
+      "nativeCenter": [
+        767.0,
+        509.0
+      ],
+      "parent": "quiet-observer",
+      "anchor": [
+        0.59,
+        0.135
+      ],
+      "moves": [
+        {
+          "t": 17.48,
+          "x": 680,
+          "y": 723,
+          "scale": 0.75,
+          "d": 0.38
+        }
+      ],
+      "route": "feature",
+      "action": "Trace selected axon segments within visible artwork",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "brain",
+      "start": 17.65,
+      "end": 19.02,
+      "x": 413,
+      "y": 1035,
+      "scale": 0.5583972719522592,
+      "bbox": [
+        176,
+        32,
+        1349,
+        1003
+      ],
+      "nativeCenter": [
+        762.5,
+        517.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 18.15,
+          "x": 250,
+          "y": 745,
+          "scale": 0.59,
+          "d": 0.43
+        }
+      ],
+      "route": "high",
+      "action": "Move up-left as the cortex is magnified",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "synapse",
+      "start": 18.49,
+      "end": 20.65,
+      "x": 368,
+      "y": 1026,
+      "scale": 0.43956043956043955,
+      "bbox": [
+        86,
+        0,
+        1451,
+        1024
+      ],
+      "nativeCenter": [
+        768.5,
+        512.0
+      ],
+      "parent": "brain",
+      "anchor": [
+        0.65,
+        0.45
+      ],
+      "moves": [
+        {
+          "t": 19.48,
+          "x": 378,
+          "y": 969,
+          "scale": 0.98,
+          "d": 0.35
+        }
+      ],
+      "route": "feature",
+      "action": "Release generated transmitter particles and bind within the receiving layer",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "acetylcholine",
+      "start": 19.57,
+      "end": 20.7,
+      "x": 742,
+      "y": 1173,
+      "scale": 0.13568985176738882,
+      "bbox": [
+        84,
+        30,
+        1838,
+        796
+      ],
+      "nativeCenter": [
+        961.0,
+        413.0
+      ],
+      "parent": "synapse",
+      "anchor": [
+        0.49,
+        0.58
+      ],
+      "moves": [],
+      "route": "feature",
+      "action": "Enlarge a representative labeled signaling molecule for reading",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "windowseat",
+      "start": 20.39,
+      "end": 22.81,
+      "x": 462,
+      "y": 1060,
+      "scale": 0.7258064516129032,
+      "bbox": [
+        200,
+        37,
+        996,
+        1277
+      ],
+      "nativeCenter": [
+        598.0,
+        657.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 20.72,
+          "x": 470,
+          "y": 1027,
+          "scale": 1.04,
+          "d": 0.53
+        },
+        {
+          "t": 21.58,
+          "x": 235,
+          "y": 1108,
+          "scale": 0.61,
+          "d": 0.4
+        }
+      ],
+      "route": "right",
+      "action": "Use a broad poised stillness before the desk arrives",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "deep-focus",
+      "start": 21.96,
+      "end": 23.29,
+      "x": 662,
+      "y": 988,
+      "scale": 0.5271317829457365,
+      "bbox": [
+        121,
+        19,
+        1024,
+        1304
+      ],
+      "nativeCenter": [
+        572.5,
+        661.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 22.47,
+          "x": 469,
+          "y": 1042,
+          "scale": 1.38,
+          "d": 0.48
+        }
+      ],
+      "route": "depth",
+      "action": "Small finite writing emphasis",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "small-talk",
+      "start": 23.01,
+      "end": 24.99,
+      "x": 462,
+      "y": 995,
+      "scale": 0.7155172413793104,
+      "bbox": [
+        202,
+        27,
+        1246,
+        1010
+      ],
+      "nativeCenter": [
+        724.0,
+        518.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 23.71,
+          "x": 265,
+          "y": 1246,
+          "scale": 0.64,
+          "d": 0.45
+        }
+      ],
+      "route": "left",
+      "action": "Stage a polite conversation with visible interpersonal distance",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "social-effort",
+      "start": 24.11,
+      "end": 25.42,
+      "x": 645,
+      "y": 768,
+      "scale": 0.5227655986509275,
+      "bbox": [
+        210,
+        7,
+        1096,
+        1193
+      ],
+      "nativeCenter": [
+        653.0,
+        600.0
+      ],
+      "parent": "small-talk",
+      "anchor": [
+        0.76,
+        0.17
+      ],
+      "moves": [
+        {
+          "t": 24.62,
+          "x": 467,
+          "y": 966,
+          "scale": 1.11,
+          "d": 0.43
+        }
+      ],
+      "route": "feature",
+      "action": "Push in on forced expression and hold the gaze away",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "nerves",
+      "start": 25.13,
+      "end": 26.82,
+      "x": 396,
+      "y": 960,
+      "scale": 0.6165311653116531,
+      "bbox": [
+        67,
+        37,
+        948,
+        1513
+      ],
+      "nativeCenter": [
+        507.5,
+        775.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 25.42,
+          "x": 383,
+          "y": 874,
+          "scale": 0.9,
+          "d": 0.42
+        }
+      ],
+      "route": "depth",
+      "action": "Run progressively dimmer spinal traces without a literal draining fluid",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "peace-alone",
+      "start": 26.57,
+      "end": 29.4,
+      "x": 473,
+      "y": 1100,
+      "scale": 0.6464088397790055,
+      "bbox": [
+        126,
+        28,
+        1062,
+        1295
+      ],
+      "nativeCenter": [
+        594.0,
+        661.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 27.56,
+          "x": 471,
+          "y": 1045,
+          "scale": 1.08,
+          "d": 0.43
+        },
+        {
+          "t": 28.26,
+          "x": 275,
+          "y": 1175,
+          "scale": 0.68,
+          "d": 0.48
+        }
+      ],
+      "route": "low",
+      "action": "Settle with a short gentle lift on the exhale",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "self-respect",
+      "start": 28.58,
+      "end": 30.73,
+      "x": 633,
+      "y": 991,
+      "scale": 0.5454545454545454,
+      "bbox": [
+        237,
+        28,
+        781,
+        1513
+      ],
+      "nativeCenter": [
+        509.0,
+        770.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 29.02,
+          "x": 473,
+          "y": 1022,
+          "scale": 1.16,
+          "d": 0.45
+        },
+        {
+          "t": 29.76,
+          "x": 272,
+          "y": 1073,
+          "scale": 0.91,
+          "d": 0.38
+        }
+      ],
+      "route": "depth",
+      "action": "Ground the character and set a visible neutral distance",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "social-invite",
+      "start": 30.02,
+      "end": 31.86,
+      "x": 660,
+      "y": 1065,
+      "scale": 0.4022222222222222,
+      "bbox": [
+        55,
+        108,
+        955,
+        1476
+      ],
+      "nativeCenter": [
+        505.0,
+        792.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 30.48,
+          "x": 655,
+          "y": 1002,
+          "scale": 0.98,
+          "d": 0.36
+        },
+        {
+          "t": 31.32,
+          "x": 676,
+          "y": 903,
+          "scale": 0.86,
+          "d": 0.4
+        }
+      ],
+      "route": "right",
+      "action": "Hold open invitation separate from his response",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "loneliness",
+      "start": 31.01,
+      "end": 32.34,
+      "x": 332,
+      "y": 1128,
+      "scale": 0.6643356643356644,
+      "bbox": [
+        151,
+        245,
+        849,
+        1389
+      ],
+      "nativeCenter": [
+        500.0,
+        817.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 31.56,
+          "x": 471,
+          "y": 1029,
+          "scale": 1.14,
+          "d": 0.44
+        }
+      ],
+      "route": "depth",
+      "action": "Allow a half-second of stillness around the lonely pose",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "getting-dressed",
+      "start": 32.14,
+      "end": 34.26,
+      "x": 470,
+      "y": 1075,
+      "scale": 0.5982620320855615,
+      "bbox": [
+        102,
+        21,
+        800,
+        1517
+      ],
+      "nativeCenter": [
+        451.0,
+        769.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 33.1,
+          "x": 305,
+          "y": 1100,
+          "scale": 0.89,
+          "d": 0.4
+        }
+      ],
+      "route": "left",
+      "action": "One balance correction and a clean body silhouette",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "trousers",
+      "start": 33.36,
+      "end": 34.28,
+      "x": 661,
+      "y": 813,
+      "scale": 0.34204545454545454,
+      "bbox": [
+        156,
+        56,
+        1036,
+        1269
+      ],
+      "nativeCenter": [
+        596.0,
+        662.5
+      ],
+      "parent": "getting-dressed",
+      "anchor": [
+        0.5,
+        0.56
+      ],
+      "moves": [],
+      "route": "feature",
+      "action": "Emphasize actual long trousers in a spare upper-right area",
+      "enterDuration": 0.43
+    },
+    {
+      "id": "doorway",
+      "start": 34.03,
+      "end": 36.54,
+      "x": 437,
+      "y": 1034,
+      "scale": 0.7302904564315352,
+      "bbox": [
+        145,
+        66,
+        1040,
+        1271
+      ],
+      "nativeCenter": [
+        592.5,
+        668.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 34.43,
+          "x": 300,
+          "y": 1020,
+          "scale": 0.73,
+          "d": 0.4
+        },
+        {
+          "t": 35.69,
+          "x": 202,
+          "y": 1236,
+          "scale": 0.51,
+          "d": 0.42
+        }
+      ],
+      "route": "right",
+      "action": "Shift doorway left as the friend arrives",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "chosen-friend",
+      "start": 34.73,
+      "end": 36.21,
+      "x": 673,
+      "y": 1158,
+      "scale": 0.39073634204275537,
+      "bbox": [
+        50,
+        82,
+        892,
+        1486
+      ],
+      "nativeCenter": [
+        471.0,
+        784.0
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 35.38,
+          "x": 663,
+          "y": 1115,
+          "scale": 1.0,
+          "d": 0.39
+        }
+      ],
+      "route": "right",
+      "action": "Face the hero and hold a warm greeting",
+      "enterDuration": 0.47
+    },
+    {
+      "id": "they-like-you",
+      "start": 36.1,
+      "end": 38.13333333333333,
+      "x": 604,
+      "y": 957,
+      "scale": 0.6345698500394633,
+      "bbox": [
+        144,
+        26,
+        1056,
+        1293
+      ],
+      "nativeCenter": [
+        600.0,
+        659.5
+      ],
+      "parent": null,
+      "anchor": null,
+      "moves": [
+        {
+          "t": 36.43,
+          "x": 470,
+          "y": 1036,
+          "scale": 1.22,
+          "d": 0.46
+        }
+      ],
+      "route": "depth",
+      "action": "Settle into genuine shared laughter and hold through the tail",
+      "enterDuration": 0.47
+    }
+  ],
+  "guides": [
+    {
+      "id": "guide-adrenal",
+      "start": 14.49,
+      "end": 15.01,
+      "pose": "diagonal",
+      "scale": 0.53,
+      "flip": true,
+      "targets": [
+        {
+          "t": 14.49,
+          "id": "adrenal",
+          "p": [
+            0.64,
+            0.16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-cortisol",
+      "start": 15.01,
+      "end": 15.91,
+      "pose": "vertical",
+      "scale": 0.96,
+      "flip": true,
+      "targets": [
+        {
+          "t": 15.01,
+          "id": "cortisol",
+          "p": [
+            0.46,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-synapse-upper",
+      "start": 18.94,
+      "end": 19.54,
+      "pose": "down",
+      "scale": 0.46,
+      "flip": false,
+      "targets": [
+        {
+          "t": 18.94,
+          "id": "synapse",
+          "p": [
+            0.74,
+            0.37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-synapse-lower",
+      "start": 19.54,
+      "end": 20.35,
+      "pose": "vertical",
+      "scale": 1.0,
+      "flip": false,
+      "targets": [
+        {
+          "t": 19.54,
+          "id": "synapse",
+          "p": [
+            0.5,
+            0.69
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guide-nerve",
+      "start": 25.7,
+      "end": 26.47,
+      "pose": "diagonal",
+      "scale": 0.62,
+      "flip": true,
+      "targets": [
+        {
+          "t": 25.7,
+          "id": "nerves",
+          "p": [
+            0.56,
+            0.49
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "id": "cap0",
+      "start": 0.0,
+      "end": 2.0,
+      "text": "People with almost no friends,"
+    },
+    {
+      "id": "cap1",
+      "start": 2.0,
+      "end": 2.66,
+      "text": "the loners,"
+    },
+    {
+      "id": "cap2",
+      "start": 2.66,
+      "end": 3.74,
+      "text": "and hardcore homebodies"
+    },
+    {
+      "id": "cap3",
+      "start": 3.74,
+      "end": 5.04,
+      "text": "are actually the most"
+    },
+    {
+      "id": "cap4",
+      "start": 5.04,
+      "end": 6.36,
+      "text": "loyal humans alive"
+    },
+    {
+      "id": "cap5",
+      "start": 6.36,
+      "end": 8.3,
+      "text": "and make the best of friends."
+    },
+    {
+      "id": "cap6",
+      "start": 8.3,
+      "end": 9.06,
+      "text": "Most social butterflies"
+    },
+    {
+      "id": "cap7",
+      "start": 9.06,
+      "end": 10.12,
+      "text": "collect friends"
+    },
+    {
+      "id": "cap8",
+      "start": 10.12,
+      "end": 11.68,
+      "text": "like emotional pacifiers"
+    },
+    {
+      "id": "cap9",
+      "start": 11.68,
+      "end": 12.82,
+      "text": "because sitting alone"
+    },
+    {
+      "id": "cap10",
+      "start": 12.82,
+      "end": 13.6,
+      "text": "with their own thoughts"
+    },
+    {
+      "id": "cap11",
+      "start": 13.6,
+      "end": 14.22,
+      "text": "for an hour"
+    },
+    {
+      "id": "cap12",
+      "start": 14.22,
+      "end": 16.0,
+      "text": "spikes their stress hormones."
+    },
+    {
+      "id": "cap13",
+      "start": 16.0,
+      "end": 17.78,
+      "text": "Introverts are wired differently."
+    },
+    {
+      "id": "cap14",
+      "start": 17.78,
+      "end": 18.62,
+      "text": "Their brains run on"
+    },
+    {
+      "id": "cap15",
+      "start": 18.62,
+      "end": 19.72,
+      "text": "acetylcholine,"
+    },
+    {
+      "id": "cap16",
+      "start": 19.72,
+      "end": 20.62,
+      "text": "a chemical that rewards"
+    },
+    {
+      "id": "cap17",
+      "start": 20.62,
+      "end": 21.52,
+      "text": "quiet solitude"
+    },
+    {
+      "id": "cap18",
+      "start": 21.52,
+      "end": 22.94,
+      "text": "and deep focus,"
+    },
+    {
+      "id": "cap19",
+      "start": 22.94,
+      "end": 24.24,
+      "text": "meaning fake small talk"
+    },
+    {
+      "id": "cap20",
+      "start": 24.24,
+      "end": 25.22,
+      "text": "literally drains"
+    },
+    {
+      "id": "cap21",
+      "start": 25.22,
+      "end": 26.66,
+      "text": "their nervous system."
+    },
+    {
+      "id": "cap22",
+      "start": 26.66,
+      "end": 28.2,
+      "text": "Because they're completely at peace alone,"
+    },
+    {
+      "id": "cap23",
+      "start": 28.2,
+      "end": 29.62,
+      "text": "they have too much self-respect"
+    },
+    {
+      "id": "cap24",
+      "start": 29.62,
+      "end": 30.58,
+      "text": "to keep people around"
+    },
+    {
+      "id": "cap25",
+      "start": 30.58,
+      "end": 32.14,
+      "text": "just to cure loneliness."
+    },
+    {
+      "id": "cap26",
+      "start": 32.14,
+      "end": 32.76,
+      "text": "If a homebody"
+    },
+    {
+      "id": "cap27",
+      "start": 32.76,
+      "end": 33.94,
+      "text": "puts on real pants"
+    },
+    {
+      "id": "cap28",
+      "start": 33.94,
+      "end": 35.06,
+      "text": "to hang out with you,"
+    },
+    {
+      "id": "cap29",
+      "start": 35.06,
+      "end": 36.1,
+      "text": "they don't need company."
+    },
+    {
+      "id": "cap30",
+      "start": 36.1,
+      "end": 38.13333333333333,
+      "text": "They genuinely like you."
+    }
+  ],
+  "principal_illustrations": 34,
+  "component_assets": [
+    "vesicle",
+    "transmitter"
+  ]
+}

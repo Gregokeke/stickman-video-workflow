@@ -1,0 +1,1037 @@
+{
+  "status": "whole-recording acoustic edit; listening unverified",
+  "sample_rate": 48000,
+  "original_duration": 42.031020833333336,
+  "tightened_candidate_duration": 37.62952083333333,
+  "removed_duration": 4.4015,
+  "cuts": [
+    {
+      "start_sample": 126,
+      "end_sample": 4070,
+      "start": 0.002625,
+      "end": 0.08479166666666667,
+      "peak_dbfs": -64.62319699829774,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 96946,
+      "end_sample": 105522,
+      "start": 2.0197083333333334,
+      "end": 2.198375,
+      "peak_dbfs": -50.32004996463862,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 160209,
+      "end_sample": 160466,
+      "start": 3.3376875,
+      "end": 3.3430416666666667,
+      "peak_dbfs": -53.35260016296891,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 211406,
+      "end_sample": 221645,
+      "start": 4.4042916666666665,
+      "end": 4.617604166666666,
+      "peak_dbfs": -49.65894108402189,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 229172,
+      "end_sample": 231245,
+      "start": 4.774416666666666,
+      "end": 4.8176041666666665,
+      "peak_dbfs": -48.04148008046709,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 239964,
+      "end_sample": 240399,
+      "start": 4.99925,
+      "end": 5.0083125,
+      "peak_dbfs": -50.689034098267804,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 348896,
+      "end_sample": 350779,
+      "start": 7.268666666666666,
+      "end": 7.307895833333333,
+      "peak_dbfs": -50.66226672281677,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 372218,
+      "end_sample": 373200,
+      "start": 7.754541666666666,
+      "end": 7.775,
+      "peak_dbfs": -50.92483059308372,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 422685,
+      "end_sample": 438429,
+      "start": 8.8059375,
+      "end": 9.1339375,
+      "peak_dbfs": -55.020394742109744,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 502570,
+      "end_sample": 503282,
+      "start": 10.470208333333334,
+      "end": 10.485041666666667,
+      "peak_dbfs": -50.4809372979863,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 575594,
+      "end_sample": 577767,
+      "start": 11.991541666666667,
+      "end": 12.0368125,
+      "peak_dbfs": -54.68578159090798,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 623583,
+      "end_sample": 631765,
+      "start": 12.9913125,
+      "end": 13.161770833333334,
+      "peak_dbfs": -51.026807168944956,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 750899,
+      "end_sample": 753914,
+      "start": 15.643729166666667,
+      "end": 15.706541666666666,
+      "peak_dbfs": -52.37413319332689,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 824257,
+      "end_sample": 842395,
+      "start": 17.172020833333335,
+      "end": 17.549895833333334,
+      "peak_dbfs": -49.666735924778706,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 900720,
+      "end_sample": 901931,
+      "start": 18.765,
+      "end": 18.790229166666666,
+      "peak_dbfs": -51.13623672745847,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 917930,
+      "end_sample": 919712,
+      "start": 19.123541666666668,
+      "end": 19.160666666666668,
+      "peak_dbfs": -51.084776259685114,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 926704,
+      "end_sample": 926834,
+      "start": 19.306333333333335,
+      "end": 19.309041666666666,
+      "peak_dbfs": -50.57757928440048,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 931985,
+      "end_sample": 946216,
+      "start": 19.416354166666668,
+      "end": 19.712833333333332,
+      "peak_dbfs": -50.427863581574385,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 991332,
+      "end_sample": 992084,
+      "start": 20.65275,
+      "end": 20.668416666666666,
+      "peak_dbfs": -49.92004163873753,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1015408,
+      "end_sample": 1016805,
+      "start": 21.154333333333334,
+      "end": 21.1834375,
+      "peak_dbfs": -47.98679865046946,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1042849,
+      "end_sample": 1050416,
+      "start": 21.726020833333333,
+      "end": 21.883666666666667,
+      "peak_dbfs": -49.13978242309466,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1055431,
+      "end_sample": 1055754,
+      "start": 21.988145833333334,
+      "end": 21.994875,
+      "peak_dbfs": -50.335301185783095,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1105249,
+      "end_sample": 1106784,
+      "start": 23.026020833333334,
+      "end": 23.058,
+      "peak_dbfs": -48.65611827811283,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1168139,
+      "end_sample": 1170769,
+      "start": 24.336229166666666,
+      "end": 24.391020833333332,
+      "peak_dbfs": -51.08739750276476,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1178742,
+      "end_sample": 1180766,
+      "start": 24.557125,
+      "end": 24.599291666666666,
+      "peak_dbfs": -55.82486679562393,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1194454,
+      "end_sample": 1195778,
+      "start": 24.884458333333335,
+      "end": 24.912041666666667,
+      "peak_dbfs": -51.02616659569851,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1212490,
+      "end_sample": 1222264,
+      "start": 25.260208333333335,
+      "end": 25.463833333333334,
+      "peak_dbfs": -53.65432902057749,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1290161,
+      "end_sample": 1290696,
+      "start": 26.878354166666668,
+      "end": 26.8895,
+      "peak_dbfs": -48.55879844153691,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1400146,
+      "end_sample": 1414272,
+      "start": 29.169708333333332,
+      "end": 29.464,
+      "peak_dbfs": -48.020402832544946,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1470445,
+      "end_sample": 1471117,
+      "start": 30.634270833333332,
+      "end": 30.648270833333335,
+      "peak_dbfs": -49.59424105337136,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1505341,
+      "end_sample": 1517586,
+      "start": 31.361270833333332,
+      "end": 31.616375,
+      "peak_dbfs": -48.82353817729482,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1529558,
+      "end_sample": 1531751,
+      "start": 31.865791666666667,
+      "end": 31.911479166666666,
+      "peak_dbfs": -55.7398225527386,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1573580,
+      "end_sample": 1575837,
+      "start": 32.782916666666665,
+      "end": 32.8299375,
+      "peak_dbfs": -48.72900437092916,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1585304,
+      "end_sample": 1586977,
+      "start": 33.027166666666666,
+      "end": 33.062020833333335,
+      "peak_dbfs": -49.073605575597725,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1600885,
+      "end_sample": 1602606,
+      "start": 33.35177083333333,
+      "end": 33.387625,
+      "peak_dbfs": -54.650626149656425,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1609772,
+      "end_sample": 1610029,
+      "start": 33.53691666666667,
+      "end": 33.54227083333333,
+      "peak_dbfs": -50.34439425769677,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1649038,
+      "end_sample": 1651083,
+      "start": 34.354958333333336,
+      "end": 34.3975625,
+      "peak_dbfs": -51.04748128572295,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1700678,
+      "end_sample": 1717446,
+      "start": 35.430791666666664,
+      "end": 35.780125,
+      "peak_dbfs": -50.272118075443395,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1858813,
+      "end_sample": 1868113,
+      "start": 38.72527083333333,
+      "end": 38.919020833333335,
+      "peak_dbfs": -49.50760090663805,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1893612,
+      "end_sample": 1894910,
+      "start": 39.45025,
+      "end": 39.477291666666666,
+      "peak_dbfs": -48.65484024193678,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1917926,
+      "end_sample": 1919975,
+      "start": 39.95679166666667,
+      "end": 39.99947916666667,
+      "peak_dbfs": -48.26489922967688,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1920775,
+      "end_sample": 1929044,
+      "start": 40.01614583333333,
+      "end": 40.18841666666667,
+      "peak_dbfs": -52.94731080618806,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1978333,
+      "end_sample": 1978983,
+      "start": 41.215270833333335,
+      "end": 41.2288125,
+      "peak_dbfs": -53.01607010484905,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 1996563,
+      "end_sample": 2000663,
+      "start": 41.5950625,
+      "end": 41.680479166666665,
+      "peak_dbfs": -47.94333150947065,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 2005558,
+      "end_sample": 2010759,
+      "start": 41.78245833333333,
+      "end": 41.8908125,
+      "peak_dbfs": -49.039011534041634,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    },
+    {
+      "start_sample": 2012465,
+      "end_sample": 2017345,
+      "start": 41.92635416666667,
+      "end": 42.028020833333336,
+      "peak_dbfs": -58.214130487194645,
+      "method": "full-recording -48dB sample-amplitude silence, >=20ms candidate; individually retained low-amplitude handles; near-zero join boundaries",
+      "listened": false
+    }
+  ],
+  "keeps": [
+    {
+      "source_start_sample": 0,
+      "source_end_sample": 126,
+      "output_start_sample": 0,
+      "output_end_sample": 126
+    },
+    {
+      "source_start_sample": 4070,
+      "source_end_sample": 96946,
+      "output_start_sample": 126,
+      "output_end_sample": 93002
+    },
+    {
+      "source_start_sample": 105522,
+      "source_end_sample": 160209,
+      "output_start_sample": 93002,
+      "output_end_sample": 147689
+    },
+    {
+      "source_start_sample": 160466,
+      "source_end_sample": 211406,
+      "output_start_sample": 147689,
+      "output_end_sample": 198629
+    },
+    {
+      "source_start_sample": 221645,
+      "source_end_sample": 229172,
+      "output_start_sample": 198629,
+      "output_end_sample": 206156
+    },
+    {
+      "source_start_sample": 231245,
+      "source_end_sample": 239964,
+      "output_start_sample": 206156,
+      "output_end_sample": 214875
+    },
+    {
+      "source_start_sample": 240399,
+      "source_end_sample": 348896,
+      "output_start_sample": 214875,
+      "output_end_sample": 323372
+    },
+    {
+      "source_start_sample": 350779,
+      "source_end_sample": 372218,
+      "output_start_sample": 323372,
+      "output_end_sample": 344811
+    },
+    {
+      "source_start_sample": 373200,
+      "source_end_sample": 422685,
+      "output_start_sample": 344811,
+      "output_end_sample": 394296
+    },
+    {
+      "source_start_sample": 438429,
+      "source_end_sample": 502570,
+      "output_start_sample": 394296,
+      "output_end_sample": 458437
+    },
+    {
+      "source_start_sample": 503282,
+      "source_end_sample": 575594,
+      "output_start_sample": 458437,
+      "output_end_sample": 530749
+    },
+    {
+      "source_start_sample": 577767,
+      "source_end_sample": 623583,
+      "output_start_sample": 530749,
+      "output_end_sample": 576565
+    },
+    {
+      "source_start_sample": 631765,
+      "source_end_sample": 750899,
+      "output_start_sample": 576565,
+      "output_end_sample": 695699
+    },
+    {
+      "source_start_sample": 753914,
+      "source_end_sample": 824257,
+      "output_start_sample": 695699,
+      "output_end_sample": 766042
+    },
+    {
+      "source_start_sample": 842395,
+      "source_end_sample": 900720,
+      "output_start_sample": 766042,
+      "output_end_sample": 824367
+    },
+    {
+      "source_start_sample": 901931,
+      "source_end_sample": 917930,
+      "output_start_sample": 824367,
+      "output_end_sample": 840366
+    },
+    {
+      "source_start_sample": 919712,
+      "source_end_sample": 926704,
+      "output_start_sample": 840366,
+      "output_end_sample": 847358
+    },
+    {
+      "source_start_sample": 926834,
+      "source_end_sample": 931985,
+      "output_start_sample": 847358,
+      "output_end_sample": 852509
+    },
+    {
+      "source_start_sample": 946216,
+      "source_end_sample": 991332,
+      "output_start_sample": 852509,
+      "output_end_sample": 897625
+    },
+    {
+      "source_start_sample": 992084,
+      "source_end_sample": 1015408,
+      "output_start_sample": 897625,
+      "output_end_sample": 920949
+    },
+    {
+      "source_start_sample": 1016805,
+      "source_end_sample": 1042849,
+      "output_start_sample": 920949,
+      "output_end_sample": 946993
+    },
+    {
+      "source_start_sample": 1050416,
+      "source_end_sample": 1055431,
+      "output_start_sample": 946993,
+      "output_end_sample": 952008
+    },
+    {
+      "source_start_sample": 1055754,
+      "source_end_sample": 1105249,
+      "output_start_sample": 952008,
+      "output_end_sample": 1001503
+    },
+    {
+      "source_start_sample": 1106784,
+      "source_end_sample": 1168139,
+      "output_start_sample": 1001503,
+      "output_end_sample": 1062858
+    },
+    {
+      "source_start_sample": 1170769,
+      "source_end_sample": 1178742,
+      "output_start_sample": 1062858,
+      "output_end_sample": 1070831
+    },
+    {
+      "source_start_sample": 1180766,
+      "source_end_sample": 1194454,
+      "output_start_sample": 1070831,
+      "output_end_sample": 1084519
+    },
+    {
+      "source_start_sample": 1195778,
+      "source_end_sample": 1212490,
+      "output_start_sample": 1084519,
+      "output_end_sample": 1101231
+    },
+    {
+      "source_start_sample": 1222264,
+      "source_end_sample": 1290161,
+      "output_start_sample": 1101231,
+      "output_end_sample": 1169128
+    },
+    {
+      "source_start_sample": 1290696,
+      "source_end_sample": 1400146,
+      "output_start_sample": 1169128,
+      "output_end_sample": 1278578
+    },
+    {
+      "source_start_sample": 1414272,
+      "source_end_sample": 1470445,
+      "output_start_sample": 1278578,
+      "output_end_sample": 1334751
+    },
+    {
+      "source_start_sample": 1471117,
+      "source_end_sample": 1505341,
+      "output_start_sample": 1334751,
+      "output_end_sample": 1368975
+    },
+    {
+      "source_start_sample": 1517586,
+      "source_end_sample": 1529558,
+      "output_start_sample": 1368975,
+      "output_end_sample": 1380947
+    },
+    {
+      "source_start_sample": 1531751,
+      "source_end_sample": 1573580,
+      "output_start_sample": 1380947,
+      "output_end_sample": 1422776
+    },
+    {
+      "source_start_sample": 1575837,
+      "source_end_sample": 1585304,
+      "output_start_sample": 1422776,
+      "output_end_sample": 1432243
+    },
+    {
+      "source_start_sample": 1586977,
+      "source_end_sample": 1600885,
+      "output_start_sample": 1432243,
+      "output_end_sample": 1446151
+    },
+    {
+      "source_start_sample": 1602606,
+      "source_end_sample": 1609772,
+      "output_start_sample": 1446151,
+      "output_end_sample": 1453317
+    },
+    {
+      "source_start_sample": 1610029,
+      "source_end_sample": 1649038,
+      "output_start_sample": 1453317,
+      "output_end_sample": 1492326
+    },
+    {
+      "source_start_sample": 1651083,
+      "source_end_sample": 1700678,
+      "output_start_sample": 1492326,
+      "output_end_sample": 1541921
+    },
+    {
+      "source_start_sample": 1717446,
+      "source_end_sample": 1858813,
+      "output_start_sample": 1541921,
+      "output_end_sample": 1683288
+    },
+    {
+      "source_start_sample": 1868113,
+      "source_end_sample": 1893612,
+      "output_start_sample": 1683288,
+      "output_end_sample": 1708787
+    },
+    {
+      "source_start_sample": 1894910,
+      "source_end_sample": 1917926,
+      "output_start_sample": 1708787,
+      "output_end_sample": 1731803
+    },
+    {
+      "source_start_sample": 1919975,
+      "source_end_sample": 1920775,
+      "output_start_sample": 1731803,
+      "output_end_sample": 1732603
+    },
+    {
+      "source_start_sample": 1929044,
+      "source_end_sample": 1978333,
+      "output_start_sample": 1732603,
+      "output_end_sample": 1781892
+    },
+    {
+      "source_start_sample": 1978983,
+      "source_end_sample": 1996563,
+      "output_start_sample": 1781892,
+      "output_end_sample": 1799472
+    },
+    {
+      "source_start_sample": 2000663,
+      "source_end_sample": 2005558,
+      "output_start_sample": 1799472,
+      "output_end_sample": 1804367
+    },
+    {
+      "source_start_sample": 2010759,
+      "source_end_sample": 2012465,
+      "output_start_sample": 1804367,
+      "output_end_sample": 1806073
+    },
+    {
+      "source_start_sample": 2017345,
+      "source_end_sample": 2017489,
+      "output_start_sample": 1806073,
+      "output_end_sample": 1806217
+    }
+  ],
+  "join_audition_map": [
+    {
+      "cut": 1,
+      "source_start": 0.002625,
+      "source_end": 0.08479166666666667,
+      "output_join": 0.002625,
+      "audition_start": 0.0
+    },
+    {
+      "cut": 2,
+      "source_start": 2.0197083333333334,
+      "source_end": 2.198375,
+      "output_join": 1.9375416666666667,
+      "audition_start": 0.702625
+    },
+    {
+      "cut": 3,
+      "source_start": 3.3376875,
+      "source_end": 3.3430416666666667,
+      "output_join": 3.0768541666666667,
+      "audition_start": 1.782625
+    },
+    {
+      "cut": 4,
+      "source_start": 4.4042916666666665,
+      "source_end": 4.617604166666666,
+      "output_join": 4.1381041666666665,
+      "audition_start": 2.862625
+    },
+    {
+      "cut": 5,
+      "source_start": 4.774416666666666,
+      "source_end": 4.8176041666666665,
+      "output_join": 4.2949166666666665,
+      "audition_start": 3.942625
+    },
+    {
+      "cut": 6,
+      "source_start": 4.99925,
+      "source_end": 5.0083125,
+      "output_join": 4.4765625,
+      "audition_start": 5.022625
+    },
+    {
+      "cut": 7,
+      "source_start": 7.268666666666666,
+      "source_end": 7.307895833333333,
+      "output_join": 6.736916666666667,
+      "audition_start": 6.102625
+    },
+    {
+      "cut": 8,
+      "source_start": 7.754541666666666,
+      "source_end": 7.775,
+      "output_join": 7.1835625,
+      "audition_start": 7.182625
+    },
+    {
+      "cut": 9,
+      "source_start": 8.8059375,
+      "source_end": 9.1339375,
+      "output_join": 8.2145,
+      "audition_start": 8.262625
+    },
+    {
+      "cut": 10,
+      "source_start": 10.470208333333334,
+      "source_end": 10.485041666666667,
+      "output_join": 9.550770833333333,
+      "audition_start": 9.342625
+    },
+    {
+      "cut": 11,
+      "source_start": 11.991541666666667,
+      "source_end": 12.0368125,
+      "output_join": 11.057270833333334,
+      "audition_start": 10.422625
+    },
+    {
+      "cut": 12,
+      "source_start": 12.9913125,
+      "source_end": 13.161770833333334,
+      "output_join": 12.011770833333333,
+      "audition_start": 11.502625
+    },
+    {
+      "cut": 13,
+      "source_start": 15.643729166666667,
+      "source_end": 15.706541666666666,
+      "output_join": 14.493729166666666,
+      "audition_start": 12.582625
+    },
+    {
+      "cut": 14,
+      "source_start": 17.172020833333335,
+      "source_end": 17.549895833333334,
+      "output_join": 15.959208333333333,
+      "audition_start": 13.662625
+    },
+    {
+      "cut": 15,
+      "source_start": 18.765,
+      "source_end": 18.790229166666666,
+      "output_join": 17.1743125,
+      "audition_start": 14.742625
+    },
+    {
+      "cut": 16,
+      "source_start": 19.123541666666668,
+      "source_end": 19.160666666666668,
+      "output_join": 17.507625,
+      "audition_start": 15.822625
+    },
+    {
+      "cut": 17,
+      "source_start": 19.306333333333335,
+      "source_end": 19.309041666666666,
+      "output_join": 17.653291666666668,
+      "audition_start": 16.902625
+    },
+    {
+      "cut": 18,
+      "source_start": 19.416354166666668,
+      "source_end": 19.712833333333332,
+      "output_join": 17.760604166666667,
+      "audition_start": 17.982625
+    },
+    {
+      "cut": 19,
+      "source_start": 20.65275,
+      "source_end": 20.668416666666666,
+      "output_join": 18.700520833333332,
+      "audition_start": 19.062625
+    },
+    {
+      "cut": 20,
+      "source_start": 21.154333333333334,
+      "source_end": 21.1834375,
+      "output_join": 19.1864375,
+      "audition_start": 20.142625
+    },
+    {
+      "cut": 21,
+      "source_start": 21.726020833333333,
+      "source_end": 21.883666666666667,
+      "output_join": 19.729020833333333,
+      "audition_start": 21.222625
+    },
+    {
+      "cut": 22,
+      "source_start": 21.988145833333334,
+      "source_end": 21.994875,
+      "output_join": 19.8335,
+      "audition_start": 22.302625
+    },
+    {
+      "cut": 23,
+      "source_start": 23.026020833333334,
+      "source_end": 23.058,
+      "output_join": 20.864645833333334,
+      "audition_start": 23.382625
+    },
+    {
+      "cut": 24,
+      "source_start": 24.336229166666666,
+      "source_end": 24.391020833333332,
+      "output_join": 22.142875,
+      "audition_start": 24.462625
+    },
+    {
+      "cut": 25,
+      "source_start": 24.557125,
+      "source_end": 24.599291666666666,
+      "output_join": 22.308979166666667,
+      "audition_start": 25.542625
+    },
+    {
+      "cut": 26,
+      "source_start": 24.884458333333335,
+      "source_end": 24.912041666666667,
+      "output_join": 22.594145833333332,
+      "audition_start": 26.622625
+    },
+    {
+      "cut": 27,
+      "source_start": 25.260208333333335,
+      "source_end": 25.463833333333334,
+      "output_join": 22.9423125,
+      "audition_start": 27.702625
+    },
+    {
+      "cut": 28,
+      "source_start": 26.878354166666668,
+      "source_end": 26.8895,
+      "output_join": 24.356833333333334,
+      "audition_start": 28.782625
+    },
+    {
+      "cut": 29,
+      "source_start": 29.169708333333332,
+      "source_end": 29.464,
+      "output_join": 26.637041666666665,
+      "audition_start": 29.862625
+    },
+    {
+      "cut": 30,
+      "source_start": 30.634270833333332,
+      "source_end": 30.648270833333335,
+      "output_join": 27.8073125,
+      "audition_start": 30.942625
+    },
+    {
+      "cut": 31,
+      "source_start": 31.361270833333332,
+      "source_end": 31.616375,
+      "output_join": 28.5203125,
+      "audition_start": 32.022625
+    },
+    {
+      "cut": 32,
+      "source_start": 31.865791666666667,
+      "source_end": 31.911479166666666,
+      "output_join": 28.769729166666668,
+      "audition_start": 33.102625
+    },
+    {
+      "cut": 33,
+      "source_start": 32.782916666666665,
+      "source_end": 32.8299375,
+      "output_join": 29.641166666666667,
+      "audition_start": 34.182625
+    },
+    {
+      "cut": 34,
+      "source_start": 33.027166666666666,
+      "source_end": 33.062020833333335,
+      "output_join": 29.838395833333333,
+      "audition_start": 35.262625
+    },
+    {
+      "cut": 35,
+      "source_start": 33.35177083333333,
+      "source_end": 33.387625,
+      "output_join": 30.128145833333335,
+      "audition_start": 36.342625
+    },
+    {
+      "cut": 36,
+      "source_start": 33.53691666666667,
+      "source_end": 33.54227083333333,
+      "output_join": 30.2774375,
+      "audition_start": 37.422625
+    },
+    {
+      "cut": 37,
+      "source_start": 34.354958333333336,
+      "source_end": 34.3975625,
+      "output_join": 31.090125,
+      "audition_start": 38.502625
+    },
+    {
+      "cut": 38,
+      "source_start": 35.430791666666664,
+      "source_end": 35.780125,
+      "output_join": 32.123354166666665,
+      "audition_start": 39.582625
+    },
+    {
+      "cut": 39,
+      "source_start": 38.72527083333333,
+      "source_end": 38.919020833333335,
+      "output_join": 35.0685,
+      "audition_start": 40.662625
+    },
+    {
+      "cut": 40,
+      "source_start": 39.45025,
+      "source_end": 39.477291666666666,
+      "output_join": 35.59972916666667,
+      "audition_start": 41.742625
+    },
+    {
+      "cut": 41,
+      "source_start": 39.95679166666667,
+      "source_end": 39.99947916666667,
+      "output_join": 36.079229166666664,
+      "audition_start": 42.822625
+    },
+    {
+      "cut": 42,
+      "source_start": 40.01614583333333,
+      "source_end": 40.18841666666667,
+      "output_join": 36.09589583333333,
+      "audition_start": 43.902625
+    },
+    {
+      "cut": 43,
+      "source_start": 41.215270833333335,
+      "source_end": 41.2288125,
+      "output_join": 37.12275,
+      "audition_start": 44.982625
+    },
+    {
+      "cut": 44,
+      "source_start": 41.5950625,
+      "source_end": 41.680479166666665,
+      "output_join": 37.489,
+      "audition_start": 46.062625
+    },
+    {
+      "cut": 45,
+      "source_start": 41.78245833333333,
+      "source_end": 41.8908125,
+      "output_join": 37.59097916666666,
+      "audition_start": 46.80314583333333
+    },
+    {
+      "cut": 46,
+      "source_start": 41.92635416666667,
+      "source_end": 42.028020833333336,
+      "output_join": 37.62652083333333,
+      "audition_start": 47.4416875
+    }
+  ],
+  "retained_samples_exact": true,
+  "playback_speed_changed": false,
+  "full_recording_listened": false,
+  "every_join_listened": false,
+  "remaining_gap_audit": "Detected near-silent intervals shortened with articulation handles. Quiet/expression classification cannot be certified without listening.",
+  "original_sha256": "f01216d1bccd9df642e87e71ae4d101fd145904a980dd5c44c10395546f6406e"
+}
