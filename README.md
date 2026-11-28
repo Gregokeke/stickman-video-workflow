@@ -85,7 +85,7 @@ References 1–6 retain their original compact ~5 MB, 720×1280, 30 fps lossy vi
 | Original motion study | [OG-MOTION-STUDY.md](04-Workflow-and-Animation/OG-MOTION-STUDY.md) |
 | Original uploaded motion video | [Original-Reference.mp4](01-Original-Video-Reference/Original-Reference.mp4) |
 | Micro-explanation study | [Micro-Explanation-Animation-Study.md](04-Workflow-and-Animation/Micro-Explanation-Animation-Study.md) |
-| All three micro-explanation source clips | [Clips and index](09-Micro-Explanation-Reference-Clips/) |
+| All micro-explanation source clips (`00` master bundle, `01`–`03` original, `04`–`11` 8-video library) | [Clips and index](09-Micro-Explanation-Reference-Clips/) |
 | Instructor guide | [Instructor-Guide.md](04-Workflow-and-Animation/Instructor-Guide.md) |
 | Instructor poses and scene examples | [Instructor references](04-Workflow-and-Animation/references/instructor/) |
 | Actual supplied visual-reference images | [05-Visual-References.zip](05-Visual-References.zip), extract into `04-Workflow-and-Animation/`. |

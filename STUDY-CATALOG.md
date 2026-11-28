@@ -10,7 +10,7 @@ Read the root README and START-HERE, import every manifest component and verify 
 | --- | --- |
 | Workflow | `04-Workflow-and-Animation/workflow.md`, every section and dated clarification. |
 | Animation/original motion | Animation-Sheet.md, OG-MOTION-STUDY.md and the full original MP4 in folder 01. |
-| Micro explanations | Micro-Explanation-Animation-Study.md, the clip index in folder 09 and all three actual source excerpts. |
+| Micro explanations | Micro-Explanation-Animation-Study.md, the clip index in folder 09, the original three source excerpts (`01`–`03`), the eight newly compiled per-video references (`04`–`11`), and the bundled master compilation (`00`). |
 | Instructor/layout | Instructor-Guide.md, all transparent poses and scene examples, plus the red-zone canvas. |
 | Style | Extract folder 05's visual-reference ZIP into the workflow folder; read its README/selection guide and inspect the actual JPGs. Attach real images for new generation. |
 | Sound library | Sound-Effects-Usage.md, folder 11's entry note, and all README/index/manifest/provenance from the extracted sound pack. Audition with Listen.html. Inspect all 72 WAV/MP3 format pairs. |

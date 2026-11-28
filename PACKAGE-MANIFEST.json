@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-11-28",
   "reference_projects": 16,
   "scope": "All payload files directly in Git. Excludes this manifest and .git runtime data.",
   "files": [
@@ -581,8 +581,8 @@
     },
     {
       "path": "04-Workflow-and-Animation/Micro-Explanation-Animation-Study.md",
-      "bytes": 12446,
-      "sha256": "d62510af11eb80b5b76ae15f701b1a179b2d2c635dec690e84cbad39a10f6f97"
+      "bytes": 15816,
+      "sha256": "43aa4e511f14164f2c08074b7d143c650ac415aa221015fb205727beea345e1a"
     },
     {
       "path": "04-Workflow-and-Animation/OG-MOTION-STUDY.md",
@@ -2205,6 +2205,11 @@
       "sha256": "164edb507dc72a04d6fb5a8ae0cbda1bf1bae7331c93674420aed4e53f82c9c5"
     },
     {
+      "path": "09-Micro-Explanation-Reference-Clips/00-all-eight-videos-micro-explanations-compilation.mp4",
+      "bytes": 13619557,
+      "sha256": "d770594b8f78feeecea571d81e44887f22bd5e1d21028b7acb22247932a82aff"
+    },
+    {
       "path": "09-Micro-Explanation-Reference-Clips/01-chart-build-and-risk-change.mp4",
       "bytes": 611081,
       "sha256": "7980ecc957faa5aceaf78717eab456daf77dfef134a0a9e6b34fee5867857555"
@@ -2220,9 +2225,49 @@
       "sha256": "33cfcf694bf41c8e2ffeb8ed347de1d4401a71b47956463ecc1fbe527879192f"
     },
     {
+      "path": "09-Micro-Explanation-Reference-Clips/04-fiber-nutrient-gap-micro-animations.mp4",
+      "bytes": 1729976,
+      "sha256": "82976cc0805edcd5a89d3b3f5a4daab0cb765ce49a6dbd744479794cb70f58b6"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/05-thermic-effect-of-food-micro-animations.mp4",
+      "bytes": 1828738,
+      "sha256": "c6884bf36e9394d4ce7c4cc60f88a93e3109b37dcc2a74751b783f4c8cae89db"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/06-sugar-and-calories-micro-animations.mp4",
+      "bytes": 1638514,
+      "sha256": "2a7c6d0ff2f63359a0d560f3d890df1ef2be0bc9dd02b309e1d9309a5cfe0570"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/07-muscle-mass-and-longevity-micro-animations.mp4",
+      "bytes": 1950753,
+      "sha256": "40fd1f94982083519c70a58c67a43531c7d052282c4579d8c1b0419e2f815766"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/08-fish-oil-omega3-micro-animations.mp4",
+      "bytes": 1432393,
+      "sha256": "b70e8ece576e05a56144567766bac75c7cf9d46ed74f71aedd36d402dbe84240"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/09-weight-loss-vs-fat-loss-micro-animations.mp4",
+      "bytes": 1904253,
+      "sha256": "df4b076a9dd3a8e4b8e8206b1d957d31b6a10e7b1944b47ea544adf057fd6ecb"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/10-creatine-brain-depression-micro-animations.mp4",
+      "bytes": 1614788,
+      "sha256": "3c638ce8c4a5a45de9f20e7f0aaf147b3e67edf12437e5e08925573abd4ace5f"
+    },
+    {
+      "path": "09-Micro-Explanation-Reference-Clips/11-calorie-deficit-tdee-micro-animations.mp4",
+      "bytes": 1873292,
+      "sha256": "a45621b1fbc54878b7320534ad7dce626f689f7d449fca0f5691953c07eb8961"
+    },
+    {
       "path": "09-Micro-Explanation-Reference-Clips/READ-ME.md",
-      "bytes": 1654,
-      "sha256": "6ac48e5b95f00ba5ca9d6a72224b1234b161a62e5523071d377cbbd233e500cd"
+      "bytes": 6432,
+      "sha256": "2cc047f8bcb6716f5366f066a426a08202887904f02834153d6d4b5dffa75edc"
     },
     {
       "path": "10-Project-6-Sugar-Two-Weeks/READ-ME.md",
@@ -11606,8 +11651,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20201,
-      "sha256": "ec86d3b41af951d3be12339ece734227f6289553b2e8ab2044e704470f1fc020"
+      "bytes": 20267,
+      "sha256": "dd0972e9fd688c74834bef4f222c4c3ca51d00455a47a2bdedd77f41bfbd7ae9"
     },
     {
       "path": "REFERENCE-IMPORT-AUDIT.json",
@@ -11631,8 +11676,8 @@
     },
     {
       "path": "STUDY-CATALOG.md",
-      "bytes": 10642,
-      "sha256": "a77490ca2a89d9d9823476ec80f2946ec25c6b4fe457ee8f7bb935a3c7bf5642"
+      "bytes": 10759,
+      "sha256": "6c2690b8e04076131854246aa49be7190236ec96f59b319357c8902bb7403b2f"
     },
     {
       "path": "archive-metadata/v1.0.0/Legacy-Transfer-Fragment.bin",
